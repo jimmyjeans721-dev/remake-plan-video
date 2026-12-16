@@ -7,3 +7,4 @@ remake/original/
 remake/score/*.png
 remake/rendered/
 remake/ship.json
+.env*
