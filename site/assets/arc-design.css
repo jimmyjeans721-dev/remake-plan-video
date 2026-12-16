@@ -1,0 +1,808 @@
+/* Arc design system skin for the plan.video remake.
+   Palette: electric blue #3B3BFF, deep indigo #1A1A8C, cream #FFFEF0,
+   ink #000000, white #FFFFFF, muted ink #6B6B8C. Dark slate for product zones. */
+
+:root {
+  --arc-blue: #3b3bff;
+  --arc-blue-bright: #5555ff;
+  --arc-indigo: #1a1a8c;
+  --arc-indigo-deep: #12126e;
+  --arc-cream: #fffef0;
+  --arc-ink: #000000;
+  --arc-white: #ffffff;
+  --arc-muted: #6b6b8c;
+  --arc-slate: #111118;
+  --arc-slate-2: #17171f;
+  --arc-slate-3: #1e1e29;
+  --arc-secondary-on-dark: #b9b8d4;
+  --arc-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E");
+
+  /* Theme tokens consumed by the rest of the app. */
+  --site-page: #111118;
+  --site-canvas: #0c0c11;
+  --site-surface: #15151d;
+  --site-raised: #1b1b25;
+  --site-panel: #16161f;
+  --site-layer: #1c1c27;
+  --site-popover: #1a1a8c;
+  --site-layer-2: #232330;
+  --site-frame: #15151d;
+  --site-edge-soft: rgba(255, 254, 240, 0.1);
+  --site-edge: rgba(255, 254, 240, 0.16);
+  --site-rail: #6b6b8c;
+  --site-rail-on: #fffef0;
+  --site-accent: #3b3bff;
+  --site-accent-hover: #5555ff;
+  --site-accent-ink: #b5b5ff;
+  --site-accent-soft: #7a7aff;
+  --site-best-ink: #c9c9ff;
+  --site-ink: #fffef0;
+  --site-label: #f4f3e7;
+  --site-ink-soft: #b9b8cf;
+  --site-selection: rgba(59, 59, 255, 0.55);
+  --site-selection-hover: rgba(59, 59, 255, 0.7);
+  --site-selection-ink: #ffffff;
+  --site-scrollbar: rgba(255, 254, 240, 0.25);
+  --site-scrollbar-hover: rgba(255, 254, 240, 0.45);
+}
+
+html {
+  background-color: var(--arc-slate);
+}
+
+body {
+  background-color: var(--arc-slate) !important;
+  color: #f4f3ea;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ------------------------------------------------------------------ */
+/* Typography: heavy Geist display, Inter body, JetBrains Mono labels */
+/* ------------------------------------------------------------------ */
+
+html:not(.dashboard-theme):not(.editor-theme) :is(h1, h2, h3, .font-display) {
+  font-family: "Geist", "Inter", ui-sans-serif, system-ui, sans-serif !important;
+  letter-spacing: -0.03em !important;
+  font-weight: 800 !important;
+}
+
+html:not(.dashboard-theme):not(.editor-theme) :is(h1, h2) {
+  letter-spacing: -0.04em !important;
+  font-weight: 860 !important;
+}
+
+/* ------------------------------------------------------------------ */
+/* Navigation: transparent over the blue hero, indigo once scrolled    */
+/* ------------------------------------------------------------------ */
+
+header.site-glass {
+  --glass-ink: #fffef0 !important;
+  --glass-dim: rgba(255, 254, 240, 0.74) !important;
+  --glass-tile: rgba(255, 255, 255, 0.08) !important;
+  --glass-tile-hover: rgba(255, 255, 255, 0.16) !important;
+  --glass-tile-shadow: 0 4px 14px rgba(0, 0, 0, 0.25) !important;
+  --glass-rule: rgba(255, 255, 255, 0.18) !important;
+  --glass-button: #fffef0 !important;
+  --glass-button-ink: #1a1a8c !important;
+  --glass-button-hover: #ffffff !important;
+  --glass-line: rgba(255, 255, 255, 0.22) !important;
+
+  left: 0 !important;
+  right: 0 !important;
+  top: 0 !important;
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+
+header.site-glass::before {
+  display: none !important;
+}
+
+header.site-glass > nav {
+  max-width: 1360px;
+  margin: 0 auto;
+  padding-left: 1.25rem !important;
+  padding-right: 1.25rem !important;
+  color: var(--arc-cream);
+}
+
+header.site-glass > nav a,
+header.site-glass > nav button {
+  color: var(--arc-cream) !important;
+  font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+header.site-glass > nav > ul:first-of-type button,
+header.site-glass > nav > ul:first-of-type a {
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0 !important;
+  transition: opacity 0.2s ease, color 0.2s ease;
+}
+
+header.site-glass > nav > ul:first-of-type button:hover,
+header.site-glass > nav > ul:first-of-type a:hover {
+  opacity: 0.72;
+}
+
+/* Logo wordmark keeps its tighter lockup. */
+header.site-glass > nav > a > span {
+  color: var(--arc-cream) !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.035em !important;
+}
+
+/* Scrolled state (class toggled on <html> by the inline script). */
+html.arc-scrolled header.site-glass {
+  background-color: rgba(26, 26, 140, 0.95) !important;
+  background-image: var(--arc-grain) !important;
+  background-size: 180px 180px !important;
+  background-blend-mode: overlay !important;
+  -webkit-backdrop-filter: blur(14px) !important;
+  backdrop-filter: blur(14px) !important;
+  box-shadow: 0 1px 0 rgba(255, 254, 240, 0.18) !important;
+}
+
+/* Desktop mega-menu surfaces become deep indigo panels. */
+header.site-glass > div.max-\[899px\]\:hidden {
+  background-color: var(--arc-indigo) !important;
+  background-image: var(--arc-grain) !important;
+  background-size: 180px 180px !important;
+  background-blend-mode: overlay !important;
+  border-radius: 0 0 1rem 1rem;
+  box-shadow: 0 28px 60px -24px rgba(0, 0, 0, 0.65) !important;
+}
+
+/* Mobile menu open: give the expanded header a solid ground. */
+@media (max-width: 899px) {
+  header.site-glass:has([style*="visibility: visible"]) {
+    background-color: rgba(26, 26, 140, 0.97) !important;
+    background-image: var(--arc-grain) !important;
+    background-size: 180px 180px !important;
+    background-blend-mode: overlay !important;
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/* Hero: full-bleed textured electric blue                             */
+/* ------------------------------------------------------------------ */
+
+#hero-shell {
+  padding: 0 !important;
+}
+
+.home-hero {
+  border-radius: 0 !important;
+  background-color: var(--arc-blue) !important;
+  background-image: var(--arc-grain) !important;
+  background-size: 180px 180px !important;
+  background-blend-mode: overlay !important;
+}
+
+.home-clouds {
+  display: none !important;
+}
+
+#editor {
+  padding: 0 !important;
+}
+
+#editor .home-hero {
+  min-height: 100svh !important;
+  border-radius: 0 !important;
+  background-color: var(--arc-blue) !important;
+  background-image: var(--arc-grain) !important;
+  background-size: 180px 180px !important;
+  background-blend-mode: overlay !important;
+}
+
+/* Hide the old starfield/cloud gradient overlay. */
+#editor .home-hero > div.pointer-events-none.absolute.inset-0 {
+  display: none !important;
+}
+
+#editor .home-hero h1 {
+  max-width: 13em !important;
+  font-family: "Geist", "Inter", ui-sans-serif, system-ui, sans-serif !important;
+  font-size: clamp(2.5rem, 4.9vw, 4.25rem) !important;
+  font-weight: 900 !important;
+  line-height: 0.98 !important;
+  letter-spacing: -0.045em !important;
+  color: #ffffff !important;
+}
+
+/* Rotating word: deep-indigo block with tinted media, rounded-rect. */
+#editor .home-hero h1 > span.rounded-full {
+  background-color: var(--arc-indigo) !important;
+  border-radius: 0.75rem !important;
+  clip-path: inset(0 round 0.75rem) !important;
+  padding-left: 0.32em !important;
+  padding-right: 0.32em !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28), inset 0 0 0 1px rgba(255, 255, 255, 0.2) !important;
+}
+
+#editor .home-hero h1 > span.rounded-full > span[aria-hidden].absolute {
+  opacity: 0.28 !important;
+  filter: grayscale(1) contrast(1.1);
+  mix-blend-mode: normal !important;
+}
+
+#editor .home-hero p.mt-5 {
+  max-width: 36rem;
+  color: rgba(255, 254, 240, 0.88) !important;
+  font-size: 1.0625rem !important;
+  line-height: 1.6 !important;
+}
+
+/* URL capture form */
+#editor form > div {
+  border-radius: 0.75rem !important;
+  background-color: rgba(26, 26, 140, 0.78) !important;
+  box-shadow: inset 0 0 0 1px rgba(255, 254, 240, 0.28), 0 18px 40px -20px rgba(0, 0, 0, 0.55) !important;
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+}
+
+#editor form > div:focus-within {
+  background-color: rgba(26, 26, 140, 0.92) !important;
+  box-shadow: inset 0 0 0 1px rgba(255, 254, 240, 0.6), 0 18px 40px -20px rgba(0, 0, 0, 0.55) !important;
+}
+
+#editor form > div > div > span {
+  color: rgba(255, 254, 240, 0.72) !important;
+}
+
+#editor form input:not(.hidden) {
+  color: var(--arc-cream) !important;
+  caret-color: var(--arc-cream) !important;
+}
+
+#editor form > div > button[type="button"] {
+  border-radius: 0.5rem !important;
+  color: rgba(255, 254, 240, 0.8) !important;
+}
+
+#editor form > div > button[type="button"]:hover {
+  background-color: rgba(255, 255, 255, 0.12) !important;
+  color: #ffffff !important;
+}
+
+#editor form button[type="submit"] {
+  border-radius: 0.75rem !important;
+  background-color: var(--arc-cream) !important;
+  color: var(--arc-blue) !important;
+  box-shadow: none !important;
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.05em !important;
+  text-transform: uppercase !important;
+  padding-left: 1.35rem !important;
+  padding-right: 1.35rem !important;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+#editor form button[type="submit"]:hover {
+  background-color: #ffffff !important;
+  color: var(--arc-indigo) !important;
+}
+
+/* ------------------------------------------------------------------ */
+/* Posts-to band: cream social-proof strip with blue-bordered pills    */
+/* ------------------------------------------------------------------ */
+
+#editor + section {
+  position: relative;
+  z-index: 2;
+  margin-top: 0 !important;
+  padding: 2.35rem 0 2.35rem !important;
+  background-color: var(--arc-cream) !important;
+  background-image: none !important;
+  color: var(--arc-ink) !important;
+}
+
+#editor + section::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -30px;
+  height: 32px;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 32' preserveAspectRatio='none'%3E%3Cpath d='M0 32V18c60-18 120-18 180 0s120 18 180 0 120-18 180 0 120 18 180 0 120-18 180 0 120 18 180 0 120-18 180 0 120 18 180 0v14z' fill='%23FFFEF0'/%3E%3C/svg%3E");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+
+#editor + section > div {
+  max-width: 1360px !important;
+  gap: 1.75rem !important;
+}
+
+#site-reach {
+  color: var(--arc-indigo) !important;
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace !important;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  line-height: 1.2 !important;
+  letter-spacing: 0.1em !important;
+  text-transform: uppercase !important;
+}
+
+#editor + section ul {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 0.5rem !important;
+  margin: 0 !important;
+}
+
+#editor + section ul li a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  height: auto !important;
+  padding: 0.55rem 0.9rem !important;
+  border: 1px solid rgba(26, 26, 140, 0.28) !important;
+  border-radius: 9999px !important;
+  background-color: transparent !important;
+  color: var(--arc-ink) !important;
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace !important;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  line-height: 1 !important;
+  letter-spacing: 0.04em !important;
+  text-transform: uppercase !important;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+#editor + section ul li a:hover {
+  background-color: var(--arc-indigo) !important;
+  border-color: var(--arc-indigo) !important;
+  color: var(--arc-cream) !important;
+}
+
+#editor + section ul li a svg {
+  width: 16px !important;
+  height: 16px !important;
+  color: #000000 !important;
+  filter: brightness(0) saturate(100%) !important;
+}
+
+#editor + section ul li a:hover svg {
+  filter: brightness(0) invert(1) !important;
+}
+
+#editor + section ul li a > span {
+  color: inherit !important;
+  font-family: inherit !important;
+  font-size: inherit !important;
+  font-weight: inherit !important;
+  line-height: 1 !important;
+  letter-spacing: inherit !important;
+}
+
+#editor + section ul li a > span.rounded-\[5px\] {
+  padding: 0.18rem 0.4rem !important;
+  border-radius: 0.375rem !important;
+  background-color: rgba(26, 26, 140, 0.12) !important;
+  color: var(--arc-indigo) !important;
+}
+
+#editor + section ul li a:hover > span.rounded-\[5px\] {
+  background-color: rgba(255, 254, 240, 0.18) !important;
+  color: var(--arc-cream) !important;
+}
+
+/* ------------------------------------------------------------------ */
+/* Product showcase (#jobs): dark slate canvas, cream feature panels   */
+/* ------------------------------------------------------------------ */
+
+#jobs {
+  padding-top: 6rem !important;
+}
+
+#jobs > span.inline-flex,
+#more .flex.flex-col.items-center > span.inline-flex {
+  height: 2rem !important;
+  padding: 0 1rem !important;
+  border-radius: 9999px !important;
+  background-color: rgba(59, 59, 255, 0.18) !important;
+  color: var(--arc-cream) !important;
+  box-shadow: inset 0 0 0 1px rgba(110, 110, 255, 0.65) !important;
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace !important;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  line-height: 1 !important;
+  letter-spacing: 0.1em !important;
+  text-transform: uppercase !important;
+}
+
+#jobs h2,
+#more h2 {
+  color: var(--arc-cream) !important;
+}
+
+#jobs h2 > span.block,
+#more h2 > span.block {
+  color: var(--arc-secondary-on-dark) !important;
+  opacity: 1 !important;
+}
+
+/* Sticky index on the left */
+#jobs aside nav li {
+  --job: var(--arc-blue) !important;
+  --job-deep: var(--arc-blue) !important;
+}
+
+#jobs aside nav a {
+  color: rgba(255, 254, 240, 0.52) !important;
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace !important;
+  font-size: 11.5px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.05em !important;
+  text-transform: uppercase;
+  transition: color 0.2s ease;
+}
+
+#jobs aside nav a:hover {
+  color: var(--arc-cream) !important;
+}
+
+#jobs aside nav a[aria-current="true"],
+#jobs aside nav a.text-white {
+  color: var(--arc-cream) !important;
+}
+
+#jobs aside nav a > span:first-child {
+  width: 3px !important;
+  height: 18px !important;
+  border-radius: 1px !important;
+  background-color: var(--arc-blue) !important;
+}
+
+/* Cream panels replace the six pastel card colours */
+#jobs .job-card {
+  background: var(--arc-cream) !important;
+  background-image: none !important;
+  border-radius: 1.25rem !important;
+  color: var(--arc-ink) !important;
+  box-shadow: 0 28px 70px -36px rgba(0, 0, 0, 0.65) !important;
+  --card-color: var(--arc-cream) !important;
+  --card-deep: var(--arc-indigo) !important;
+}
+
+#jobs .job-card::after {
+  box-shadow: inset 0 0 0 1px rgba(26, 26, 140, 0.16) !important;
+}
+
+#jobs .job-card .card-sky {
+  display: none !important;
+}
+
+#jobs .job-card > div.relative.z-20 h2 {
+  color: #000000 !important;
+  letter-spacing: -0.035em !important;
+}
+
+#jobs .job-card > div.relative.z-20 h2 > span {
+  color: var(--arc-blue) !important;
+  opacity: 1 !important;
+}
+
+#jobs .job-card > div.relative.z-20 p {
+  color: #47465d !important;
+}
+
+#jobs .job-card > div.relative.z-20 a[href] {
+  height: 2.75rem !important;
+  padding-left: 1.4rem !important;
+  padding-right: 1.4rem !important;
+  border-radius: 0.75rem !important;
+  background-color: var(--arc-indigo) !important;
+  background-image: none !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.05em !important;
+  text-transform: uppercase !important;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+#jobs .job-card > div.relative.z-20 a[href]:hover {
+  background-color: var(--arc-blue) !important;
+  color: #ffffff !important;
+}
+
+/* ------------------------------------------------------------------ */
+/* More features: cream editorial tiles on slate                       */
+/* ------------------------------------------------------------------ */
+
+#more > div > div {
+  padding-top: 4.5rem !important;
+  padding-bottom: 6.5rem !important;
+}
+
+#more ul > li > a {
+  border-radius: 1rem !important;
+  background-color: var(--arc-cream) !important;
+  background-image: none !important;
+  color: var(--arc-ink) !important;
+  box-shadow: inset 0 0 0 1px rgba(26, 26, 140, 0.16) !important;
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease, background-color 0.3s ease !important;
+}
+
+#more ul > li > a:hover {
+  background-color: #ffffff !important;
+  box-shadow: 0 20px 44px -24px rgba(0, 0, 0, 0.7), inset 0 0 0 1px rgba(59, 59, 255, 0.85) !important;
+  transform: translateY(-4px) !important;
+}
+
+#more ul > li > a img {
+  opacity: 0.42 !important;
+  filter: grayscale(1) contrast(1.15) brightness(0.95);
+  mix-blend-mode: multiply;
+}
+
+#more ul > li > a > span {
+  position: relative;
+  z-index: 2;
+}
+
+#more ul > li > a > span > span:first-child {
+  color: var(--arc-indigo) !important;
+  font-family: "Geist", "Inter", ui-sans-serif, system-ui, sans-serif !important;
+  font-size: 1.125rem !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.025em !important;
+}
+
+#more ul > li > a > span > span:last-child {
+  color: #4d4c63 !important;
+  font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+#more ul > li > a svg {
+  color: var(--arc-blue) !important;
+  opacity: 1 !important;
+}
+
+/* ------------------------------------------------------------------ */
+/* FAQ: cream social-proof band with electric-blue accents             */
+/* ------------------------------------------------------------------ */
+
+#faq {
+  background-color: var(--arc-cream) !important;
+  background-image: none !important;
+  color: var(--arc-ink) !important;
+}
+
+#faq > div > div {
+  padding-top: 5.5rem !important;
+  padding-bottom: 9rem !important;
+}
+
+#faq h2 {
+  color: #000000 !important;
+}
+
+#faq h2 > span.block {
+  color: var(--arc-blue) !important;
+  opacity: 1 !important;
+}
+
+#faq ul {
+  border-top-color: rgba(0, 0, 0, 0.16) !important;
+}
+
+#faq ul > li {
+  border-bottom-color: rgba(0, 0, 0, 0.16) !important;
+}
+
+#faq li > button {
+  color: #000000 !important;
+  font-family: "Inter", ui-sans-serif, system-ui, sans-serif !important;
+  font-size: 1.0625rem !important;
+  font-weight: 500 !important;
+  line-height: 1.4 !important;
+  transition: color 0.2s ease;
+}
+
+#faq li > button:hover {
+  color: var(--arc-blue) !important;
+}
+
+#faq li > button svg {
+  color: var(--arc-blue) !important;
+  opacity: 1 !important;
+}
+
+#faq li p,
+#faq li p span {
+  color: #45445b !important;
+}
+
+#faq li p a {
+  color: var(--arc-blue) !important;
+  text-decoration-color: rgba(59, 59, 255, 0.45) !important;
+}
+
+#faq li p a:hover {
+  color: var(--arc-indigo) !important;
+}
+
+/* ------------------------------------------------------------------ */
+/* Conversion band + footer: full-bleed textured electric blue         */
+/* ------------------------------------------------------------------ */
+
+section.closing-sky {
+  position: relative;
+  background-color: var(--arc-blue) !important;
+  background-image: var(--arc-grain) !important;
+  background-size: 180px 180px !important;
+  background-blend-mode: overlay !important;
+  color: #ffffff;
+}
+
+section.closing-sky::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -30px;
+  height: 32px;
+  z-index: 3;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 32' preserveAspectRatio='none'%3E%3Cpath d='M0 32V18c60-18 120-18 180 0s120 18 180 0 120-18 180 0 120 18 180 0 120-18 180 0 120 18 180 0 120-18 180 0 120 18 180 0v14z' fill='%233B3BFF'/%3E%3C/svg%3E");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+
+section.closing-sky > div {
+  padding: 4.5rem 1.5rem 3rem !important;
+}
+
+section.closing-sky h2 {
+  max-width: 15em !important;
+  color: #ffffff !important;
+  font-family: "Geist", "Inter", ui-sans-serif, system-ui, sans-serif !important;
+  font-size: clamp(2.35rem, 4.8vw, 4rem) !important;
+  font-weight: 900 !important;
+  line-height: 0.98 !important;
+  letter-spacing: -0.04em !important;
+}
+
+section.closing-sky p {
+  color: rgba(255, 254, 240, 0.86) !important;
+  font-size: 1.0625rem !important;
+  line-height: 1.6 !important;
+}
+
+section.closing-sky a {
+  height: 3rem !important;
+  padding-left: 1.75rem !important;
+  padding-right: 1.75rem !important;
+  border-radius: 0.75rem !important;
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.05em !important;
+  text-transform: uppercase !important;
+  transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+section.closing-sky a:first-child {
+  background-color: var(--arc-cream) !important;
+  color: var(--arc-blue) !important;
+}
+
+section.closing-sky a:first-child:hover {
+  background-color: #ffffff !important;
+  color: var(--arc-indigo) !important;
+}
+
+section.closing-sky a:last-child {
+  background-color: var(--arc-indigo) !important;
+  color: #ffffff !important;
+  box-shadow: inset 0 0 0 1px rgba(255, 254, 240, 0.28) !important;
+}
+
+section.closing-sky a:last-child:hover {
+  background-color: var(--arc-indigo-deep) !important;
+}
+
+footer {
+  position: relative;
+  padding: 0 !important;
+  background-color: var(--arc-blue) !important;
+  background-image: var(--arc-grain) !important;
+  background-size: 180px 180px !important;
+  background-blend-mode: overlay !important;
+}
+
+.footer-card {
+  width: 100%;
+  max-width: none !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+}
+
+.footer-card > div:first-child {
+  padding-top: 1.5rem !important;
+  padding-bottom: 3rem !important;
+}
+
+.footer-card nav > p {
+  color: rgba(255, 254, 240, 0.95) !important;
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace !important;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+}
+
+.footer-card nav a {
+  color: rgba(255, 254, 240, 0.78) !important;
+  transition: color 0.2s ease;
+}
+
+.footer-card nav a:hover {
+  color: #ffffff !important;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.footer-card > div:nth-child(2) > div {
+  border-top-color: rgba(255, 254, 240, 0.24) !important;
+  color: rgba(255, 254, 240, 0.8) !important;
+}
+
+.footer-card > div:nth-child(2) a.grid {
+  border-radius: 0.6rem !important;
+  background-color: rgba(255, 255, 255, 0.12) !important;
+}
+
+.footer-card > div:nth-child(2) a.grid:hover {
+  background-color: rgba(255, 255, 255, 0.22) !important;
+}
+
+/* Giant outlined wordmark stays as the footer's company mark. */
+.footer-card > div:last-child {
+  opacity: 0.55;
+  border-radius: 0 !important;
+}
+
+@media (min-width: 1024px) {
+  section.closing-sky > div {
+    padding-top: 6rem !important;
+    padding-bottom: 3.5rem !important;
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/* Small polish                                                         */
+/* ------------------------------------------------------------------ */
+
+::selection {
+  background: var(--arc-blue);
+  color: #ffffff;
+}
+
+:where(a, button, input, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--arc-blue);
+  outline-offset: 3px;
+}
