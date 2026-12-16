@@ -385,6 +385,13 @@
         }
         var cta=document.querySelector('section.closing-sky > div');
         if(cta&&cta.querySelector('h2')&&!cta.querySelector('.arc-dl')) cta.appendChild(row());
+        var badges=document.querySelectorAll('section[aria-labelledby="site-reach"] a[href^="/integrations/"]');
+        for(var i=0;i<badges.length;i++){
+          var a=badges[i],path=a.getAttribute('href');
+          a.setAttribute('href','https://plan.video'+path);
+          a.setAttribute('target','_blank');
+          a.setAttribute('rel','noopener noreferrer');
+        }
       }catch(e){}
     }
     var queued=false;
