@@ -811,6 +811,12 @@ footer {
 /* Download buttons (hero + closing CTA)                                */
 /* ------------------------------------------------------------------ */
 
+/* Social badges are decorative: no redirect links or click behavior. */
+section[aria-labelledby="site-reach"] a {
+  pointer-events: none !important;
+  cursor: default !important;
+}
+
 /* The old closing CTA copy + auth buttons are replaced by downloads. */
 section.closing-sky > div > p.mt-5,
 section.closing-sky > div > div.mt-9 {

@@ -385,12 +385,15 @@
         }
         var cta=document.querySelector('section.closing-sky > div');
         if(cta&&cta.querySelector('h2')&&!cta.querySelector('.arc-dl')) cta.appendChild(row());
-        var badges=document.querySelectorAll('section[aria-labelledby="site-reach"] a[href^="/integrations/"]');
+        var badges=document.querySelectorAll('section[aria-labelledby="site-reach"] a');
         for(var i=0;i<badges.length;i++){
-          var a=badges[i],path=a.getAttribute('href');
-          a.setAttribute('href','https://plan.video'+path);
-          a.setAttribute('target','_blank');
-          a.setAttribute('rel','noopener noreferrer');
+          var a=badges[i];
+          a.removeAttribute('href');
+          a.removeAttribute('link');
+          a.removeAttribute('target');
+          a.removeAttribute('rel');
+          a.setAttribute('aria-disabled','true');
+          a.style.cursor='default';
         }
       }catch(e){}
     }
