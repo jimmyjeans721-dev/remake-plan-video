@@ -1,0 +1,1 @@
+import{G as r,t as o}from"./index-Dxnymv1f.js";var a=o('<svg xmlns=http://www.w3.org/2000/svg fill=none viewBox="0 0 24 24"><path fill=currentColor d="M10.13 16.076V7.924L15.37 12z">');const s=(e={})=>(()=>{var t=a();return r(t,e,!0,!0),t})();export{s as default};

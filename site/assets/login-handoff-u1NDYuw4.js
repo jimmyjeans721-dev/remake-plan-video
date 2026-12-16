@@ -1,0 +1,1 @@
+function o(t,e){localStorage.setItem(t,JSON.stringify({value:e,until:Date.now()+9e5}))}function r(t){const e=localStorage.getItem(t);if(localStorage.removeItem(t),!e)return null;try{const n=JSON.parse(e);return typeof n.value=="string"&&typeof n.until=="number"&&n.until>Date.now()?n.value:null}catch{return null}}export{o as k,r as t};

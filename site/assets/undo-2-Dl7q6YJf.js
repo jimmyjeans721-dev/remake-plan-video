@@ -1,0 +1,1 @@
+import{I as e}from"./Icon-BePiXm0V.js";import{c as n,m as r}from"./index-Dxnymv1f.js";var a={name:"undo-2",size:24,node:[["path",{d:"M9 14 4 9l5-5",key:"102s5s"}],["path",{d:"M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5 5.5 5.5 0 0 1-5.5 5.5H11",key:"1hiwst"}]]};a.node;var t=o=>n(e,r(o,{icon:a})),m=t;export{m as u};

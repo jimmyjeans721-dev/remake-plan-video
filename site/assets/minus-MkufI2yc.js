@@ -1,0 +1,1 @@
+import{G as l,t}from"./index-Dxnymv1f.js";var a=t('<svg xmlns=http://www.w3.org/2000/svg fill=none viewBox="0 0 24 24"><path fill=currentColor fill-rule=evenodd d="M6.75 12a.5.5 0 0 1 .5-.5h9.5a.5.5 0 0 1 0 1h-9.5a.5.5 0 0 1-.5-.5"clip-rule=evenodd>');const n=(r={})=>(()=>{var e=a();return l(e,r,!0,!0),e})();export{n as default};

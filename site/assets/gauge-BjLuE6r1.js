@@ -1,0 +1,1 @@
+import{I as o}from"./Icon-BePiXm0V.js";import{c as r,m as t}from"./index-Dxnymv1f.js";var a={name:"gauge",size:24,node:[["path",{d:"m12 14 4-4",key:"9kzdfg"}],["path",{d:"M3.34 19a10 10 0 1 1 17.32 0",key:"19p75a"}]]};a.node;var m=e=>r(o,t(e,{icon:a})),p=m;export{p as g};

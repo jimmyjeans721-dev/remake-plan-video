@@ -1,0 +1,1 @@
+import{I as r}from"./Icon-BePiXm0V.js";import{c as o,m as t}from"./index-Dxnymv1f.js";var e={name:"briefcase",size:24,node:[["path",{d:"M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16",key:"jecpp"}],["rect",{width:"20",height:"14",x:"2",y:"6",rx:"2",key:"i6l2r4"}]]};e.node;var i=a=>o(r,t(a,{icon:e})),m=i;export{m as b};

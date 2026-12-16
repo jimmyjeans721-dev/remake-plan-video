@@ -1,0 +1,1 @@
+import{a,d as r,t as s}from"./index-Dxnymv1f.js";var l=s("<img alt width=1200 height=440 loading=lazy decoding=async class=card-sky>",!0,!1,!1);function i(t){return(()=>{var e=l();return a(()=>r(e,"src",`/site/sky-${t.color}.webp`)),e})()}export{i as C};

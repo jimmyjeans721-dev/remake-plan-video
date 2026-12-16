@@ -1,0 +1,6346 @@
+[
+  {
+    "url": "https://plan.video/site/fonts/captions/$%7Bt.file%7D.woff2",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/locales/de.json",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/locales/es.json",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/locales/fr.json",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/locales/it.json",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/locales/ja.json",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/locales/ko.json",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/locales/nl.json",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/locales/pl.json",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/locales/pt-BR.json",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/locales/tr.json",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/locales/zh-CN.json",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/site/locales/de.json",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/site/locales/es.json",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/site/locales/fr.json",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/site/locales/it.json",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/site/locales/ja.json",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/site/locales/ko.json",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/site/locales/nl.json",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/site/locales/pl.json",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/site/locales/pt-BR.json",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/site/locales/tr.json",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/site/locales/zh-CN.json",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/locales/$%7Bt%7D.json",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/site/locales/$%7Bt%7D.json",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/node_modules/@huggingface/jinja/dist/index.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/backends/onnx.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/env.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/base/feature_extraction_utils.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/utils/constants.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/utils/generic.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/utils/hub.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/base/image_processors_utils.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/utils/tensor.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/utils/maths.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/utils/image.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/utils/core.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/base/processing_utils.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/configs.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/generation/configuration_utils.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/generation/logits_process.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/generation/logits_sampler.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/generation/stopping_criteria.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/generation/streamers.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/tokenizers.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/utils/dtypes.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/whisper/generation_whisper.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/whisper/common_whisper.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/audio_spectrogram_transformer/feature_extraction_audio_spectrogram_transformer.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/utils/audio.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/auto/feature_extraction_auto.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/feature_extractors.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/auto/image_processing_auto.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/image_processors.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/auto/processing_auto.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/processors.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/beit/image_processing_beit.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/bit/image_processing_bit.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/chinese_clip/image_processing_chinese_clip.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/clap/feature_extraction_clap.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/clip/image_processing_clip.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/convnext/image_processing_convnext.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/dac/feature_extraction_dac.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/encodec/feature_extraction_encodec.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/deit/image_processing_deit.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/detr/image_processing_detr.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/dinov3_vit/image_processing_dinov3_vit.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/donut/image_processing_donut.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/dpt/image_processing_dpt.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/efficientnet/image_processing_efficientnet.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/gemma3n/feature_extraction_gemma3n.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/moonshine/feature_extraction_moonshine.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/parakeet/feature_extraction_parakeet.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/pyannote/feature_extraction_pyannote.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/seamless_m4t/feature_extraction_seamless_m4t.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/snac/feature_extraction_snac.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/speecht5/feature_extraction_speecht5.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/wav2vec2/feature_extraction_wav2vec2.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/wespeaker/feature_extraction_wespeaker.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/whisper/feature_extraction_whisper.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/florence2/processing_florence2.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/gemma3n/processing_gemma3n.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/glpn/image_processing_glpn.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/grounding_dino/image_processing_grounding_dino.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/grounding_dino/processing_grounding_dino.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/idefics3/image_processing_idefics3.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/idefics3/processing_idefics3.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/janus/image_processing_janus.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/jina_clip/image_processing_jina_clip.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/llava_onevision/image_processing_llava_onevision.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/mask2former/image_processing_mask2former.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/maskformer/image_processing_maskformer.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/mobilenet_v1/image_processing_mobilenet_v1.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/mobilenet_v2/image_processing_mobilenet_v2.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/mobilenet_v3/image_processing_mobilenet_v3.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/mobilenet_v4/image_processing_mobilenet_v4.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/mobilevit/image_processing_mobilevit.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/nougat/image_processing_nougat.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/owlv2/image_processing_owlv2.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/owlvit/image_processing_owlvit.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/phi3_v/image_processing_phi3_v.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/pixtral/image_processing_pixtral.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/pvt/image_processing_pvt.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/qwen2_vl/image_processing_qwen2_vl.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/rt_detr/image_processing_rt_detr.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/sam/image_processing_sam.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/sam2/image_processing_sam2.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/sam3/image_processing_sam3.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/segformer/image_processing_segformer.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/siglip/image_processing_siglip.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/smolvlm/image_processing_smolvlm.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/swin2sr/image_processing_swin2sr.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/vit/image_processing_vit.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/vitmatte/image_processing_vitmatte.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/vitpose/image_processing_vitpose.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/yolos/image_processing_yolos.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/janus/processing_janus.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/jina_clip/processing_jina_clip.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/llava/processing_llava.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/mgp_str/processing_mgp_str.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/moonshine/processing_moonshine.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/owlvit/processing_owlvit.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/paligemma/processing_paligemma.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/phi3_v/processing_phi3_v.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/pixtral/processing_pixtral.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/pyannote/processing_pyannote.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/qwen2_vl/processing_qwen2_vl.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/sam/processing_sam.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/sam2/processing_sam2.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/smolvlm/processing_smolvlm.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/speecht5/processing_speecht5.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/ultravox/processing_ultravox.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/voxtral/processing_voxtral.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/wav2vec2/processing_wav2vec2.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/wav2vec2_with_lm/processing_wav2vec2_with_lm.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/models/whisper/processing_whisper.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/ops/registry.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/pipelines.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/utils/data-structures.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/utils/devices.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/assets/src/utils/video.js",
+    "status": "missing"
+  },
+  {
+    "url": "https://plan.video/",
+    "local": "//index.html",
+    "kind": "pages",
+    "contentType": "text/html",
+    "size": 32392,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/site/hero-clouds.webp",
+    "local": "/site/hero-clouds.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 85786,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/index-DLuwFogG.css",
+    "local": "/assets/index-DLuwFogG.css",
+    "kind": "styles",
+    "contentType": "text/css",
+    "size": 419448,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/Inter-400-Latin-C-8r1ZW2.woff2",
+    "local": "/assets/Inter-400-Latin-C-8r1ZW2.woff2",
+    "kind": "fonts",
+    "contentType": "font/woff2",
+    "size": 42952,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/plus-BxqQSezF.js",
+    "local": "/assets/plus-BxqQSezF.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 250,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/home-D-rmgeS7.js",
+    "local": "/assets/home-D-rmgeS7.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 33502,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/site-faq-BWVlDzzG.js",
+    "local": "/assets/site-faq-BWVlDzzG.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 37272,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/Icon-BePiXm0V.js",
+    "local": "/assets/Icon-BePiXm0V.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 2622,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/site-links-Bd32U4OQ.js",
+    "local": "/assets/site-links-Bd32U4OQ.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 315,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/site-section-DAr0N-Mx.js",
+    "local": "/assets/site-section-DAr0N-Mx.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 16268,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/blog-posts-Clv0AYTl.js",
+    "local": "/assets/blog-posts-Clv0AYTl.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 3900,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/arrow-right-CmwvRfvm.js",
+    "local": "/assets/arrow-right-CmwvRfvm.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 262,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/site-media-Dw0Udv8y.js",
+    "local": "/assets/site-media-Dw0Udv8y.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 5266,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/social-Bkw-or6i.js",
+    "local": "/assets/social-Bkw-or6i.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 14745,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/chevron-down-C0yaYArk.js",
+    "local": "/assets/chevron-down-C0yaYArk.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 225,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/site-words-5B3eTkj6.js",
+    "local": "/assets/site-words-5B3eTkj6.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1905,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/plugs-BibR-Q-I.js",
+    "local": "/assets/plugs-BibR-Q-I.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 2657,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/copy-DiZxK6XH.js",
+    "local": "/assets/copy-DiZxK6XH.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 333,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/arrow-up-X5cU6or3.js",
+    "local": "/assets/arrow-up-X5cU6or3.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 254,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/folder-B-ObKGJs.js",
+    "local": "/assets/folder-B-ObKGJs.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 320,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/feature-pages-DOD4ElHU.js",
+    "local": "/assets/feature-pages-DOD4ElHU.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 9283,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/chevron-right-C5uAE9Lm.js",
+    "local": "/assets/chevron-right-C5uAE9Lm.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 222,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/clock-CDApNxaY.js",
+    "local": "/assets/clock-CDApNxaY.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 266,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/square-pen-Wu1oU5LX.js",
+    "local": "/assets/square-pen-Wu1oU5LX.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 457,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/youtube-icon-BbEKwPUA.js",
+    "local": "/assets/youtube-icon-BbEKwPUA.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 5833,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/check-iWa_vb2C.js",
+    "local": "/assets/check-iWa_vb2C.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 216,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/card-colors-CMuJVety.js",
+    "local": "/assets/card-colors-CMuJVety.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 772,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/chart-column-BxtzJOqR.js",
+    "local": "/assets/chart-column-BxtzJOqR.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 372,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/briefcase-DqS3LWZg.js",
+    "local": "/assets/briefcase-DqS3LWZg.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 317,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/layers-DjbgfHKP.js",
+    "local": "/assets/layers-DjbgfHKP.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 539,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/chevron-left-DW9MXkVX.js",
+    "local": "/assets/chevron-left-DW9MXkVX.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 227,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/video-DmtucRk7.js",
+    "local": "/assets/video-DmtucRk7.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 345,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/bluesky-BXujayQl.js",
+    "local": "/assets/bluesky-BXujayQl.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 3339,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/posting-times-DFV4PFWT.js",
+    "local": "/assets/posting-times-DFV4PFWT.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1332,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/time-zone-oOq_n-lW.js",
+    "local": "/assets/time-zone-oOq_n-lW.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 3092,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/thread-kVEPAk4l.js",
+    "local": "/assets/thread-kVEPAk4l.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1558,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/calendar-days-D6j6ust7.js",
+    "local": "/assets/calendar-days-D6j6ust7.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 589,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/at-sign-D0ZgOijP.js",
+    "local": "/assets/at-sign-D0ZgOijP.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 296,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/site-rail-DUx8UUxl.js",
+    "local": "/assets/site-rail-DUx8UUxl.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1265,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/site-start-bar-dk0zLpjI.js",
+    "local": "/assets/site-start-bar-dk0zLpjI.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1327,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/users-Ds7CzrLh.js",
+    "local": "/assets/users-Ds7CzrLh.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 729,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/x-BoUZMQei.js",
+    "local": "/assets/x-BoUZMQei.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 251,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/site-sky-Dj9au7Wm.js",
+    "local": "/assets/site-sky-Dj9au7Wm.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 255,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/calendar-clock-7h8iBF-1.js",
+    "local": "/assets/calendar-clock-7h8iBF-1.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 480,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/palette-CRRGCub8.js",
+    "local": "/assets/palette-CRRGCub8.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 607,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/maximize-2-CajMz48z.js",
+    "local": "/assets/maximize-2-CajMz48z.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 335,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/share-2-BFii_aHe.js",
+    "local": "/assets/share-2-BFii_aHe.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 454,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/image-plus-DTknEmnd.js",
+    "local": "/assets/image-plus-DTknEmnd.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 460,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/social-analytics-Dt5nlSQW.js",
+    "local": "/assets/social-analytics-Dt5nlSQW.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 8690,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/scissors-Do0g-ANq.js",
+    "local": "/assets/scissors-Do0g-ANq.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1055,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/crop-CpLnnXOi.js",
+    "local": "/assets/crop-CpLnnXOi.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 282,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/download-Bx4wbbLQ.js",
+    "local": "/assets/download-Bx4wbbLQ.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 329,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/crosshair-YdJyTMu0.js",
+    "local": "/assets/crosshair-YdJyTMu0.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 450,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/layout-panel-top-DdfMfY0q.js",
+    "local": "/assets/layout-panel-top-DdfMfY0q.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 384,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/site-analytics-COrtK3uz.js",
+    "local": "/assets/site-analytics-COrtK3uz.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 20466,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/sparkles-DSGoeCiV.js",
+    "local": "/assets/sparkles-DSGoeCiV.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 609,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/images-dV3qfnSm.js",
+    "local": "/assets/images-dV3qfnSm.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 747,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/repeat-Dv6oZrXt.js",
+    "local": "/assets/repeat-Dv6oZrXt.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 369,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/send-CbYgq1Yb.js",
+    "local": "/assets/send-CbYgq1Yb.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 361,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/arrow-up-right-Bo24lXAu.js",
+    "local": "/assets/arrow-up-right-Bo24lXAu.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 264,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/message-circle-DnpNKgCN.js",
+    "local": "/assets/message-circle-DnpNKgCN.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 338,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/site-assistant-BSOVYj-Y.js",
+    "local": "/assets/site-assistant-BSOVYj-Y.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 13028,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/integrations--kUsRSTk.js",
+    "local": "/assets/integrations--kUsRSTk.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 25267,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/site-hero-clip-CHe8sp9W.js",
+    "local": "/assets/site-hero-clip-CHe8sp9W.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 21753,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/mic-FDTQfzsZ.js",
+    "local": "/assets/mic-FDTQfzsZ.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 332,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/captions-B_8T8QmX.js",
+    "local": "/assets/captions-B_8T8QmX.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 330,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/site-cta-BETQYIX1.js",
+    "local": "/assets/site-cta-BETQYIX1.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1562,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/sources-D238bncs.js",
+    "local": "/assets/sources-D238bncs.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 747,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/key-round-DZv-h7jy.js",
+    "local": "/assets/key-round-DZv-h7jy.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 452,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/arrow-left-DujldmMs.js",
+    "local": "/assets/arrow-left-DujldmMs.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 262,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/layout-template-McRkd6pC.js",
+    "local": "/assets/layout-template-McRkd6pC.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1420,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/hero-colors-Bul3lHBU.js",
+    "local": "/assets/hero-colors-Bul3lHBU.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1015,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/globe-Bw1hieae.js",
+    "local": "/assets/globe-Bw1hieae.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 339,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/link-horizontal-CmQ6gIqB.js",
+    "local": "/assets/link-horizontal-CmQ6gIqB.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 367,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/sun-EPFHSY2m.js",
+    "local": "/assets/sun-EPFHSY2m.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 784,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/play-CSaqUCH8.js",
+    "local": "/assets/play-CSaqUCH8.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 287,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/handed-uploads-D91BucgZ.js",
+    "local": "/assets/handed-uploads-D91BucgZ.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 137,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/pause-D1zByrdY.js",
+    "local": "/assets/pause-D1zByrdY.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 308,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/site-more-CS4KVOYK.js",
+    "local": "/assets/site-more-CS4KVOYK.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 6119,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/site-calendar-BXUoNRrX.js",
+    "local": "/assets/site-calendar-BXUoNRrX.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 15484,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/coming-soon-CVy_Rbgs.js",
+    "local": "/assets/coming-soon-CVy_Rbgs.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 5098,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/site-stars-DPMrAdg1.js",
+    "local": "/assets/site-stars-DPMrAdg1.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1085,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/site-glass-nav-C9f-5VLi.js",
+    "local": "/assets/site-glass-nav-C9f-5VLi.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 23810,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/site-footer-C4HX1nRx.js",
+    "local": "/assets/site-footer-C4HX1nRx.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 19810,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/site-hero-BkZkyx7K.js",
+    "local": "/assets/site-hero-BkZkyx7K.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 46149,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/index-Dxnymv1f.js",
+    "local": "/assets/index-Dxnymv1f.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 482916,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/site/hero-clips/t-flick.webp",
+    "local": "/site/hero-clips/t-flick.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 12736,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/site/hero-pill.webp",
+    "local": "/site/hero-pill.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 2292,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/index-CIrag56G.js",
+    "local": "/assets/index-CIrag56G.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 457820,
+    "source": "live"
+  },
+  {
+    "url": "https://cloud.umami.is/script.js",
+    "local": "/_ext/cloud.umami.is/script.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 9490,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/site/hero-clips/t-cleans.webp",
+    "local": "/site/hero-clips/t-cleans.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 15198,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/site/hero-clips/pge4.webp",
+    "local": "/site/hero-clips/pge4.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 38444,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/site/hero-clips/t-possible.webp",
+    "local": "/site/hero-clips/t-possible.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 14092,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/site/hero-clips/t-bullets.webp",
+    "local": "/site/hero-clips/t-bullets.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 15390,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/site/hero-clips/t-stream.webp",
+    "local": "/site/hero-clips/t-stream.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 16284,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/site/clip-thumbs.webp",
+    "local": "/site/clip-thumbs.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 11360,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/site/fonts/captions/LuckiestGuy-Regular.woff2",
+    "local": "/site/fonts/captions/LuckiestGuy-Regular.woff2",
+    "kind": "fonts",
+    "contentType": "font/woff2",
+    "size": 21064,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/site/hero-clips/pge4-wide.webp",
+    "local": "/site/hero-clips/pge4-wide.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 70186,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/site/fonts/captions/Rubik-800-900.woff2",
+    "local": "/site/fonts/captions/Rubik-800-900.woff2",
+    "kind": "fonts",
+    "contentType": "font/woff2",
+    "size": 34164,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/site/fonts/captions/Rubik-Italic.woff2",
+    "local": "/site/fonts/captions/Rubik-Italic.woff2",
+    "kind": "fonts",
+    "contentType": "font/woff2",
+    "size": 19404,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/Inter-500-Latin-CshfaSbD.woff2",
+    "local": "/assets/Inter-500-Latin-CshfaSbD.woff2",
+    "kind": "fonts",
+    "contentType": "font/woff2",
+    "size": 43944,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/site/sky-yellow.webp",
+    "local": "/site/sky-yellow.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 35520,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/site/hero-clips/stream-cut.webp",
+    "local": "/site/hero-clips/stream-cut.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 19406,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/Inter-Variable-Latin-BRubsOPF.woff2",
+    "local": "/assets/Inter-Variable-Latin-BRubsOPF.woff2",
+    "kind": "fonts",
+    "contentType": "font/woff2",
+    "size": 115400,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/Inter-Italic-Variable-Latin-6PY9fATd.woff2",
+    "local": "/assets/Inter-Italic-Variable-Latin-6PY9fATd.woff2",
+    "kind": "fonts",
+    "contentType": "font/woff2",
+    "size": 128008,
+    "source": "live"
+  },
+  {
+    "url": "https://gateway.umami.is/api/send",
+    "local": "/_remake/net/9cb2b76c82ac.json",
+    "kind": "api",
+    "contentType": "application/json",
+    "size": 15,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/site/hero-clips/nick-cap.webp",
+    "local": "/site/hero-clips/nick-cap.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 12890,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/Inter-Variable-B7TdD1gf.woff2",
+    "local": "/assets/Inter-Variable-B7TdD1gf.woff2",
+    "kind": "fonts",
+    "contentType": "font/woff2",
+    "size": 349392,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/site/hero-clouds-phone.webp",
+    "local": "/site/hero-clouds-phone.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 49876,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/site/edit-film.webp",
+    "local": "/site/edit-film.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 63464,
+    "source": "live"
+  },
+  {
+    "url": "https://gateway.umami.is/api/send",
+    "local": "/_remake/net/32edef813fed.json",
+    "kind": "api",
+    "contentType": "application/json",
+    "size": 15,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/site/sky-lavender.webp",
+    "local": "/site/sky-lavender.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 38080,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/site/sunset.webp",
+    "local": "/site/sunset.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 19148,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/site/sky-pink.webp",
+    "local": "/site/sky-pink.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 30444,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/mark.svg?v=2",
+    "local": "/mark.svg",
+    "kind": "images",
+    "contentType": "image/svg+xml",
+    "size": 1623,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/apple-touch-icon.png?v=2",
+    "local": "/apple-touch-icon.png",
+    "kind": "images",
+    "contentType": "image/png",
+    "size": 4075,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/Geist-Variable-Latin-BhBRhani.woff2",
+    "local": "/assets/Geist-Variable-Latin-BhBRhani.woff2",
+    "kind": "fonts",
+    "contentType": "font/woff2",
+    "size": 37148,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/og.png?v=4",
+    "local": "/og.png",
+    "kind": "images",
+    "contentType": "image/png",
+    "size": 1214288,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/apple-touch-icon.png",
+    "local": "/apple-touch-icon__5239b4c0.png",
+    "kind": "images",
+    "contentType": "image/png",
+    "size": 4075,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/Inter-Italic-Variable-UImPUwim.woff2",
+    "local": "/assets/Inter-Italic-Variable-UImPUwim.woff2",
+    "kind": "fonts",
+    "contentType": "font/woff2",
+    "size": 385104,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/PlanvideoTextSerif-BwdOh08A.woff2",
+    "local": "/assets/PlanvideoTextSerif-BwdOh08A.woff2",
+    "kind": "fonts",
+    "contentType": "font/woff2",
+    "size": 19012,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/Geist-Variable-Bj2R_7yk.woff2",
+    "local": "/assets/Geist-Variable-Bj2R_7yk.woff2",
+    "kind": "fonts",
+    "contentType": "font/woff2",
+    "size": 69652,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/Geist-Italic-Variable-B73BBqMU.woff2",
+    "local": "/assets/Geist-Italic-Variable-B73BBqMU.woff2",
+    "kind": "fonts",
+    "contentType": "font/woff2",
+    "size": 73124,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/JetBrainsMono-Variable-Latin-BygSga8y.woff2",
+    "local": "/assets/JetBrainsMono-Variable-Latin-BygSga8y.woff2",
+    "kind": "fonts",
+    "contentType": "font/woff2",
+    "size": 59020,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/JetBrainsMono-Variable-R0IfPQ9s.woff2",
+    "local": "/assets/JetBrainsMono-Variable-R0IfPQ9s.woff2",
+    "kind": "fonts",
+    "contentType": "font/woff2",
+    "size": 113444,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/de-CjuUQ01x.js",
+    "local": "/assets/de-CjuUQ01x.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 324186,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/es-DvQMr2b_.js",
+    "local": "/assets/es-DvQMr2b_.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 327106,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/fr-DnHtGQC0.js",
+    "local": "/assets/fr-DnHtGQC0.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 339630,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/it-qxd6zLWm.js",
+    "local": "/assets/it-qxd6zLWm.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 322774,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/ja-BOBmyBib.js",
+    "local": "/assets/ja-BOBmyBib.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 365100,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/ko-GGt9k9u-.js",
+    "local": "/assets/ko-GGt9k9u-.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 339109,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/nl-CKR44H6m.js",
+    "local": "/assets/nl-CKR44H6m.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 316348,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/pl-CY2UxBoX.js",
+    "local": "/assets/pl-CY2UxBoX.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 333560,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/pt-BR-B5AvvqZ3.js",
+    "local": "/assets/pt-BR-B5AvvqZ3.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 324375,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/tr-Dr6hp6PR.js",
+    "local": "/assets/tr-Dr6hp6PR.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 314215,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/zh-CN-DAYVgIyc.js",
+    "local": "/assets/zh-CN-DAYVgIyc.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 301147,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/de-LtTkmx5I.js",
+    "local": "/assets/de-LtTkmx5I.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 414344,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/es-D7CB3xop.js",
+    "local": "/assets/es-D7CB3xop.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 413757,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/fr-CPEvECeA.js",
+    "local": "/assets/fr-CPEvECeA.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 431480,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/it-Bv9uQaDC.js",
+    "local": "/assets/it-Bv9uQaDC.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 405500,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/ja-ChxfBGm5.js",
+    "local": "/assets/ja-ChxfBGm5.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 464497,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/ko-cn7Xuq2m.js",
+    "local": "/assets/ko-cn7Xuq2m.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 433617,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/nl-C_86kxz-.js",
+    "local": "/assets/nl-C_86kxz-.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 403167,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/pl-BE_arwlS.js",
+    "local": "/assets/pl-BE_arwlS.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 408984,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/pt-BR-DddC1vS3.js",
+    "local": "/assets/pt-BR-DddC1vS3.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 406321,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/tr-BBrJpS_u.js",
+    "local": "/assets/tr-BBrJpS_u.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 412048,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/zh-CN-QhL7hX9c.js",
+    "local": "/assets/zh-CN-QhL7hX9c.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 391597,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/action-bar-spotlight-small-MupvSir_.js",
+    "local": "/assets/action-bar-spotlight-small-MupvSir_.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 753,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/action-bar-spotlight-sA4EDUj6.js",
+    "local": "/assets/action-bar-spotlight-sA4EDUj6.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 885,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/add-marker-BGJzidlH.js",
+    "local": "/assets/add-marker-BGJzidlH.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 584,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/adjustment-layer-DP_czCSB.js",
+    "local": "/assets/adjustment-layer-DP_czCSB.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1790,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/agent.claude-code-VdJBGtNU.js",
+    "local": "/assets/agent.claude-code-VdJBGtNU.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 521,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/agent.codex-BLBQRlUK.js",
+    "local": "/assets/agent.codex-BLBQRlUK.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1276,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/agent.cursor-BOzOw3cd.js",
+    "local": "/assets/agent.cursor-BOzOw3cd.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 594,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/agent.devin-windsurf-Dc3Zn2KO.js",
+    "local": "/assets/agent.devin-windsurf-Dc3Zn2KO.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 2879,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/agent.google-antigravity-Bc6i04PZ.js",
+    "local": "/assets/agent.google-antigravity-Bc6i04PZ.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 479,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/agent.google-gemini-cli-B_N1D7bT.js",
+    "local": "/assets/agent.google-gemini-cli-B_N1D7bT.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 599,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/agent.opencode-BkHgfg_3.js",
+    "local": "/assets/agent.opencode-BkHgfg_3.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 332,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/agent.vscode-copilot-B2ZvjY4U.js",
+    "local": "/assets/agent.vscode-copilot-B2ZvjY4U.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1661,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/ai-generate-Boc4aQXf.js",
+    "local": "/assets/ai-generate-Boc4aQXf.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1333,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/ai-mcp-cli-CPt78FLs.js",
+    "local": "/assets/ai-mcp-cli-CPt78FLs.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 847,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/alert-warning-C69HgK1K.js",
+    "local": "/assets/alert-warning-C69HgK1K.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 451,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/all-media-types-DVWpmuPs.js",
+    "local": "/assets/all-media-types-DVWpmuPs.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 886,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/analytics-QfUQyKbt.js",
+    "local": "/assets/analytics-QfUQyKbt.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 548,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/anchor-align-bottom-center-Bdlel_RP.js",
+    "local": "/assets/anchor-align-bottom-center-Bdlel_RP.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 438,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/anchor-align-bottom-left-COwMUP-i.js",
+    "local": "/assets/anchor-align-bottom-left-COwMUP-i.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 470,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/anchor-align-bottom-right-BRlUFdaf.js",
+    "local": "/assets/anchor-align-bottom-right-BRlUFdaf.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 467,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/anchor-align-center-CfjJbwMG.js",
+    "local": "/assets/anchor-align-center-CfjJbwMG.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 556,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/anchor-align-left-CxHhJRg6.js",
+    "local": "/assets/anchor-align-left-CxHhJRg6.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 471,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/anchor-align-right-CxHhJRg6.js",
+    "local": "/assets/anchor-align-right-CxHhJRg6.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 471,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/anchor-align-top-center-CFUburVm.js",
+    "local": "/assets/anchor-align-top-center-CFUburVm.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 438,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/anchor-align-top-left-BrA66lAu.js",
+    "local": "/assets/anchor-align-top-left-BrA66lAu.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 472,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/anchor-align-top-right-uNxwoM3z.js",
+    "local": "/assets/anchor-align-top-right-uNxwoM3z.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 471,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/apple-BkjL0c4r.js",
+    "local": "/assets/apple-BkjL0c4r.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1421,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/arrow-left-Dhtdm-sX.js",
+    "local": "/assets/arrow-left-Dhtdm-sX.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 410,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/arrow-right-small-BIrjNOpf.js",
+    "local": "/assets/arrow-right-small-BIrjNOpf.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 425,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/arrow-right-DwN1URTd.js",
+    "local": "/assets/arrow-right-DwN1URTd.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 411,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/arrow-scale-BXm1likG.js",
+    "local": "/assets/arrow-scale-BXm1likG.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 541,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/arrow-top-MOSkABuu.js",
+    "local": "/assets/arrow-top-MOSkABuu.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 414,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/ask-chat-DXSx2sz5.js",
+    "local": "/assets/ask-chat-DXSx2sz5.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 629,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/aspect-ratio-1-1-DJ_1KfrO.js",
+    "local": "/assets/aspect-ratio-1-1-DJ_1KfrO.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 295,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/aspect-ratio-16-9-2T3bFuhZ.js",
+    "local": "/assets/aspect-ratio-16-9-2T3bFuhZ.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 296,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/aspect-ratio-3-4-DMm81cMl.js",
+    "local": "/assets/aspect-ratio-3-4-DMm81cMl.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 400,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/aspect-ratio-4-3-C-ZRBOvP.js",
+    "local": "/assets/aspect-ratio-4-3-C-ZRBOvP.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 396,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/aspect-ratio-9-16-DGQREo3-.js",
+    "local": "/assets/aspect-ratio-9-16-DGQREo3-.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 334,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/assets-CouyhZIl.js",
+    "local": "/assets/assets-CouyhZIl.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 707,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/attachment-Cj84gAas.js",
+    "local": "/assets/attachment-Cj84gAas.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 478,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/audio-off-DaZzIMRR.js",
+    "local": "/assets/audio-off-DaZzIMRR.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 802,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/audio-on-s_HzGJ-4.js",
+    "local": "/assets/audio-on-s_HzGJ-4.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 827,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/audio-small-pqPe44kc.js",
+    "local": "/assets/audio-small-pqPe44kc.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 531,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/audio-C0_sKsmy.js",
+    "local": "/assets/audio-C0_sKsmy.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 761,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/ban-CPy91v9D.js",
+    "local": "/assets/ban-CPy91v9D.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 493,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/bar-bottom-closed-DdxCQDJP.js",
+    "local": "/assets/bar-bottom-closed-DdxCQDJP.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 429,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/bar-bottom-open-By_sUIca.js",
+    "local": "/assets/bar-bottom-open-By_sUIca.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 388,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/bar-left-closed-DJr4KZ2d.js",
+    "local": "/assets/bar-left-closed-DJr4KZ2d.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 427,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/bar-left-open-BPktZlII.js",
+    "local": "/assets/bar-left-open-BPktZlII.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 389,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/bar-right-closed-Cj-tgwIA.js",
+    "local": "/assets/bar-right-closed-Cj-tgwIA.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 428,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/bar-right-open-C8et5AfY.js",
+    "local": "/assets/bar-right-open-C8et5AfY.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 388,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/bell-6FpWiyh3.js",
+    "local": "/assets/bell-6FpWiyh3.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 564,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/billing-DEZPbnG2.js",
+    "local": "/assets/billing-DEZPbnG2.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 822,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/blending-mode-default-_RwHWp7O.js",
+    "local": "/assets/blending-mode-default-_RwHWp7O.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 328,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/blending-mode-set-BmwiRrFZ.js",
+    "local": "/assets/blending-mode-set-BmwiRrFZ.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 393,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/calendar-C_vJ74ej.js",
+    "local": "/assets/calendar-C_vJ74ej.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 822,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/captions-small-Bg6hZ_SN.js",
+    "local": "/assets/captions-small-Bg6hZ_SN.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 478,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/captions-BmS5TdSs.js",
+    "local": "/assets/captions-BmS5TdSs.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 518,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/caret-down-DXWlRfeQ.js",
+    "local": "/assets/caret-down-DXWlRfeQ.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 331,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/caret-left-DL6WLGoP.js",
+    "local": "/assets/caret-left-DL6WLGoP.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 330,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/caret-right-BCx-_noI.js",
+    "local": "/assets/caret-right-BCx-_noI.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 332,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/change-track-mode-BAdpRjTY.js",
+    "local": "/assets/change-track-mode-BAdpRjTY.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 643,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/chevron-down-CduIm088.js",
+    "local": "/assets/chevron-down-CduIm088.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 420,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/chevron-left-XbM7nERJ.js",
+    "local": "/assets/chevron-left-XbM7nERJ.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 417,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/chevron-right-CNiIREFb.js",
+    "local": "/assets/chevron-right-CNiIREFb.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 422,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/chrome-CvLTnU6b.js",
+    "local": "/assets/chrome-CvLTnU6b.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1420,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/circle-check-C2ayGR9X.js",
+    "local": "/assets/circle-check-C2ayGR9X.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 510,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/claude-code-DHLvtyON.js",
+    "local": "/assets/claude-code-DHLvtyON.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 469,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/claude-B3qSG7rt.js",
+    "local": "/assets/claude-B3qSG7rt.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1657,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/clear-input-o-uYJyAJ.js",
+    "local": "/assets/clear-input-o-uYJyAJ.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 536,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/clipboard-BPyrvHV5.js",
+    "local": "/assets/clipboard-BPyrvHV5.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 686,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/clock-BcOuzUlU.js",
+    "local": "/assets/clock-BcOuzUlU.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 452,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/close-remove-small-CtOofLmt.js",
+    "local": "/assets/close-remove-small-CtOofLmt.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 437,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/close-remove-B6JIeijc.js",
+    "local": "/assets/close-remove-B6JIeijc.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 446,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/cloud-BHZ0A83U.js",
+    "local": "/assets/cloud-BHZ0A83U.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 356,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/codex-2FbgnT9o.js",
+    "local": "/assets/codex-2FbgnT9o.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1247,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/color-grade-CJkMRB6M.js",
+    "local": "/assets/color-grade-CJkMRB6M.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 2142,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/conductor-DsdwFPP3.js",
+    "local": "/assets/conductor-DsdwFPP3.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1145,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/confirm-check-HIy8bCXj.js",
+    "local": "/assets/confirm-check-HIy8bCXj.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 425,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/context-CwA854yS.js",
+    "local": "/assets/context-CwA854yS.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 594,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/controls-add-marker-pA7BVcgq.js",
+    "local": "/assets/controls-add-marker-pA7BVcgq.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 582,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/controls-export-current-frame-camera-B4UFsGYL.js",
+    "local": "/assets/controls-export-current-frame-camera-B4UFsGYL.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 866,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/controls-loop-DPIyXW2g.js",
+    "local": "/assets/controls-loop-DPIyXW2g.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 691,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/controls-no-loop-BnsaX6G1.js",
+    "local": "/assets/controls-no-loop-BnsaX6G1.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1033,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/controls-pause-BuVVstci.js",
+    "local": "/assets/controls-pause-BuVVstci.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 367,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/controls-play-D061ZHNB.js",
+    "local": "/assets/controls-play-D061ZHNB.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 423,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/controls-speed-C300rc_9.js",
+    "local": "/assets/controls-speed-C300rc_9.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 503,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/controls-split-B8sNO6av.js",
+    "local": "/assets/controls-split-B8sNO6av.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 896,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/corner-radius-all-separate-BvZ1FN2v.js",
+    "local": "/assets/corner-radius-all-separate-BvZ1FN2v.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1446,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/corner-radius-all-single-B-4Hwgl7.js",
+    "local": "/assets/corner-radius-all-single-B-4Hwgl7.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1239,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/corner-radius-all-CWN1bzHp.js",
+    "local": "/assets/corner-radius-all-CWN1bzHp.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1483,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/corner-radius-bottom-left-BwAOWiQX.js",
+    "local": "/assets/corner-radius-bottom-left-BwAOWiQX.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1532,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/corner-radius-bottom-right-BAA4QBQl.js",
+    "local": "/assets/corner-radius-bottom-right-BAA4QBQl.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1527,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/corner-radius-top-left-CmDHcpWt.js",
+    "local": "/assets/corner-radius-top-left-CmDHcpWt.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1529,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/corner-radius-top-right-Dk4CpJgl.js",
+    "local": "/assets/corner-radius-top-right-Dk4CpJgl.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1532,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/cursor-rotate-bottom-left-DTB70Rkn.js",
+    "local": "/assets/cursor-rotate-bottom-left-DTB70Rkn.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1114,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/cursor-rotate-bottom-right-BjLhjTkj.js",
+    "local": "/assets/cursor-rotate-bottom-right-BjLhjTkj.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1113,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/cursor-rotate-top-left-xTxUBVvu.js",
+    "local": "/assets/cursor-rotate-top-left-xTxUBVvu.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1111,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/cursor-rotate-top-right-BPYT3nt2.js",
+    "local": "/assets/cursor-rotate-top-right-BPYT3nt2.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1109,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/cursor-BHR4jS6p.js",
+    "local": "/assets/cursor-BHR4jS6p.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 586,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/dapi-cli-C7JZfKwA.js",
+    "local": "/assets/dapi-cli-C7JZfKwA.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 494,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/diffusion-project-file-CoL5TsPR.js",
+    "local": "/assets/diffusion-project-file-CoL5TsPR.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 493,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/distribute-center-horizontal-DtVR4LST.js",
+    "local": "/assets/distribute-center-horizontal-DtVR4LST.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 550,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/distribute-center-vertical-Blo8c4NZ.js",
+    "local": "/assets/distribute-center-vertical-Blo8c4NZ.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 554,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/document-eA76JNTN.js",
+    "local": "/assets/document-eA76JNTN.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 649,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/dot-DpYsBDA7.js",
+    "local": "/assets/dot-DpYsBDA7.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 249,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/download-CXbf7Qsp.js",
+    "local": "/assets/download-CXbf7Qsp.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 538,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/duration-DkZcPIBD.js",
+    "local": "/assets/duration-DkZcPIBD.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 465,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/edit-video-D5kg-2VW.js",
+    "local": "/assets/edit-video-D5kg-2VW.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 760,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/email-R76mQuAN.js",
+    "local": "/assets/email-R76mQuAN.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 685,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/external-link-CwRJCKB1.js",
+    "local": "/assets/external-link-CwRJCKB1.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 804,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/eye-off-Df19Ln7r.js",
+    "local": "/assets/eye-off-Df19Ln7r.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 758,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/eye-on-vFotcc3f.js",
+    "local": "/assets/eye-on-vFotcc3f.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 634,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/favorite-C1GnxK9o.js",
+    "local": "/assets/favorite-C1GnxK9o.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 959,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/favorited-D6ubKh1_.js",
+    "local": "/assets/favorited-D6ubKh1_.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 600,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/fill.gradient-D75L3iRq.js",
+    "local": "/assets/fill.gradient-D75L3iRq.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 728,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/fill.media-BrsP7r7f.js",
+    "local": "/assets/fill.media-BrsP7r7f.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 869,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/fill.solid-color-DEjgUAtM.js",
+    "local": "/assets/fill.solid-color-DEjgUAtM.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 471,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/film-video-export-BaNtUU2G.js",
+    "local": "/assets/film-video-export-BaNtUU2G.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 763,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/flip-horizontal-BLG3NHAy.js",
+    "local": "/assets/flip-horizontal-BLG3NHAy.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 383,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/flip-vertical-Dn6dxMi5.js",
+    "local": "/assets/flip-vertical-Dn6dxMi5.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 385,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/folder-thumbnail-AS2fb77L.js",
+    "local": "/assets/folder-thumbnail-AS2fb77L.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 355,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/folders-icon-BFDBizVa.js",
+    "local": "/assets/folders-icon-BFDBizVa.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 5906,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/frame-sequence-small-H2rIyxkz.js",
+    "local": "/assets/frame-sequence-small-H2rIyxkz.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 603,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/frame-DfW_ltdx.js",
+    "local": "/assets/frame-DfW_ltdx.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 612,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/fx-YPEWrLvG.js",
+    "local": "/assets/fx-YPEWrLvG.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 998,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/generate-audio-_0rPQ7hx.js",
+    "local": "/assets/generate-audio-_0rPQ7hx.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 821,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/generate-CVX5AcgJ.js",
+    "local": "/assets/generate-CVX5AcgJ.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 379,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/github-kjkQU9-N.js",
+    "local": "/assets/github-kjkQU9-N.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1036,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/google-COzyly8x.js",
+    "local": "/assets/google-COzyly8x.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 853,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/gpt-codex-Btb5FZLc.js",
+    "local": "/assets/gpt-codex-Btb5FZLc.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1407,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/group-DTiUB6xH.js",
+    "local": "/assets/group-DTiUB6xH.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 790,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/grow-auto-height-CZZfexqt.js",
+    "local": "/assets/grow-auto-height-CZZfexqt.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 627,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/grow-auto-width-DuLJ4JNU.js",
+    "local": "/assets/grow-auto-width-DuLJ4JNU.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 666,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/grow-fixed-size-COON0zUd.js",
+    "local": "/assets/grow-fixed-size-COON0zUd.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 675,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/hand-Du64ivcU.js",
+    "local": "/assets/hand-Du64ivcU.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 2524,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/help-BOfKxB80.js",
+    "local": "/assets/help-BOfKxB80.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 864,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/history-oNSn1Tnx.js",
+    "local": "/assets/history-oNSn1Tnx.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 604,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/home-DyQvnib0.js",
+    "local": "/assets/home-DyQvnib0.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 580,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/horizontal-align-center-BYCNbaRt.js",
+    "local": "/assets/horizontal-align-center-BYCNbaRt.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 421,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/horizontal-align-left-on1BYPrz.js",
+    "local": "/assets/horizontal-align-left-on1BYPrz.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 418,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/horizontal-align-right-BBYcUdj-.js",
+    "local": "/assets/horizontal-align-right-BBYcUdj-.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 419,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/html-small-BX10K4Vd.js",
+    "local": "/assets/html-small-BX10K4Vd.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 561,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/icon.24.tool.blade-small-OrkeA3NC.js",
+    "local": "/assets/icon.24.tool.blade-small-OrkeA3NC.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1198,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/icon.24.tool.blade-YZ4p_rIF.js",
+    "local": "/assets/icon.24.tool.blade-YZ4p_rIF.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1148,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/image-small-Br70LhbK.js",
+    "local": "/assets/image-small-Br70LhbK.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 744,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/image-B0x3h0rg.js",
+    "local": "/assets/image-B0x3h0rg.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 839,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/info-CfMqF9LN.js",
+    "local": "/assets/info-CfMqF9LN.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 476,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/keyboard-shortcut-DiiuUpXI.js",
+    "local": "/assets/keyboard-shortcut-DiiuUpXI.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 855,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/keyframe-default-BXsaLCZn.js",
+    "local": "/assets/keyframe-default-BXsaLCZn.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 445,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/keyframe-go-to-next-CJSLuX8v.js",
+    "local": "/assets/keyframe-go-to-next-CJSLuX8v.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 265,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/keyframe-go-to-previous-CMOun932.js",
+    "local": "/assets/keyframe-go-to-previous-CMOun932.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 263,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/keyframe-indicator-default-3Z2KoGBu.js",
+    "local": "/assets/keyframe-indicator-default-3Z2KoGBu.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 439,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/keyframe-set-end-s1iCrmvW.js",
+    "local": "/assets/keyframe-set-end-s1iCrmvW.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 437,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/keyframe-set-start-BH41A9J0.js",
+    "local": "/assets/keyframe-set-start-BH41A9J0.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 434,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/keyframe-set-DO1nVC5R.js",
+    "local": "/assets/keyframe-set-DO1nVC5R.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 406,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/language-02gfgaYT.js",
+    "local": "/assets/language-02gfgaYT.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 499,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/large-bfl-YnVAzOW3.js",
+    "local": "/assets/large-bfl-YnVAzOW3.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 426,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/large-bytedance-DK0J-WWd.js",
+    "local": "/assets/large-bytedance-DK0J-WWd.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 854,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/large-elevenlabs-BxpqmO6g.js",
+    "local": "/assets/large-elevenlabs-BxpqmO6g.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 268,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/large-google-5zBy4Hx7.js",
+    "local": "/assets/large-google-5zBy4Hx7.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 753,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/large-hailuo-fd0T84yY.js",
+    "local": "/assets/large-hailuo-fd0T84yY.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1606,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/large-kling-CPJmISGE.js",
+    "local": "/assets/large-kling-CPJmISGE.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 2826,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/large-openai-Bb_R_DjV.js",
+    "local": "/assets/large-openai-Bb_R_DjV.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1658,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/large-timeline-Bf-AKQYf.js",
+    "local": "/assets/large-timeline-Bf-AKQYf.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 499,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/large-wan-DuznIH8u.js",
+    "local": "/assets/large-wan-DuznIH8u.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1697,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/layers-CTv4XOxN.js",
+    "local": "/assets/layers-CTv4XOxN.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 810,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/line-join-bevel-mzaeGBOc.js",
+    "local": "/assets/line-join-bevel-mzaeGBOc.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 332,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/line-join-miter-NfSa127N.js",
+    "local": "/assets/line-join-miter-NfSa127N.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 308,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/line-join-round-D33Qml5W.js",
+    "local": "/assets/line-join-round-D33Qml5W.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 533,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/link-D6bALMpA.js",
+    "local": "/assets/link-D6bALMpA.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 548,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/list-COS0_Bsq.js",
+    "local": "/assets/list-COS0_Bsq.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 569,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/lock-closed-small-D7QVcrOU.js",
+    "local": "/assets/lock-closed-small-D7QVcrOU.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 646,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/lock-closed-DrvIn9T7.js",
+    "local": "/assets/lock-closed-DrvIn9T7.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 625,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/lock-open-CLmI5UFr.js",
+    "local": "/assets/lock-open-CLmI5UFr.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 651,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/loop-CBD6XVHb.js",
+    "local": "/assets/loop-CBD6XVHb.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 691,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/mac-device-Y3QYsmWE.js",
+    "local": "/assets/mac-device-Y3QYsmWE.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 563,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/marker-DhWGGBaj.js",
+    "local": "/assets/marker-DhWGGBaj.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 382,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/mask-small-DZzHK4E1.js",
+    "local": "/assets/mask-small-DZzHK4E1.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 581,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/media-audio-BP-Kv3ue.js",
+    "local": "/assets/media-audio-BP-Kv3ue.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 827,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/media-fit-type-B4lmSZlq.js",
+    "local": "/assets/media-fit-type-B4lmSZlq.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 724,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/media-image-NsEMHcnh.js",
+    "local": "/assets/media-image-NsEMHcnh.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 839,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/minus-MkufI2yc.js",
+    "local": "/assets/minus-MkufI2yc.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 332,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/mixer-vertical-BuBfnhRi.js",
+    "local": "/assets/mixer-vertical-BuBfnhRi.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 562,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/more-three-dots-small-horizontal-FjBhji-U.js",
+    "local": "/assets/more-three-dots-small-horizontal-FjBhji-U.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 346,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/more-three-dots-small-CG6sjCPF.js",
+    "local": "/assets/more-three-dots-small-CG6sjCPF.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 342,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/more-three-dots-BTCeucpQ.js",
+    "local": "/assets/more-three-dots-BTCeucpQ.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 437,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/motion-lKjziXEb.js",
+    "local": "/assets/motion-lKjziXEb.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 633,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/move-small-Di2XkjYe.js",
+    "local": "/assets/move-small-Di2XkjYe.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 437,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/move-BI7mAZ_o.js",
+    "local": "/assets/move-BI7mAZ_o.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 460,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/mute-KKuEFGcv.js",
+    "local": "/assets/mute-KKuEFGcv.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 353,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/navigation.folder-open-CO6sbIkb.js",
+    "local": "/assets/navigation.folder-open-CO6sbIkb.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 847,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/navigation.folder-CS0IgspD.js",
+    "local": "/assets/navigation.folder-CS0IgspD.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 688,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/no-loop-z7zYPsBv.js",
+    "local": "/assets/no-loop-z7zYPsBv.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1033,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/password-lock-BPYOPkYC.js",
+    "local": "/assets/password-lock-BPYOPkYC.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 909,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/pause-yc6YxyEM.js",
+    "local": "/assets/pause-yc6YxyEM.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 367,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/pin-left-right-D9Qm35ko.js",
+    "local": "/assets/pin-left-right-D9Qm35ko.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 359,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/pin-top-bottom-Bno5l9SZ.js",
+    "local": "/assets/pin-top-bottom-Bno5l9SZ.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 359,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/play-kiArzqDE.js",
+    "local": "/assets/play-kiArzqDE.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 423,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/plus-add-small-B6ZZE7eS.js",
+    "local": "/assets/plus-add-small-B6ZZE7eS.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 412,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/plus-add-BgxFqR13.js",
+    "local": "/assets/plus-add-BgxFqR13.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 372,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/plus-square-CEiLZM2M.js",
+    "local": "/assets/plus-square-CEiLZM2M.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 598,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/preferences-adjust-dk-0vri5.js",
+    "local": "/assets/preferences-adjust-dk-0vri5.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 701,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/presets-small-XB5OsBrE.js",
+    "local": "/assets/presets-small-XB5OsBrE.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 774,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/prop-dB-tXLyHfZZ.js",
+    "local": "/assets/prop-dB-tXLyHfZZ.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1211,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/prop-height-CVuLUOb2.js",
+    "local": "/assets/prop-height-CVuLUOb2.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 301,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/prop-mute-CppMqnDQ.js",
+    "local": "/assets/prop-mute-CppMqnDQ.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 353,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/prop-percentage-bD882UsB.js",
+    "local": "/assets/prop-percentage-bD882UsB.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1060,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/prop-solo-DNbk7j7H.js",
+    "local": "/assets/prop-solo-DNbk7j7H.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 927,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/prop-width-HiPmh7K7.js",
+    "local": "/assets/prop-width-HiPmh7K7.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 370,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/prop-x-position-DxFXJtyE.js",
+    "local": "/assets/prop-x-position-DxFXJtyE.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 374,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/prop-y-position-B4dfTaRs.js",
+    "local": "/assets/prop-y-position-B4dfTaRs.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 316,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/quick-actions-spotlight-9XLljxjH.js",
+    "local": "/assets/quick-actions-spotlight-9XLljxjH.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 868,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/razor-small-DKoJdos-.js",
+    "local": "/assets/razor-small-DKoJdos-.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 870,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/razor-CS3yl4FX.js",
+    "local": "/assets/razor-CS3yl4FX.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 884,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/record-BFtl-8bB.js",
+    "local": "/assets/record-BFtl-8bB.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 505,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/rectangle-small-pDhjISk5.js",
+    "local": "/assets/rectangle-small-pDhjISk5.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 325,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/replace-CJDI6ZFt.js",
+    "local": "/assets/replace-CJDI6ZFt.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 915,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/rerun-FVUErRyP.js",
+    "local": "/assets/rerun-FVUErRyP.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 435,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/resize-ew-cursor-B2KC2sDi.js",
+    "local": "/assets/resize-ew-cursor-B2KC2sDi.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1024,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/resize-nesw-cursor-Brk2Jp4D.js",
+    "local": "/assets/resize-nesw-cursor-Brk2Jp4D.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1087,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/resolution-e8tktCkQ.js",
+    "local": "/assets/resolution-e8tktCkQ.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 588,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/reuse-settings-CsX6oc6P.js",
+    "local": "/assets/reuse-settings-CsX6oc6P.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 561,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/rotate-90-P4-Z8mV_.js",
+    "local": "/assets/rotate-90-P4-Z8mV_.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 761,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/rotate-angle-CfaXEXh-.js",
+    "local": "/assets/rotate-angle-CfaXEXh-.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 616,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/rotation-cursor-CfyKiMBa.js",
+    "local": "/assets/rotation-cursor-CfyKiMBa.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1406,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/scale-individual-axes-Dj62I-q2.js",
+    "local": "/assets/scale-individual-axes-Dj62I-q2.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 846,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/scale-size-CJxiUCij.js",
+    "local": "/assets/scale-size-CJxiUCij.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1032,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/scene-frame-small-CKApesq3.js",
+    "local": "/assets/scene-frame-small-CKApesq3.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 438,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/search-rkG1jOC1.js",
+    "local": "/assets/search-rkG1jOC1.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 403,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/sequence-CJNRVTcw.js",
+    "local": "/assets/sequence-CJNRVTcw.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1113,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/settings-CpQ5YM0Y.js",
+    "local": "/assets/settings-CpQ5YM0Y.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1606,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/shapes-sWuY4vdV.js",
+    "local": "/assets/shapes-sWuY4vdV.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 638,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/sidebar-right-aMk7dCH0.js",
+    "local": "/assets/sidebar-right-aMk7dCH0.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 421,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/sidebar-timeline-zV5KgAMl.js",
+    "local": "/assets/sidebar-timeline-zV5KgAMl.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 422,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/sidebar-GaNde0rD.js",
+    "local": "/assets/sidebar-GaNde0rD.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 426,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/small-timeline-Cc2eRcOv.js",
+    "local": "/assets/small-timeline-Cc2eRcOv.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 496,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/social.apple-DZj95p-a.js",
+    "local": "/assets/social.apple-DZj95p-a.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1536,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/social.github-CY4tyroS.js",
+    "local": "/assets/social.github-CY4tyroS.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 801,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/social.google-DghbkXIZ.js",
+    "local": "/assets/social.google-DghbkXIZ.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 601,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/solo-CuIYQrA2.js",
+    "local": "/assets/solo-CuIYQrA2.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 927,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/spinner-loader-BtZD_YZV.js",
+    "local": "/assets/spinner-loader-BtZD_YZV.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 318,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/split-D2ZYQ3Mk.js",
+    "local": "/assets/split-D2ZYQ3Mk.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 896,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/stop-WRxW6kPx.js",
+    "local": "/assets/stop-WRxW6kPx.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 267,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/switch-flip-DeeA6wDS.js",
+    "local": "/assets/switch-flip-DeeA6wDS.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 831,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/test-keyframe-default-DxTmbFa-.js",
+    "local": "/assets/test-keyframe-default-DxTmbFa-.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 597,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/test-keyframe-set-CjNSKqWb.js",
+    "local": "/assets/test-keyframe-set-CjNSKqWb.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 641,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/text-small-CFEWkss6.js",
+    "local": "/assets/text-small-CFEWkss6.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 368,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/text.align-bottom-7tPv7Nxm.js",
+    "local": "/assets/text.align-bottom-7tPv7Nxm.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 536,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/text.align-center-DEHbNoyB.js",
+    "local": "/assets/text.align-center-DEHbNoyB.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 507,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/text.align-left-B8wUOeuk.js",
+    "local": "/assets/text.align-left-B8wUOeuk.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 358,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/text.align-middle-8QOFNhIO.js",
+    "local": "/assets/text.align-middle-8QOFNhIO.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1132,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/text.align-right-CRHPsbiw.js",
+    "local": "/assets/text.align-right-CRHPsbiw.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 357,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/text.align-top-vhY5wOJb.js",
+    "local": "/assets/text.align-top-vhY5wOJb.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 544,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/text.letter-spacing-B8dtPr7V.js",
+    "local": "/assets/text.letter-spacing-B8dtPr7V.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 498,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/text.line-height-CVduPwCY.js",
+    "local": "/assets/text.line-height-CVduPwCY.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 496,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/text-ZAp1BWsr.js",
+    "local": "/assets/text-ZAp1BWsr.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 483,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/theme-O7R_EDWY.js",
+    "local": "/assets/theme-O7R_EDWY.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 331,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/timeline-sequence-small-qhIf_hlQ.js",
+    "local": "/assets/timeline-sequence-small-qhIf_hlQ.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 326,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/tool.actions-spotlight--YsLcUbk.js",
+    "local": "/assets/tool.actions-spotlight--YsLcUbk.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1317,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/tool.color-picker-BZkmHpor.js",
+    "local": "/assets/tool.color-picker-BZkmHpor.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 612,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/tool.ellipse-small-CY7mHPGA.js",
+    "local": "/assets/tool.ellipse-small-CY7mHPGA.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 440,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/tool.ellipse-BIf7Y7qV.js",
+    "local": "/assets/tool.ellipse-BIf7Y7qV.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 334,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/tool.polygon-DGAUbsJJ.js",
+    "local": "/assets/tool.polygon-DGAUbsJJ.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 407,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/tool.rectangle-small-uUJpxW2K.js",
+    "local": "/assets/tool.rectangle-small-uUJpxW2K.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 490,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/tool.rectangle-Ddc5hoKq.js",
+    "local": "/assets/tool.rectangle-Ddc5hoKq.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 534,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/tool.scene-frame-BVU1CRnw.js",
+    "local": "/assets/tool.scene-frame-BVU1CRnw.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 612,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/tool.text-BFV5uprg.js",
+    "local": "/assets/tool.text-BFV5uprg.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 483,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/trash-Bq7xeu2J.js",
+    "local": "/assets/trash-Bq7xeu2J.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 726,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/unified-values-Dqcd-qMA.js",
+    "local": "/assets/unified-values-Dqcd-qMA.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1194,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/upgrade-pro-plan-eD4YiZ5V.js",
+    "local": "/assets/upgrade-pro-plan-eD4YiZ5V.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1128,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/upgrade-CCDMs_Dz.js",
+    "local": "/assets/upgrade-CCDMs_Dz.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 545,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/user-D2h-0-mT.js",
+    "local": "/assets/user-D2h-0-mT.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 721,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/variants-8NvgQdZ5.js",
+    "local": "/assets/variants-8NvgQdZ5.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 872,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/vary-BA-3PpAV.js",
+    "local": "/assets/vary-BA-3PpAV.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 883,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/vault-0G8dr3oG.js",
+    "local": "/assets/vault-0G8dr3oG.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 598,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/vertical-align-bottom-nvTZ2qL-.js",
+    "local": "/assets/vertical-align-bottom-nvTZ2qL-.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 420,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/vertical-align-center-DzwmDCX-.js",
+    "local": "/assets/vertical-align-center-DzwmDCX-.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 420,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/vertical-align-top-BmJlw3k_.js",
+    "local": "/assets/vertical-align-top-BmJlw3k_.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 418,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/vertical-knob-line-DcVB0Gro.js",
+    "local": "/assets/vertical-knob-line-DcVB0Gro.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 364,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/video-small-DqnyjKQ_.js",
+    "local": "/assets/video-small-DqnyjKQ_.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 463,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/video-transition-Kn7BBX6m.js",
+    "local": "/assets/video-transition-Kn7BBX6m.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1736,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/video-CzZrtudM.js",
+    "local": "/assets/video-CzZrtudM.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 552,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/view.grid-CX8p4EpF.js",
+    "local": "/assets/view.grid-CX8p4EpF.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 785,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/voice-qA8MeJSL.js",
+    "local": "/assets/voice-qA8MeJSL.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1011,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/module-DMwjhzya.js",
+    "local": "/assets/module-DMwjhzya.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 404040,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/login-panel-CJi4jfoc.js",
+    "local": "/assets/login-panel-CJi4jfoc.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 6708,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/changelog-6D9zeWdM.js",
+    "local": "/assets/changelog-6D9zeWdM.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 150227,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/feature-Di77baBw.js",
+    "local": "/assets/feature-Di77baBw.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 11422,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/docs-C87xhsvO.js",
+    "local": "/assets/docs-C87xhsvO.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 261257,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/integrations-BfN9t0TQ.js",
+    "local": "/assets/integrations-BfN9t0TQ.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 9779,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/integration-K58J-TjN.js",
+    "local": "/assets/integration-K58J-TjN.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 8626,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/alternative-aoaA_ULg.js",
+    "local": "/assets/alternative-aoaA_ULg.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 161182,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/agent-B5BYOCFg.js",
+    "local": "/assets/agent-B5BYOCFg.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 61395,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/character-limits-CWPex_OL.js",
+    "local": "/assets/character-limits-CWPex_OL.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 13002,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/tools-ClMsyVis.js",
+    "local": "/assets/tools-ClMsyVis.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 47004,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/valorant-yxcGnwsu.js",
+    "local": "/assets/valorant-yxcGnwsu.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 27046,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/changelog-D6fDSlpq.js",
+    "local": "/assets/changelog-D6fDSlpq.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 9437,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/blog-Dc9dtPIZ.js",
+    "local": "/assets/blog-Dc9dtPIZ.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 94832,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/pricing-D9J0KZqX.js",
+    "local": "/assets/pricing-D9J0KZqX.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 28328,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/about-CBbR1TSg.js",
+    "local": "/assets/about-CBbR1TSg.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 13870,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/support-uq404rhw.js",
+    "local": "/assets/support-uq404rhw.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 9926,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/legal-CxlWPg0u.js",
+    "local": "/assets/legal-CxlWPg0u.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 46364,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/dashboard-C1GoGlYG.js",
+    "local": "/assets/dashboard-C1GoGlYG.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 174373,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/project-BUSBEtpi.js",
+    "local": "/assets/project-BUSBEtpi.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 681996,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/post-preview-Dohbtc-e.js",
+    "local": "/assets/post-preview-Dohbtc-e.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 29115,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/connect-DU6QURr9.js",
+    "local": "/assets/connect-DU6QURr9.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 10980,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/login-BH73dggS.js",
+    "local": "/assets/login-BH73dggS.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 14033,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/auth-callback-OFYH9TW2.js",
+    "local": "/assets/auth-callback-OFYH9TW2.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 409,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/auth-confirm-CxbykwS_.js",
+    "local": "/assets/auth-confirm-CxbykwS_.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 2644,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/tiktok-callback-D8HNxBzv.js",
+    "local": "/assets/tiktok-callback-D8HNxBzv.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 434,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/youtube-callback-C4satovt.js",
+    "local": "/assets/youtube-callback-C4satovt.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 436,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/bluesky-callback-CzlekG_v.js",
+    "local": "/assets/bluesky-callback-CzlekG_v.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 436,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/linkedin-callback-3DPnyMn5.js",
+    "local": "/assets/linkedin-callback-3DPnyMn5.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 438,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/x-callback-Dv6sdYBq.js",
+    "local": "/assets/x-callback-Dv6sdYBq.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 424,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/twitch-callback-J_cSoXEW.js",
+    "local": "/assets/twitch-callback-J_cSoXEW.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 344,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/meta-callback-B-rykB4u.js",
+    "local": "/assets/meta-callback-B-rykB4u.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 592,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/not-found-DMlnpbQg.js",
+    "local": "/assets/not-found-DMlnpbQg.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1164,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/upgrade-dialog-QibQO3HW.js",
+    "local": "/assets/upgrade-dialog-QibQO3HW.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 46692,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/purchase-success-BvPSg5xU.js",
+    "local": "/assets/purchase-success-BvPSg5xU.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 10565,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/guest-account-dialog-i7IIQbHi.js",
+    "local": "/assets/guest-account-dialog-i7IIQbHi.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 4124,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/captions-out-dialog-0gn95PGN.js",
+    "local": "/assets/captions-out-dialog-0gn95PGN.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 3766,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/caption-track-dialog-C50ojVQQ.js",
+    "local": "/assets/caption-track-dialog-C50ojVQQ.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 3109,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/clips-out-dialog-Cm6421Kv.js",
+    "local": "/assets/clips-out-dialog-Cm6421Kv.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 6596,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/guest-frame-BOvm0Gaf.js",
+    "local": "/assets/guest-frame-BOvm0Gaf.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 2549,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/cloud-sync-DKr7cwIa.js",
+    "local": "/assets/cloud-sync-DKr7cwIa.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 9058,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/media-library-DDsjD0PP.js",
+    "local": "/assets/media-library-DDsjD0PP.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 9467,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/guest-demo-CQzy6kae.js",
+    "local": "/assets/guest-demo-CQzy6kae.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 12424,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/clip-studio-window-UHZDRw9c.js",
+    "local": "/assets/clip-studio-window-UHZDRw9c.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 38138,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/audio-lines-GV9r8h_g.js",
+    "local": "/assets/audio-lines-GV9r8h_g.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 402,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/square-axis-vertical-kUwHD_48.js",
+    "local": "/assets/square-axis-vertical-kUwHD_48.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1743,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/gauge-BjLuE6r1.js",
+    "local": "/assets/gauge-BjLuE6r1.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 273,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/scan-face-B0Nh-v8H.js",
+    "local": "/assets/scan-face-B0Nh-v8H.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 518,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/zoom-out-DE8DqK2h.js",
+    "local": "/assets/zoom-out-DE8DqK2h.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 835,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/undo-2-Dl7q6YJf.js",
+    "local": "/assets/undo-2-Dl7q6YJf.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 305,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/volume-2-XnCjz7Mk.js",
+    "local": "/assets/volume-2-XnCjz7Mk.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 487,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/search-C64QdfEf.js",
+    "local": "/assets/search-C64QdfEf.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 271,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/killfeed-entry-BMijbvw2.js",
+    "local": "/assets/killfeed-entry-BMijbvw2.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 680,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/killfeed-B-OiJOkT.js",
+    "local": "/assets/killfeed-B-OiJOkT.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 140042,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/store-D73_PBfh.js",
+    "local": "/assets/store-D73_PBfh.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 7458,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/source-mark-ZVLOaueT.js",
+    "local": "/assets/source-mark-ZVLOaueT.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1732,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/feature-layout-RXlZ_qmo.js",
+    "local": "/assets/feature-layout-RXlZ_qmo.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 3465,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/index-BKWNnpBL.js",
+    "local": "/assets/index-BKWNnpBL.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 12244,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/site-page-hero-BsNeFG5c.js",
+    "local": "/assets/site-page-hero-BsNeFG5c.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 3531,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/site-reading-DB8Y-VKQ.js",
+    "local": "/assets/site-reading-DB8Y-VKQ.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 3433,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/button-CN7XRUpb.js",
+    "local": "/assets/button-CN7XRUpb.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 2456,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/UKTBL2JL-b6oicJL5.js",
+    "local": "/assets/UKTBL2JL-b6oicJL5.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1196,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/5WXHJDCZ-Dn_wbCmC.js",
+    "local": "/assets/5WXHJDCZ-Dn_wbCmC.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 7918,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/docs-markdown-DJyAW18A.js",
+    "local": "/assets/docs-markdown-DJyAW18A.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 7600,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/upload-C7GErS2h.js",
+    "local": "/assets/upload-C7GErS2h.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 778,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/rocket-6bFz6G37.js",
+    "local": "/assets/rocket-6bFz6G37.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1001,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/file-text-DuuIbEZ0.js",
+    "local": "/assets/file-text-DuuIbEZ0.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 482,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/film-DGH9T-2p.js",
+    "local": "/assets/film-DGH9T-2p.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 504,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/image-DQQJyX2l.js",
+    "local": "/assets/image-DQQJyX2l.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 366,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/lightbulb-YOEZ5vz2.js",
+    "local": "/assets/lightbulb-YOEZ5vz2.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 383,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/link--2OSxlvf.js",
+    "local": "/assets/link--2OSxlvf.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 391,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/menu-s6TP5gTy.js",
+    "local": "/assets/menu-s6TP5gTy.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 281,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/message-square-B9wwpdQv.js",
+    "local": "/assets/message-square-B9wwpdQv.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 330,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/eighth-notes-C9AheDl9.js",
+    "local": "/assets/eighth-notes-C9AheDl9.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 383,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/triangle-exclamation-point--x_9yDgz.js",
+    "local": "/assets/triangle-exclamation-point--x_9yDgz.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 418,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/marked.esm-Dn_AM4a8.js",
+    "local": "/assets/marked.esm-Dn_AM4a8.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 55895,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/site-switch-BNZm3CY6.js",
+    "local": "/assets/site-switch-BNZm3CY6.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 4002,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/site-busywork-CSJeAWY7.js",
+    "local": "/assets/site-busywork-CSJeAWY7.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 7182,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/site-channel-D74I3iFU.js",
+    "local": "/assets/site-channel-D74I3iFU.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 23984,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/network-links-Dn58J4S2.js",
+    "local": "/assets/network-links-Dn58J4S2.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1850,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/plane-icons-C09V01XA.js",
+    "local": "/assets/plane-icons-C09V01XA.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 39563,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/post-preview-Bt7oza6y.js",
+    "local": "/assets/post-preview-Bt7oza6y.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 23781,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/dashboard-icon-afsLx6TB.js",
+    "local": "/assets/dashboard-icon-afsLx6TB.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 11500,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/circle-check-CJbMbNkS.js",
+    "local": "/assets/circle-check-CJbMbNkS.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 307,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/eye-BC4P18hQ.js",
+    "local": "/assets/eye-BC4P18hQ.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 353,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/volume-x-DsnEaoaO.js",
+    "local": "/assets/volume-x-DsnEaoaO.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 454,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/use-avatar-BSL71uoF.js",
+    "local": "/assets/use-avatar-BSL71uoF.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1082,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/social-connections-CDsIRfPl.js",
+    "local": "/assets/social-connections-CDsIRfPl.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 36649,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/social-media-BUEgA9rD.js",
+    "local": "/assets/social-media-BUEgA9rD.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 6760,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/lock-C8L7p97Z.js",
+    "local": "/assets/lock-C8L7p97Z.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 303,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/ai-agents-sSCdhf1j.js",
+    "local": "/assets/ai-agents-sSCdhf1j.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 17746,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/feature-questions--tc2F6Iv.js",
+    "local": "/assets/feature-questions--tc2F6Iv.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 36145,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/plug-timing-CQA-TjXU.js",
+    "local": "/assets/plug-timing-CQA-TjXU.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 37,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/tool-pages-Bx2Uk5xk.js",
+    "local": "/assets/tool-pages-Bx2Uk5xk.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 91188,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/character-limits-B0fE2Hw7.js",
+    "local": "/assets/character-limits-B0fE2Hw7.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 15846,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/cutout-stage-Dml-ltlj.js",
+    "local": "/assets/cutout-stage-Dml-ltlj.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 9298,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/background-removal-DfvpkiCj.js",
+    "local": "/assets/background-removal-DfvpkiCj.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 2386,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/killfeed-maker-CHMaSbhk.js",
+    "local": "/assets/killfeed-maker-CHMaSbhk.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 37749,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/image-resizer-CNYH1CH0.js",
+    "local": "/assets/image-resizer-CNYH1CH0.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 10760,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/image-slicer-Cjh7L1Uq.js",
+    "local": "/assets/image-slicer-Cjh7L1Uq.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 9266,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/safe-zone-checker-UdABM9lG.js",
+    "local": "/assets/safe-zone-checker-UdABM9lG.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 8380,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/thumbnail-preview-KxM12sUI.js",
+    "local": "/assets/thumbnail-preview-KxM12sUI.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 9068,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/image-converter-C37oGdPL.js",
+    "local": "/assets/image-converter-C37oGdPL.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 8079,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/clip-converter-B02ZiiJX.js",
+    "local": "/assets/clip-converter-B02ZiiJX.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 17319,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/clip-downloader-BXiFzpI4.js",
+    "local": "/assets/clip-downloader-BXiFzpI4.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 18267,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/chat-maker-C6DDCkb1.js",
+    "local": "/assets/chat-maker-C6DDCkb1.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 73267,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/video-tool-BKvKNful.js",
+    "local": "/assets/video-tool-BKvKNful.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 9753,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/text-tools-CReKUA_O.js",
+    "local": "/assets/text-tools-CReKUA_O.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 19514,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/number-tools-ya4AM7N0.js",
+    "local": "/assets/number-tools-ya4AM7N0.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 9641,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/site/valorant-still.webp",
+    "local": "/site/valorant-still.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 32296,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/stream-layouts-DuexC2ku.js",
+    "local": "/assets/stream-layouts-DuexC2ku.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 10031,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/KIPPXAFA-BPEW9cyi.js",
+    "local": "/assets/KIPPXAFA-BPEW9cyi.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 4925,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/OGE3DKII-BrZeAwjo.js",
+    "local": "/assets/OGE3DKII-BrZeAwjo.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 28011,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/E53DB7BS-DO6WFeZU.js",
+    "local": "/assets/E53DB7BS-DO6WFeZU.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 6479,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/index-DuvMmC79.js",
+    "local": "/assets/index-DuvMmC79.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 7708,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/cs2-killfeed-CmARjFvu.js",
+    "local": "/assets/cs2-killfeed-CmARjFvu.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 303161,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/changelog-seen-BTeDYmrw.js",
+    "local": "/assets/changelog-seen-BTeDYmrw.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 523,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/minus-CrwIsoae.js",
+    "local": "/assets/minus-CrwIsoae.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 214,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/start-choice-dialog-FHITmcsU.js",
+    "local": "/assets/start-choice-dialog-FHITmcsU.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1967,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/trial-choice-D7eX0nmk.js",
+    "local": "/assets/trial-choice-D7eX0nmk.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 3132,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/dialog-DKeA2bGX.js",
+    "local": "/assets/dialog-DKeA2bGX.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 7115,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/store-_id_of22.js",
+    "local": "/assets/store-_id_of22.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 32840,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/post-previews-Dg00K847.js",
+    "local": "/assets/post-previews-Dg00K847.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 113798,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/persistent-storage-DZ-HNjn9.js",
+    "local": "/assets/persistent-storage-DZ-HNjn9.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 9041,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/host-CUFA1rrg.js",
+    "local": "/assets/host-CUFA1rrg.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 41581,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/youtube-tpFZ5bNR.js",
+    "local": "/assets/youtube-tpFZ5bNR.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 8511,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/kbd-D3lhnkSH.js",
+    "local": "/assets/kbd-D3lhnkSH.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 601,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/app-theme-c9zfqCvr.js",
+    "local": "/assets/app-theme-c9zfqCvr.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 19912,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/dropdown-menu-e2NKkbly.js",
+    "local": "/assets/dropdown-menu-e2NKkbly.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 75087,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/tooltip-DW9EnzcI.js",
+    "local": "/assets/tooltip-DW9EnzcI.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 7325,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/switch-BV_G_vet.js",
+    "local": "/assets/switch-BV_G_vet.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 8678,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/plane-button-D2KbFBXb.js",
+    "local": "/assets/plane-button-D2KbFBXb.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1880,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/background-scan-Cxnx1oJW.js",
+    "local": "/assets/background-scan-Cxnx1oJW.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 5242,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/home-view-BXIpbkII.js",
+    "local": "/assets/home-view-BXIpbkII.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 26757,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/calendar-view-BQE7Ulga.js",
+    "local": "/assets/calendar-view-BQE7Ulga.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 32524,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/connections-view-CTEj5ibG.js",
+    "local": "/assets/connections-view-CTEj5ibG.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 19357,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/analytics-view-MjcUIFHk.js",
+    "local": "/assets/analytics-view-MjcUIFHk.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 61100,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/clips-view-DlziRg6R.js",
+    "local": "/assets/clips-view-DlziRg6R.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 428875,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/vault-view-BTH-r_xE.js",
+    "local": "/assets/vault-view-BTH-r_xE.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 24061,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/templates-view-BVWV8yTa.js",
+    "local": "/assets/templates-view-BVWV8yTa.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 17692,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/plugs-view-DbECNDBl.js",
+    "local": "/assets/plugs-view-DbECNDBl.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 17942,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/agent-view-dnJ5RshJ.js",
+    "local": "/assets/agent-view-dnJ5RshJ.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 78969,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/assistant-panel-CSALQtC7.js",
+    "local": "/assets/assistant-panel-CSALQtC7.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 8739,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/media-view-B_H5NkCI.js",
+    "local": "/assets/media-view-B_H5NkCI.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 41222,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/new-post-view-DyB2DDvL.js",
+    "local": "/assets/new-post-view-DyB2DDvL.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 98154,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/bulk-tools-view-IfDmwgCZ.js",
+    "local": "/assets/bulk-tools-view-IfDmwgCZ.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 72288,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/queue-view-F4WIEsX9.js",
+    "local": "/assets/queue-view-F4WIEsX9.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 13808,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/account-view-RRjVuPfU.js",
+    "local": "/assets/account-view-RRjVuPfU.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 15107,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/emails-view-CA44kXwz.js",
+    "local": "/assets/emails-view-CA44kXwz.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 6749,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/billing-view-CMDlEfbu.js",
+    "local": "/assets/billing-view-CMDlEfbu.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 34556,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/help-view-ZsoYn9vg.js",
+    "local": "/assets/help-view-ZsoYn9vg.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 8440,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/mcp-view-BDvYNLQJ.js",
+    "local": "/assets/mcp-view-BDvYNLQJ.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 5322,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/projects-view-jYsTj36N.js",
+    "local": "/assets/projects-view-jYsTj36N.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 13902,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/trash-view-C3fDR4GJ.js",
+    "local": "/assets/trash-view-C3fDR4GJ.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 8869,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/settings-view-BEtJoVSF.js",
+    "local": "/assets/settings-view-BEtJoVSF.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 24338,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/admin-view-D_dq8L5a.js",
+    "local": "/assets/admin-view-D_dq8L5a.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 28937,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/usage-view-DyOxrQL4.js",
+    "local": "/assets/usage-view-DyOxrQL4.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 10333,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/twitch-bot-Cl98V3ka.js",
+    "local": "/assets/twitch-bot-Cl98V3ka.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 28914,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/storage-view-DuQPopAi.js",
+    "local": "/assets/storage-view-DuQPopAi.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 7735,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/workspace-view-B8j1OVJ7.js",
+    "local": "/assets/workspace-view-B8j1OVJ7.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 16937,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/notifications-view-DVjLflK6.js",
+    "local": "/assets/notifications-view-DVjLflK6.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 11917,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/analytics-accounts-BdKDah6o.js",
+    "local": "/assets/analytics-accounts-BdKDah6o.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 4711,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/onboarding-view-kkkJ1uJV.js",
+    "local": "/assets/onboarding-view-kkkJ1uJV.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 22148,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/calendar-sidebar-DM8RnGO7.js",
+    "local": "/assets/calendar-sidebar-DM8RnGO7.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 6449,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/context-menu--6uLnIto.js",
+    "local": "/assets/context-menu--6uLnIto.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 8438,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/post-export-BShJKDfH.js",
+    "local": "/assets/post-export-BShJKDfH.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 232438,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/slider-row-RaONpfc3.js",
+    "local": "/assets/slider-row-RaONpfc3.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 219196,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/thumbs-up-CK5aBMG9.js",
+    "local": "/assets/thumbs-up-CK5aBMG9.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 34448,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/looks-CXdCPM6b.js",
+    "local": "/assets/looks-CXdCPM6b.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 59069,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/document-x8UEDuRH.js",
+    "local": "/assets/document-x8UEDuRH.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 199650,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/caption-word-selection-D9LEuuhA.js",
+    "local": "/assets/caption-word-selection-D9LEuuhA.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 2094,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/index-D5v_sOLa.js",
+    "local": "/assets/index-D5v_sOLa.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 693669,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/google-drive-MMMnYsog.js",
+    "local": "/assets/google-drive-MMMnYsog.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 3260,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/media-picker-6l6r7awJ.js",
+    "local": "/assets/media-picker-6l6r7awJ.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 4564,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/effect-preview-CNYMxM64.js",
+    "local": "/assets/effect-preview-CNYMxM64.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 6644,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/caption-allowance-BDTf0bLF.js",
+    "local": "/assets/caption-allowance-BDTf0bLF.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1605,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/caption-track-Do9-roHk.js",
+    "local": "/assets/caption-track-Do9-roHk.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 874,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/constants-C5YlSPmF.js",
+    "local": "/assets/constants-C5YlSPmF.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 2898,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/controls-BZD3yC6P.js",
+    "local": "/assets/controls-BZD3yC6P.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 23048,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/voiceover-CoTPSzdp.js",
+    "local": "/assets/voiceover-CoTPSzdp.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 3673,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/use-permission-CE25iDh8.js",
+    "local": "/assets/use-permission-CE25iDh8.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1053,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/search-input-DyCLDf1F.js",
+    "local": "/assets/search-input-DyCLDf1F.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 736,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/popover-CXaC9MPq.js",
+    "local": "/assets/popover-CXaC9MPq.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1225,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/schemas-BkdyY0fS.js",
+    "local": "/assets/schemas-BkdyY0fS.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 78947,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/rail-icons-Kalb07JB.js",
+    "local": "/assets/rail-icons-Kalb07JB.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 4649,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/trash-D2kVrIyg.js",
+    "local": "/assets/trash-D2kVrIyg.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 443,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/text-field-CWDuSCi-.js",
+    "local": "/assets/text-field-CWDuSCi-.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 8020,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/EYO4IMPK-J4M1hw1T.js",
+    "local": "/assets/EYO4IMPK-J4M1hw1T.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 12181,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/library-CjZ_i8bH.js",
+    "local": "/assets/library-CjZ_i8bH.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 20165,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/checkbox-DOIhjbNG.js",
+    "local": "/assets/checkbox-DOIhjbNG.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 6011,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/transcript-cuts-Cp2W6pC3.js",
+    "local": "/assets/transcript-cuts-Cp2W6pC3.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 5679,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/caption-words-BRfohXjN.js",
+    "local": "/assets/caption-words-BRfohXjN.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 751,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/arrow-down-BCBihUA5.js",
+    "local": "/assets/arrow-down-BCBihUA5.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 262,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/time-format-Cm1SV8zb.js",
+    "local": "/assets/time-format-Cm1SV8zb.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 742,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/clips-allowance-DbKWfm0t.js",
+    "local": "/assets/clips-allowance-DbKWfm0t.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1275,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/aac-BMrtMQfj.js",
+    "local": "/assets/aac-BMrtMQfj.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 622,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/transition-draw-vZKN7OB4.js",
+    "local": "/assets/transition-draw-vZKN7OB4.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 8699,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/emoji-B5fRyI01.js",
+    "local": "/assets/emoji-B5fRyI01.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1969,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/live-chat-D1woKEn6.js",
+    "local": "/assets/live-chat-D1woKEn6.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 32450,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/heart-bLFifQ7r.js",
+    "local": "/assets/heart-bLFifQ7r.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 355,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/repeat-2-w3SF7KUB.js",
+    "local": "/assets/repeat-2-w3SF7KUB.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 370,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/BDJEWKR2-C_UBoBUY.js",
+    "local": "/assets/BDJEWKR2-C_UBoBUY.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 17073,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/preview-comments-Cq21sdfB.js",
+    "local": "/assets/preview-comments-Cq21sdfB.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 13097,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/connect-return-CAmSdIZA.js",
+    "local": "/assets/connect-return-CAmSdIZA.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 9357,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/login-handoff-u1NDYuw4.js",
+    "local": "/assets/login-handoff-u1NDYuw4.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 337,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/twitch-live-Due7X7ZQ.js",
+    "local": "/assets/twitch-live-Due7X7ZQ.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 3078,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/stream-clips-RMY4yFXn.js",
+    "local": "/assets/stream-clips-RMY4yFXn.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 5417,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/start-plan-now-4RSwkzf9.js",
+    "local": "/assets/start-plan-now-4RSwkzf9.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 968,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/content-calendar-dvoWk-aM.js",
+    "local": "/assets/content-calendar-dvoWk-aM.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 20695,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/analytics-BViL-CbB.js",
+    "local": "/assets/analytics-BViL-CbB.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 12032,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/bulk-scheduling-IIhERW_1.js",
+    "local": "/assets/bulk-scheduling-IIhERW_1.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 22653,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/posting-queue-B2UIPSjN.js",
+    "local": "/assets/posting-queue-B2UIPSjN.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 15891,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/collaboration-ChCo1Zt7.js",
+    "local": "/assets/collaboration-ChCo1Zt7.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 23967,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/workspaces-BonRiDC8.js",
+    "local": "/assets/workspaces-BonRiDC8.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 16064,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/templates-D_FKpTjh.js",
+    "local": "/assets/templates-D_FKpTjh.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 21013,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/cross-posting-BXbLJMj3.js",
+    "local": "/assets/cross-posting-BXbLJMj3.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 7929,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/plugs-BBW7hQVq.js",
+    "local": "/assets/plugs-BBW7hQVq.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 18098,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/timeline-editor-CA_5w-ax.js",
+    "local": "/assets/timeline-editor-CA_5w-ax.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 58316,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/caption-styles-CftaT2ej.js",
+    "local": "/assets/caption-styles-CftaT2ej.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 17745,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/competitor-tracking-DAkwdL3x.js",
+    "local": "/assets/competitor-tracking-DAkwdL3x.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 295,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/clip-studio-BGIuHx1X.js",
+    "local": "/assets/clip-studio-BGIuHx1X.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 22276,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/repeating-posts-wV7CGQjw.js",
+    "local": "/assets/repeating-posts-wV7CGQjw.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 19614,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/threads-_sCthvwb.js",
+    "local": "/assets/threads-_sCthvwb.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 15386,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/assistant-DATUgBMb.js",
+    "local": "/assets/assistant-DATUgBMb.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 6934,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/client-links-DGj-H3dS.js",
+    "local": "/assets/client-links-DGj-H3dS.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 14171,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/media-library-D4izR2dh.js",
+    "local": "/assets/media-library-D4izR2dh.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 22813,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/reliable-sending-DwSQE3s4.js",
+    "local": "/assets/reliable-sending-DwSQE3s4.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 14271,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/edit-by-transcript-CkaFcE9x.js",
+    "local": "/assets/edit-by-transcript-CkaFcE9x.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 17745,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/colour-grading-BaXm0pH8.js",
+    "local": "/assets/colour-grading-BaXm0pH8.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 15797,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/effects-and-transitions-eg9xttct.js",
+    "local": "/assets/effects-and-transitions-eg9xttct.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 21465,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/background-removal-Bfw3JVw3.js",
+    "local": "/assets/background-removal-Bfw3JVw3.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 14148,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/open-source-CuM9MPU0.js",
+    "local": "/assets/open-source-CuM9MPU0.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 11951,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/transformers.web-CyIlww43.js",
+    "local": "/assets/transformers.web-CyIlww43.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 892507,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/index-CC_X05n5.js",
+    "local": "/assets/index-CC_X05n5.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 8583,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/image-geometry-BairCSGO.js",
+    "local": "/assets/image-geometry-BairCSGO.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 718,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/tool-kit-CXG-jUqG.js",
+    "local": "/assets/tool-kit-CXG-jUqG.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 9112,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/facecam-find-hEAwcgUE.js",
+    "local": "/assets/facecam-find-hEAwcgUE.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 8117,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/video-numbers-B0wTLkXO.js",
+    "local": "/assets/video-numbers-B0wTLkXO.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1230,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/twitch-clip-C6b6HLfG.js",
+    "local": "/assets/twitch-clip-C6b6HLfG.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 3059,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/index-BCz6cNhX.js",
+    "local": "/assets/index-BCz6cNhX.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 6481,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/post-logos-B-f6ZHCh.js",
+    "local": "/assets/post-logos-B-f6ZHCh.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 982,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/clip-chat-ByFVVKNS.js",
+    "local": "/assets/clip-chat-ByFVVKNS.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1373,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/clip-uploads-CSpc9Mpm.js",
+    "local": "/assets/clip-uploads-CSpc9Mpm.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 2805,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/queue-slots-Dd5r4Ij1.js",
+    "local": "/assets/queue-slots-Dd5r4Ij1.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 888,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/post-chip-B6ktkAFS.js",
+    "local": "/assets/post-chip-B6ktkAFS.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 3051,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/posts-view-Dp085zLP.js",
+    "local": "/assets/posts-view-Dp085zLP.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 69816,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/account-group-picker-Z5wFv0Gw.js",
+    "local": "/assets/account-group-picker-Z5wFv0Gw.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 9711,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/view-toggle-DdQLok16.js",
+    "local": "/assets/view-toggle-DdQLok16.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 621,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/date-time-picker-CGyL2fuJ.js",
+    "local": "/assets/date-time-picker-CGyL2fuJ.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 11491,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/project-picker-DHA5Xqx-.js",
+    "local": "/assets/project-picker-DHA5Xqx-.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 3393,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/approvals-Bhr2AJfc.js",
+    "local": "/assets/approvals-Bhr2AJfc.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1327,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/post-thumbnail-C0GOYRKA.js",
+    "local": "/assets/post-thumbnail-C0GOYRKA.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 4657,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/approval-card-CTcrBnU-.js",
+    "local": "/assets/approval-card-CTcrBnU-.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 6357,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/paid-lock-fS5TFp1D.js",
+    "local": "/assets/paid-lock-fS5TFp1D.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 421,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/account-groups-pIGYCLt9.js",
+    "local": "/assets/account-groups-pIGYCLt9.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 8181,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/page-toggle-LQzQONKM.js",
+    "local": "/assets/page-toggle-LQzQONKM.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 960,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/empty-art-BIboCVW5.js",
+    "local": "/assets/empty-art-BIboCVW5.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 2738,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/analytics-sync-COS2Rm4x.js",
+    "local": "/assets/analytics-sync-COS2Rm4x.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 2064,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/onboarding-preview-wKLmskNB.js",
+    "local": "/assets/onboarding-preview-wKLmskNB.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 9571,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/project-marquee-2m7Ea1Be.js",
+    "local": "/assets/project-marquee-2m7Ea1Be.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 2569,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/post-DmMdlPtN.js",
+    "local": "/assets/post-DmMdlPtN.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 4926,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/slider-C8uuDnrx.js",
+    "local": "/assets/slider-C8uuDnrx.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1606,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/picture-editor-BAEl44Bz.js",
+    "local": "/assets/picture-editor-BAEl44Bz.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 14031,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/picture-edit-sSwJfz68.js",
+    "local": "/assets/picture-edit-sSwJfz68.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 4656,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/emoji-picker-BvnWIrO2.js",
+    "local": "/assets/emoji-picker-BvnWIrO2.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 9138,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/file-name-captions-BxPeeUqm.js",
+    "local": "/assets/file-name-captions-BxPeeUqm.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 259,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/when-fields-Bqt8E8-0.js",
+    "local": "/assets/when-fields-Bqt8E8-0.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 41700,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/search-bar-Cg0m8p0y.js",
+    "local": "/assets/search-bar-Cg0m8p0y.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 2580,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/time-zone-picker-CGg2c5cs.js",
+    "local": "/assets/time-zone-picker-CGg2c5cs.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 8230,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/theme-builder-DNgIcrCJ.js",
+    "local": "/assets/theme-builder-DNgIcrCJ.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 15528,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/index-C6xHUsg2.js",
+    "local": "/assets/index-C6xHUsg2.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 15829,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/mediabunny-aac-encoder-JM4rGuCj.js",
+    "local": "/assets/mediabunny-aac-encoder-JM4rGuCj.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1132776,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/content-calendar-parts-D73im95f.js",
+    "local": "/assets/content-calendar-parts-D73im95f.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 7720,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/beats-e22WnO3s.js",
+    "local": "/assets/beats-e22WnO3s.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 1289,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/site/stream.webp",
+    "local": "/site/stream.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 30156,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/timeline-editor-parts-Dam15O8T.js",
+    "local": "/assets/timeline-editor-parts-Dam15O8T.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 18950,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/background-removal-hero-DiuihYHt.js",
+    "local": "/assets/background-removal-hero-DiuihYHt.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 7431,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/caption-styles-look-COpEsyGD.js",
+    "local": "/assets/caption-styles-look-COpEsyGD.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 8959,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/colour-grading-look-B_yCTuwA.js",
+    "local": "/assets/colour-grading-look-B_yCTuwA.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 9436,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/effects-and-transitions-parts-B49G010o.js",
+    "local": "/assets/effects-and-transitions-parts-B49G010o.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 3137,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/emoji-data-CsdA8nH-.js",
+    "local": "/assets/emoji-data-CsdA8nH-.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 79532,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/assets/__vite-browser-external-BIHI7g3E.js",
+    "local": "/assets/__vite-browser-external-BIHI7g3E.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 33,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/site/hero-clips/t-stream.webm",
+    "local": "/site/hero-clips/t-stream.webm",
+    "kind": "media",
+    "contentType": "audio/webm",
+    "size": 203921,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/site/hero-clips/t-flick.webm",
+    "local": "/site/hero-clips/t-flick.webm",
+    "kind": "media",
+    "contentType": "audio/webm",
+    "size": 238926,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/site/hero-clips/t-possible.webm",
+    "local": "/site/hero-clips/t-possible.webm",
+    "kind": "media",
+    "contentType": "audio/webm",
+    "size": 131903,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/site/hero-clips/t-bullets.webm",
+    "local": "/site/hero-clips/t-bullets.webm",
+    "kind": "media",
+    "contentType": "audio/webm",
+    "size": 305393,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/site/hero-clips/t-cleans.webm",
+    "local": "/site/hero-clips/t-cleans.webm",
+    "kind": "media",
+    "contentType": "audio/webm",
+    "size": 328058,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/site/hero-pill.webm",
+    "local": "/site/hero-pill.webm",
+    "kind": "media",
+    "contentType": "audio/webm",
+    "size": 82652,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/site/hero-clips/pge4-wide.webm",
+    "local": "/site/hero-clips/pge4-wide.webm",
+    "kind": "media",
+    "contentType": "audio/webm",
+    "size": 903573,
+    "source": "live"
+  },
+  {
+    "url": "https://plan.video/site/hero-clips/pge4.webm",
+    "local": "/site/hero-clips/pge4.webm",
+    "kind": "media",
+    "contentType": "audio/webm",
+    "size": 631355,
+    "source": "live"
+  }
+]

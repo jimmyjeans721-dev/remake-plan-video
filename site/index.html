@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en">
+  <head><script src="/_remake/runtime.js"></script><meta name="robots" content="noindex, nofollow">
+    <meta charset="UTF-8" />
+    
+    <link rel="icon" type="image/svg+xml" href="/mark.svg?v=2" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon__5239b4c0.png?v=2" />
+    <script>
+      (function () {
+        try {
+          var apply = function (mode) {
+            var resolved =
+              mode === "system"
+                ? window.matchMedia("(prefers-color-scheme: dark)").matches
+                  ? "dark"
+                  : "light"
+                : mode;
+            var root = document.documentElement;
+            root.style.colorScheme = resolved;
+            root.dataset.kbTheme = resolved;
+            return mode;
+          };
+          var stored = localStorage.getItem("kb-color-mode");
+          if (stored) apply(stored);
+          else localStorage.setItem("kb-color-mode", apply("dark"));
+
+          // The theme, as src/lib/dashboard-theme.ts resolves it: the one
+          // picked in the dashboard or the site's footer, else dark. The
+          // site's pages take it from the first paint (EditorColorMode in
+          // app.tsx keeps it after that). A shared post (/p/<id>, src/pages/post-preview.tsx) and a
+          // client connect link (/connect/<link>, src/pages/connect.tsx) are
+          // drawn in the dashboard's own palette, as the dashboard draws it
+          // over the dark mode.
+          var picked = localStorage.getItem("plan.dashboard-theme");
+          if (picked === "system") picked = matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+          if (picked !== "light" && picked !== "dark") picked = null;
+          if (/^\/(p|connect)\/[^/]+\/?$/.test(location.pathname)) {
+            apply("dark");
+            document.documentElement.classList.add("dashboard-theme");
+            document.documentElement.dataset.dashboardTheme = picked || "dark";
+          } else if (!/^\/(dashboard|try|projects)(\/|$)/.test(location.pathname)) {
+            var site = picked || "dark";
+            apply(site);
+            document.documentElement.classList.add("site-page");
+            if (site === "light") document.documentElement.classList.add("site-light");
+          }
+        } catch (e) {}
+
+        // The language: the one picked in the footer or the settings, else the
+        // browser's first that we have. lib/i18n.ts starts in it and keeps the
+        // same list of codes.
+        try {
+          var languages = ["en", "es", "fr", "de", "it", "pt-BR", "nl", "pl", "tr", "ja", "ko", "zh-CN"];
+          var match = function (tag) {
+            if (!tag) return null;
+            tag = String(tag).toLowerCase();
+            var base = tag.split("-")[0];
+            // Traditional Chinese readers aren't sent to Simplified Chinese unasked.
+            if (base === "zh" && /-(tw|hk|mo|hant)\b/.test(tag)) return null;
+            for (var i = 0; i < languages.length; i++) if (languages[i].toLowerCase() === tag) return languages[i];
+            for (var j = 0; j < languages.length; j++) if (languages[j].split("-")[0].toLowerCase() === base) return languages[j];
+            return null;
+          };
+          var language = match(localStorage.getItem("plan.language"));
+          var wanted = navigator.languages || [navigator.language];
+          for (var k = 0; !language && k < wanted.length; k++) language = match(wanted[k]);
+          if (language) document.documentElement.lang = language;
+        } catch (e) {}
+
+        // A dashboard opens on the loading screen (#boot-splash), in its
+        // theme: guest mode's demo, and the account's for someone signed in
+        // (signed out, /dashboard is the sign-in page). Every other page draws
+        // without it. src/components/page-loader.tsx takes it from here.
+        var signedIn = false;
+        try {
+          for (var n = 0; n < localStorage.length; n++) {
+            if (/^sb-.+-auth-token$/.test(localStorage.key(n) || "")) signedIn = true;
+          }
+        } catch (e) {}
+        if (/^\/try\/?$/.test(location.pathname) || (signedIn && /^\/dashboard\/?$/.test(location.pathname))) {
+          // The app's theme, as above: the one picked, else dark.
+          var theme = "dark";
+          try {
+            var choice = localStorage.getItem("plan.dashboard-theme");
+            if (choice === "system") choice = matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+            if (choice === "light" || choice === "dark") theme = choice;
+          } catch (e) {}
+          document.documentElement.dataset.boot = theme;
+        }
+
+        // A custom theme's colours, as lib/app-theme.ts last wrote them. Its
+        // rules only match the dashboard and editor, so the site never sees it.
+        try {
+          var themeCss = localStorage.getItem("plan.theme-css");
+          if (themeCss) {
+            var themeStyle = document.createElement("style");
+            themeStyle.id = "app-theme";
+            themeStyle.textContent = themeCss;
+            document.head.appendChild(themeStyle);
+          }
+        } catch (e) {}
+
+        // The home page's hero, fetched with the page for a visitor (someone
+        // signed in goes on to the dashboard): its clouds, the largest thing
+        // it paints (HOME_CLOUDS in src/lib/hero-shell.ts, wide or phone).
+        // The film's first frame waits for them (heroStartHtml there).
+        if (location.pathname === "/" && !signedIn && !window.desktop) {
+          var clouds = document.createElement("link");
+          clouds.rel = "preload";
+          clouds.as = "image";
+          clouds.href = window.matchMedia("(max-width: 639.98px)").matches ? "/site/hero-clouds-phone.webp" : "/site/hero-clouds.webp";
+          clouds.fetchPriority = "high";
+          document.head.appendChild(clouds);
+        }
+      })();
+    </script>
+    <style>
+      /* The loading screen: the squirrel traces its outline and fills in
+         (docs/brand/logo.md), holds, then fades as the outline is wiped
+         away from where it began. The script under #boot-splash draws it. */
+      #boot-splash {
+        position: fixed;
+        inset: 0;
+        z-index: 2147483000;
+        display: none;
+        align-items: center;
+        justify-content: center;
+        pointer-events: none;
+        background: #1c1d1f;
+        color: #ededed;
+      }
+
+      html[data-boot] #boot-splash {
+        display: flex;
+      }
+
+      html[data-boot="light"] #boot-splash {
+        background: #ffffff;
+        color: #171717;
+      }
+
+      /* Over a page still on screen, it fades in. */
+      #boot-splash[data-fade-in] {
+        animation: boot-in 0.15s ease-out;
+      }
+
+      #boot-splash canvas {
+        width: 56px;
+        height: 56px;
+      }
+
+      @keyframes boot-in {
+        from {
+          opacity: 0;
+        }
+      }
+
+      /* Without motion, the whole mark fades in and breathes. */
+      @media (prefers-reduced-motion: reduce) {
+        #boot-splash canvas {
+          animation:
+            boot-in 0.2s ease-out,
+            boot-breathe 1.6s ease-in-out 0.2s infinite;
+        }
+
+        @keyframes boot-breathe {
+          50% {
+            opacity: 0.4;
+          }
+        }
+      }
+    </style>
+    <!-- Fetched with the page, not once the stylesheet asks for it, so the site's text is ready when the hero rises in. -->
+    <link rel="preload" href="/assets/Inter-400-Latin-C-8r1ZW2.woff2" as="font" type="font/woff2" crossorigin />
+    <script>if(/^\/(try\/)?projects\//.test(location.pathname)){var g=document.createElement("link");g.rel="preload";g.as="font";g.type="font/woff2";g.crossOrigin="";g.href="/assets/Geist-Variable-Latin-BhBRhani.woff2";document.head.appendChild(g)}</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Turn Streams into Viral Clips, Post Everywhere | plan.video</title>
+    <meta name="description" content="Turn your streams into viral clips for TikTok, Shorts and Reels, edit them in the built-in video editor, and schedule them to 8 networks. Open source: hosted, or run it yourself." />
+    <meta name="application-name" content="plan.video" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="plan.video" />
+    <meta property="og:title" content="Turn Streams into Viral Clips, Post Everywhere | plan.video" />
+    <meta property="og:description" content="Turn your streams into viral clips for TikTok, Shorts and Reels, edit them in the built-in video editor, and schedule them to 8 networks. Open source: hosted, or run it yourself." />
+    <meta property="og:image" content="/og.png?v=4" />
+    <meta property="og:image:width" content="2400" />
+    <meta property="og:image:height" content="1260" />
+    <meta property="og:image:alt" content="plan.video: Turn your streams into viral clips. A Twitch stream link turned into four vertical clips for TikTok, YouTube, Instagram and Facebook, on a starry night sky with clouds." />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@planvideo_" />
+    <meta name="twitter:title" content="Turn Streams into Viral Clips, Post Everywhere | plan.video" />
+    <meta name="twitter:description" content="Turn your streams into viral clips for TikTok, Shorts and Reels, edit them in the built-in video editor, and schedule them to 8 networks. Open source: hosted, or run it yourself." />
+    <meta name="twitter:image" content="/og.png?v=4" />
+    <script>(function(){try{if(location.pathname==="/"&&!Object.keys(localStorage).some(function(k){return /^sb-.+-auth-token$/.test(k)}))return}catch(e){}var l=document.createElement("link");l.rel="modulepreload";l.crossOrigin="";l.href="/assets/index-Dxnymv1f.js";document.head.appendChild(l)})()</script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DLuwFogG.css">
+    <link rel="canonical" href="/" />
+    <meta property="og:url" content="/" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"/#organization","name":"plan.video","url":"/","logo":{"@type":"ImageObject","url":"/apple-touch-icon__5239b4c0.png","width":180,"height":180},"sameAs":["https://x.com/planvideo_","https://www.instagram.com/planvideohq/"]},{"@type":"WebSite","@id":"/#website","name":"plan.video","url":"/","description":"Turn your streams into viral clips for TikTok, Shorts and Reels, edit them in the built-in video editor, and schedule them to 8 networks. Open source: hosted, or run it yourself.","inLanguage":"en","publisher":{"@id":"/#organization"}},{"@type":"SoftwareApplication","@id":"/#app","name":"plan.video","url":"/","description":"Turn your streams into viral clips for TikTok, Shorts and Reels, edit them in the built-in video editor, and schedule them to 8 networks. Open source: hosted, or run it yourself.","applicationCategory":"BusinessApplication","operatingSystem":"Web browser","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"license":"https://www.gnu.org/licenses/agpl-3.0.html","publisher":{"@id":"/#organization"}},{"@type":"SoftwareSourceCode","@id":"/#code","name":"plan.video","codeRepository":"https://github.com/plan-video/plan-video","license":"https://www.gnu.org/licenses/agpl-3.0.html","programmingLanguage":"TypeScript","targetProduct":{"@id":"/#app"},"author":{"@id":"/#organization"}},{"@type":"FAQPage","@id":"/#faq","mainEntity":[{"@type":"Question","name":"Is plan.video open source?","acceptedAnswer":{"@type":"Answer","text":"Yes. The code is on GitHub under AGPL-3.0, so you can read it, run your own copy or build on it. plan.video is the hosted version: the servers, the networks' apps and the updates are taken care of, so there's nothing to set up."}}]}]}</script>
+  </head>
+  <body>
+    <div id="boot-splash" aria-hidden="true"><canvas id="boot-mark" width="112" height="112"></canvas></div>
+    <script>
+      // The loading screen's mark. A worker draws it on the canvas, so it keeps
+      // moving while the page's own script keeps the main thread busy, which it
+      // does for whole tenths of a second as the dashboard opens; without
+      // OffscreenCanvas the page draws it itself. It runs while <html> has
+      // data-boot, in that theme. src/components/page-loader.tsx holds it still
+      // through window.bootMark while the screen fades out.
+      (function () {
+        var html = document.documentElement;
+        var canvas = document.getElementById("boot-mark");
+        // The mark (src/components/brand/logo.tsx): the squirrel, its eye, then the ▶ it holds.
+        var FULL = "M5.76,25.69c-1.62,-2.69 -2.42,-6.46 -2.42,-10.23c0,-8.08 1.88,-13.46 6.19,-13.46c2.56,0 4.8,1.72 5.46,4.19c0.66,2.47 -0.42,5.08 -2.64,6.36c-0.87,0.48 -1.97,0.18 -2.46,-0.68c-0.5,-0.86 -0.21,-1.96 0.64,-2.47c0.85,-0.49 1.22,-1.52 0.89,-2.44c-0.33,-0.92 -1.28,-1.47 -2.25,-1.3c-0.96,0.17 -1.67,1.01 -1.67,1.99c0,5.92 0.74,11.44 2.36,15.43c0.14,0.34 0.48,0.57 0.85,0.57c0.43,0 0.79,-0.29 0.89,-0.71c0.9,-3.86 4.65,-6.46 4.65,-10.72c0,-1.92 0.76,-3.36 1.89,-4.22c-0.38,-0.36 -0.67,-0.81 -0.83,-1.35c-0.24,-0.85 -0.09,-1.71 0.34,-2.4c0.05,-0.09 0.14,-0.15 0.24,-0.18c0.1,-0.03 0.21,-0.02 0.3,0.03c0.73,0.35 1.32,1.01 1.56,1.85c0.12,0.43 0.15,0.86 0.08,1.27c0.32,-0.07 0.65,-0.1 0.98,-0.1c1.88,0 3.23,1.08 4.31,2.69l1.35,1.88c0.54,0.81 0.54,1.88 -0.27,2.42c-0.35,0.24 -0.76,0.42 -1.19,0.58l-0.14,-0.08c-0.5,-0.29 -1.12,-0.3 -1.62,-0.01c-0.5,0.29 -0.81,0.82 -0.81,1.4v4.58c0,0.58 0.31,1.11 0.81,1.4c0.28,0.16 0.6,0.23 0.91,0.21c0.1,0.76 0.16,1.57 0.16,2.43c0,3.23 -2.69,5.38 -4.85,5.38h-7c-2.69,0 -5.11,-1.62 -6.73,-4.31zM22.18,11.61c0.4,0 0.73,-0.33 0.73,-0.73c0,-0.4 -0.33,-0.73 -0.73,-0.73c-0.4,0 -0.73,0.33 -0.73,0.73c0,0.4 0.33,0.73 0.73,0.73zM23.36,16v4.58c0,0.25 0.13,0.48 0.35,0.61c0.22,0.12 0.48,0.12 0.7,0l3.9,-2.29c0.22,-0.13 0.35,-0.36 0.35,-0.6c0,-0.25 -0.13,-0.48 -0.35,-0.6l-3.9,-2.29c-0.22,-0.13 -0.48,-0.13 -0.7,0c-0.22,0.12 -0.35,0.36 -0.35,0.61z";
+        var BODY = FULL.slice(0, FULL.indexOf("M22.18"));
+        var PLAY = FULL.slice(FULL.indexOf("M23.36,16"));
+        // Without motion the mark just stands, as it does 1.0 s into its loop.
+        var STILL = 1000;
+
+        // Draws the mark as it stands t ms into its 1.8 s loop, in a colour, on
+        // a canvas px wide: a 1-unit stroke, kept to the inside of the mark so
+        // the fill takes it over without the edge moving, traces the outline
+        // (148.2 long) from the base of the tail by 0.7 s, with the ▶ (18
+        // long) drawn as the pen rounds the paws; the fill rises to 0.9 s and
+        // holds, then fades from 1.3 s as the outline is wiped away from
+        // where it began. Runs in the worker too, so it keeps to its arguments.
+        function frame(ctx, t, px, colour, paths) {
+          var s = px / 32;
+          t %= 1800;
+          var ease = function (x) {
+            return x <= 0 ? 0 : x >= 1 ? 1 : (1 - Math.cos(Math.PI * x)) / 2;
+          };
+          var run = function (from, to) {
+            return ease((t - from) / (to - from));
+          };
+          var body = t < 1404 ? 149 * (1 - run(0, 700)) : -149 * run(1404, 1800);
+          var play = t < 1584 ? 18.5 * (1 - run(486, 702)) : -18.5 * run(1584, 1800);
+          var fill = t < 1296 ? run(702, 900) : 1 - run(1296, 1440);
+          ctx.setTransform(s, 0, 0, s, 0, 0);
+          ctx.clearRect(0, 0, 32, 32);
+          ctx.strokeStyle = ctx.fillStyle = colour;
+          ctx.lineWidth = 2;
+          ctx.lineCap = ctx.lineJoin = "round";
+          ctx.save();
+          ctx.clip(paths.full);
+          ctx.setLineDash([149, 149]);
+          ctx.lineDashOffset = body;
+          ctx.stroke(paths.body);
+          ctx.setLineDash([18.5, 18.5]);
+          ctx.lineDashOffset = play;
+          ctx.stroke(paths.play);
+          ctx.restore();
+          if (fill > 0) {
+            ctx.globalAlpha = fill;
+            ctx.fill(paths.full);
+            ctx.globalAlpha = 1;
+          }
+        }
+
+        // Keeps a canvas drawing the mark, on messages: {canvas, px} takes one
+        // over, {t0, colour} runs the loop from an absolute time, {t} stands at
+        // one moment, {stop} clears it. Drives the worker, or the page's own
+        // canvas without one.
+        function driver() {
+          var ctx, px, paths, colour, t0, running, queued;
+          var raf = typeof requestAnimationFrame === "function" ? function (f) { requestAnimationFrame(f); } : function (f) { setTimeout(f, 16); };
+          var now = function () { return performance.timeOrigin + performance.now(); };
+          function tick() {
+            queued = false;
+            if (!running) return;
+            frame(ctx, now() - t0, px, colour, paths);
+            queued = true;
+            raf(tick);
+          }
+          return function (msg) {
+            if (msg.canvas) {
+              ctx = msg.canvas.getContext("2d");
+              px = msg.px;
+              paths = { full: new Path2D(FULL), body: new Path2D(BODY), play: new Path2D(PLAY) };
+              return;
+            }
+            if (msg.colour) colour = msg.colour;
+            if (msg.t0) {
+              t0 = msg.t0;
+              running = true;
+              if (!queued) tick();
+              return;
+            }
+            running = false;
+            if (msg.t >= 0) frame(ctx, msg.t, px, colour, paths);
+            else frame(ctx, 0, px, colour, paths);
+          };
+        }
+
+        var still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+        var px = Math.round(56 * Math.min(devicePixelRatio || 1, 4));
+        canvas.width = canvas.height = px;
+        var drive, colour, t0 = 0, heldAt = -1, up = false;
+        var now = function () { return performance.timeOrigin + performance.now(); };
+
+        function makeDriver() {
+          if (!still && canvas.transferControlToOffscreen) {
+            try {
+              var source = "var FULL=" + JSON.stringify(FULL) + ",BODY=" + JSON.stringify(BODY) + ",PLAY=" + JSON.stringify(PLAY) + ";" + frame + driver + "var drive=driver();onmessage=function(e){drive(e.data)};";
+              var worker = new Worker(URL.createObjectURL(new Blob([source], { type: "text/javascript" })));
+              var off = canvas.transferControlToOffscreen();
+              worker.postMessage({ canvas: off, px: px }, [off]);
+              worker.onerror = function () {
+                // The page takes over on a fresh canvas, the first one being the worker's for good.
+                worker.terminate();
+                var fresh = canvas.cloneNode();
+                canvas.replaceWith(fresh);
+                canvas = fresh;
+                drive = driver();
+                drive({ canvas: canvas, px: px });
+                if (up) drive(heldAt >= 0 ? { colour: colour, t: heldAt } : { colour: colour, t0: t0 });
+              };
+              return function (msg) { worker.postMessage(msg); };
+            } catch (e) {}
+          }
+          var local = driver();
+          local({ canvas: canvas, px: px });
+          return local;
+        }
+
+        function sync() {
+          if (!html.dataset.boot) {
+            if (up) drive({ stop: true });
+            up = false;
+            return;
+          }
+          colour = html.dataset.boot === "light" ? "#171717" : "#ededed";
+          if (!drive) drive = makeDriver();
+          if (!up) {
+            t0 = now();
+            heldAt = -1;
+          }
+          up = true;
+          if (still) drive({ colour: colour, t: STILL });
+          else drive(heldAt >= 0 ? { colour: colour, t: heldAt } : { colour: colour, t0: t0 });
+        }
+
+        window.bootMark = {
+          // How far into its loop the mark is, in ms, like an animation's currentTime.
+          time: function () { return still ? STILL : !up ? 0 : heldAt >= 0 ? heldAt : now() - t0; },
+          // Holds the mark where it stands, or lets it run on from there.
+          hold: function (on) {
+            if (still || !up || on === (heldAt >= 0)) return;
+            if (on) {
+              heldAt = now() - t0;
+              drive({ t: heldAt });
+            } else {
+              t0 = now() - heldAt;
+              heldAt = -1;
+              drive({ t0: t0 });
+            }
+          },
+        };
+
+        new MutationObserver(sync).observe(html, { attributes: true, attributeFilter: ["data-boot"] });
+        sync();
+      })();
+    </script>
+    <div id="hero-shell" data-path="/" aria-hidden="true" class="pointer-events-none absolute inset-x-0 top-0 p-4 lg:p-5"><div class="home-card home-hero relative isolate flex flex-col min-h-[92svh] md:min-h-[calc(92vh-3rem)] overflow-hidden rounded-3xl bg-[#2563eb] bg-[linear-gradient(to_bottom,#2563eb,#5b8ff5)] sm:bg-[linear-gradient(to_bottom,#2563eb,#7aa7f8)]"><div class="hero-fade home-clouds pointer-events-none absolute inset-0 bg-[url(/site/hero-clouds.webp)] bg-[length:max(125%,1875px)_auto] bg-bottom bg-no-repeat max-sm:bg-[url(/site/hero-clouds-phone.webp)] max-sm:bg-[length:100%_auto] max-sm:bg-top"></div><div class="relative z-20 flex flex-col items-center px-6 pt-[136px] max-sm:mt-auto md:px-12 md:pt-[164px] [@media(min-width:768px)_and_(max-height:820px)]:pt-[120px]"><div class="flex w-full flex-col items-center"><p data-shell="title" class="hero-rise w-full max-w-[12em] text-center font-display text-[40px] leading-[1.08] sm:text-[36px] font-normal tracking-[-0.02em] text-[#fff] md:text-[52px] md:text-balance xl:text-[56px] short:text-[48px] 2xl:text-[62px]"><span data-shell="before">Turn your streams into viral </span><span data-shell="pill" class="relative isolate inline-block [clip-path:inset(0_round_9999px)] rounded-full bg-[#3d3f92] -my-[0.12em] px-[0.4em] pt-[0.1em] pb-[0.16em] leading-none align-baseline whitespace-nowrap [text-shadow:0_1px_14px_rgb(10_12_40/0.45)] shadow-[inset_0_1px_0_rgb(255_255_255/0.3),inset_0_0_0_1px_rgb(255_255_255/0.16)]">clips</span><span data-shell="after"></span></p><p data-shell="line" class="invisible sm:hidden mt-5 grid max-w-[560px] text-center text-[16px] leading-[25px] text-balance text-[#fff]/75 md:text-[18px] md:leading-[28px]">Paste a stream link. We find your best moments and schedule them to 8 networks.</p><div class="mt-8 flex w-full justify-center"><div class="h-14"></div></div></div></div><div class="mx-auto mt-auto w-full px-4 pt-10 pb-6 sm:pt-8 md:w-[660px] md:px-0 md:pt-14 md:pb-10 lg:w-[788px] xl:w-[880px] 2xl:w-[1044px] [@media(min-width:768px)_and_(max-height:820px)]:pt-12"><div class="relative aspect-video rounded-[16px] max-sm:aspect-square"></div><div class="mt-5 h-10"></div></div></div></div><script>(function(){try{var s=document.getElementById("hero-shell"),l=document.documentElement.lang,w=l==="en"?null:{"de":{"before":"Mach aus deinen Streams virale ","pill":"Clips","after":"","line":"Stream-Link einfügen. Wir finden deine besten Momente und planen sie auf 8 Netzwerken ein."},"es":{"before":"Convierte tus directos en ","pill":"clips","after":" virales","line":"Pega el enlace de un directo. Encontramos tus mejores momentos y los programamos en 8 redes."},"fr":{"before":"Transformez vos lives en ","pill":"clips","after":" viraux","line":"Collez le lien d'un live. Nous trouvons vos meilleurs moments et les programmons sur 8 réseaux."},"it":{"before":"Trasforma le tue live in ","pill":"clip","after":" virali","line":"Incolla il link di una live. Troviamo i tuoi momenti migliori e li programmiamo su 8 social."},"ja":{"before":"配信をバズる","pill":"クリップ","after":"に","line":"配信リンクを貼るだけ。いちばんの瞬間を見つけて、8つのSNSへ予約投稿します。"},"ko":{"before":"방송을 바이럴 ","pill":"클립으로","after":"","line":"방송 링크를 붙여 넣으세요. 최고의 순간을 찾아 8개 플랫폼에 예약해 드려요."},"nl":{"before":"Maak virale ","pill":"clips","after":" van je streams","line":"Plak een streamlink. Wij vinden je beste momenten en plannen ze in op 8 netwerken."},"pl":{"before":"Zamień swoje streamy w viralowe ","pill":"klipy","after":"","line":"Wklej link do streamu. Znajdziemy Twoje najlepsze momenty i zaplanujemy je na 8 platformach."},"pt-BR":{"before":"Transforme suas lives em ","pill":"clipes","after":" virais","line":"Cole o link de uma live. Encontramos seus melhores momentos e agendamos em 8 redes."},"tr":{"before":"Yayınlarını viral ","pill":"kliplere","after":" dönüştür","line":"Yayın bağlantısını yapıştır. En iyi anlarını bulup 8 ağda paylaşıma planlarız."},"zh-CN":{"before":"把你的直播变成爆款","pill":"短片","after":"","line":"粘贴直播链接，我们找出你的精彩瞬间，排期发到 8 个平台。"}}[l];if(location.pathname!=="/"||(l!=="en"&&!w)||Object.keys(localStorage).some(function(k){return /^sb-.+-auth-token$/.test(k)}))s.remove();else if(w)s.querySelectorAll("[data-shell]").forEach(function(e){var v=w[e.getAttribute("data-shell")];if(v)e.textContent=v})}catch(e){}})()</script><div id="root"><div style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap"><h1>Turn your streams into viral clips</h1><p>Paste a Twitch, Kick or YouTube link. We find your best moments and schedule them to 8 networks from one calendar.</p><article><h2>Hosted for you, or run it yourself</h2><p>plan.video is open source. Its code is on <a href="https://github.com/plan-video/plan-video">GitHub</a> under AGPL-3.0: run your own copy, or build on it. Or sign up at plan.video, where the servers, the networks' apps and the updates are taken care of. <a href="/docs/open-source">Hosted or self-hosted</a></p><h2>Questions, answered</h2><h3>Is plan.video open source?</h3><p>Yes. The code is on GitHub under AGPL-3.0, so you can read it, run your own copy or build on it. plan.video is the hosted version: the servers, the networks' apps and the updates are taken care of, so there's nothing to set up.</p></article><ul><li><a href="/integrations">Integrations</a></li><li><a href="/features">Features</a></li><li><a href="/about">About</a></li><li><a href="/pricing">Pricing</a></li><li><a href="/alternatives">Compare</a></li><li><a href="/character-limits">Character limits</a></li><li><a href="/tools">Free tools</a></li><li><a href="/features/content-calendar">Content calendar</a></li><li><a href="/features/clip-studio">Clip Studio</a></li><li><a href="/features/analytics">Analytics</a></li><li><a href="/features/bulk-scheduling">Bulk scheduling</a></li><li><a href="/features/posting-queue">Auto-schedule</a></li><li><a href="/features/repeating-posts">Repeating posts</a></li><li><a href="/features/threads">Threads</a></li><li><a href="/features/ai-agents">AI agents</a></li><li><a href="/features/assistant">Assistant</a></li><li><a href="/features/collaboration">Collaboration</a></li><li><a href="/features/client-links">Client links</a></li><li><a href="/features/workspaces">Workspaces</a></li><li><a href="/features/media-library">Media library</a></li><li><a href="/features/templates">Templates</a></li><li><a href="/features/cross-posting">Cross-posting</a></li><li><a href="/features/plugs">Plugs</a></li><li><a href="/features/reliable-sending">Reliable sending</a></li><li><a href="/features/timeline-editor">Video editor</a></li><li><a href="/features/caption-styles">Caption styles</a></li><li><a href="/features/edit-by-transcript">Edit by transcript</a></li><li><a href="/features/colour-grading">Colour grading</a></li><li><a href="/features/effects-and-transitions">Effects and transitions</a></li><li><a href="/features/background-removal">Background removal</a></li><li><a href="/features/open-source">Open source</a></li><li><a href="/features/competitor-tracking">Competitor tracking</a></li><li><a href="/integrations/tiktok">Schedule TikTok videos and photo posts</a></li><li><a href="/integrations/instagram">Schedule Instagram Reels, posts and Stories</a></li><li><a href="/integrations/youtube">Schedule YouTube videos and Shorts</a></li><li><a href="/integrations/x">Schedule posts and videos to X</a></li><li><a href="/integrations/facebook">Schedule Facebook posts, videos and Stories</a></li><li><a href="/integrations/linkedin">Schedule LinkedIn posts and videos</a></li><li><a href="/integrations/threads">Schedule Threads posts</a></li><li><a href="/integrations/bluesky">Schedule Bluesky posts</a></li><li><a href="/integrations/pinterest">Schedule Pinterest Pins</a></li><li><a href="/blog/turn-twitch-streams-into-tiktoks">How to turn your Twitch streams into TikToks</a></li><li><a href="/terms">Terms of Service</a></li><li><a href="/privacy">Privacy Policy</a></li></ul></div></div>
+  <script>(function(){var started=false,start=function(hero){if(started)return;started=true;if(hero||false){["/assets/home-D-rmgeS7.js","/assets/site-faq-BWVlDzzG.js","/assets/plus-BxqQSezF.js","/assets/Icon-BePiXm0V.js","/assets/site-links-Bd32U4OQ.js","/assets/blog-posts-Clv0AYTl.js","/assets/site-words-5B3eTkj6.js","/assets/social-Bkw-or6i.js","/assets/site-section-DAr0N-Mx.js","/assets/arrow-right-CmwvRfvm.js","/assets/card-colors-CMuJVety.js","/assets/youtube-icon-BbEKwPUA.js","/assets/arrow-up-X5cU6or3.js","/assets/check-iWa_vb2C.js","/assets/chevron-down-C0yaYArk.js","/assets/clock-CDApNxaY.js","/assets/copy-DiZxK6XH.js","/assets/folder-B-ObKGJs.js","/assets/site-media-Dw0Udv8y.js","/assets/square-pen-Wu1oU5LX.js","/assets/integrations--kUsRSTk.js","/assets/feature-pages-DOD4ElHU.js","/assets/plugs-BibR-Q-I.js","/assets/bluesky-BXujayQl.js","/assets/thread-kVEPAk4l.js","/assets/site-analytics-COrtK3uz.js","/assets/chart-column-BxtzJOqR.js","/assets/calendar-days-D6j6ust7.js","/assets/chevron-right-C5uAE9Lm.js","/assets/layers-DjbgfHKP.js","/assets/video-DmtucRk7.js","/assets/posting-times-DFV4PFWT.js","/assets/social-analytics-Dt5nlSQW.js","/assets/time-zone-oOq_n-lW.js","/assets/site-rail-DUx8UUxl.js","/assets/briefcase-DqS3LWZg.js","/assets/scissors-Do0g-ANq.js","/assets/site-sky-Dj9au7Wm.js","/assets/site-assistant-BSOVYj-Y.js","/assets/at-sign-D0ZgOijP.js","/assets/chevron-left-DW9MXkVX.js","/assets/image-plus-DTknEmnd.js","/assets/maximize-2-CajMz48z.js","/assets/x-BoUZMQei.js","/assets/site-hero-clip-CHe8sp9W.js","/assets/mic-FDTQfzsZ.js","/assets/site-cta-BETQYIX1.js","/assets/site-start-bar-dk0zLpjI.js","/assets/arrow-up-right-Bo24lXAu.js","/assets/site-glass-nav-C9f-5VLi.js","/assets/layout-template-McRkd6pC.js","/assets/users-Ds7CzrLh.js","/assets/calendar-clock-7h8iBF-1.js","/assets/crosshair-YdJyTMu0.js","/assets/download-Bx4wbbLQ.js","/assets/images-dV3qfnSm.js","/assets/sparkles-DSGoeCiV.js","/assets/captions-B_8T8QmX.js","/assets/link-horizontal-CmQ6gIqB.js","/assets/message-circle-DnpNKgCN.js","/assets/palette-CRRGCub8.js","/assets/repeat-Dv6oZrXt.js","/assets/send-CbYgq1Yb.js","/assets/share-2-BFii_aHe.js","/assets/hero-colors-Bul3lHBU.js","/assets/site-footer-C4HX1nRx.js","/assets/globe-Bw1hieae.js","/assets/sun-EPFHSY2m.js","/assets/site-hero-BkZkyx7K.js","/assets/sources-D238bncs.js","/assets/handed-uploads-D91BucgZ.js","/assets/arrow-left-DujldmMs.js","/assets/crop-CpLnnXOi.js","/assets/layout-panel-top-DdfMfY0q.js","/assets/pause-D1zByrdY.js","/assets/play-CSaqUCH8.js","/assets/site-stars-DPMrAdg1.js","/assets/site-more-CS4KVOYK.js","/assets/site-calendar-BXUoNRrX.js","/assets/key-round-DZv-h7jy.js","/assets/coming-soon-CVy_Rbgs.js"].forEach(function(c){var m=document.createElement("link");m.rel="modulepreload";m.crossOrigin="";m.href=c;document.head.appendChild(m)})}var s=document.createElement("script");s.type="module";s.crossOrigin="";s.src="/assets/index-Dxnymv1f.js";document.head.appendChild(s)};if(!document.getElementById("hero-shell"))return start(false);setTimeout(function(){start(true)},1200);var types=window.PerformanceObserver&&PerformanceObserver.supportedEntryTypes;if(types&&types.indexOf("largest-contentful-paint")>=0)new PerformanceObserver(function(list,observer){if(!list.getEntries().some(function(e){return(e.url||"").indexOf("/site/hero-clouds")>=0}))return;observer.disconnect();start(true)}).observe({type:"largest-contentful-paint",buffered:true});else document.fonts.load('400 56px Inter').then(function(){requestAnimationFrame(function(){setTimeout(function(){start(true)})})},function(){start(true)})})()</script>
+  </body>
+</html>

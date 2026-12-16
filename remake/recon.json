@@ -1,0 +1,475 @@
+{
+  "url": "https://plan.video/",
+  "at": "2026-12-16T11:42:08.925Z",
+  "pages": {
+    "/": {
+      "desktop": {
+        "title": "Turn Streams into Viral Clips, Post Everywhere | plan.video",
+        "frameworks": [],
+        "canvases": 1,
+        "videos": 10,
+        "iframes": [],
+        "fonts": [
+          "Inter 100 900",
+          "Inter 400",
+          "Inter 500",
+          "Inter 100 900 italic",
+          "Luckiest Guy 400",
+          "Rubik 800 900",
+          "Rubik 700 italic"
+        ],
+        "links": [
+          {
+            "href": "https://plan.video/",
+            "nav": true,
+            "text": "planvideo"
+          },
+          {
+            "href": "https://plan.video/pricing",
+            "nav": true,
+            "text": "Pricing"
+          },
+          {
+            "href": "https://plan.video/login",
+            "nav": true,
+            "text": "Log in"
+          },
+          {
+            "href": "https://plan.video/signup",
+            "nav": true,
+            "text": "Sign up"
+          },
+          {
+            "href": "https://plan.video/integrations/tiktok",
+            "nav": false,
+            "text": "TikTok"
+          },
+          {
+            "href": "https://plan.video/integrations/instagram",
+            "nav": false,
+            "text": "Instagram"
+          },
+          {
+            "href": "https://plan.video/integrations/youtube",
+            "nav": false,
+            "text": "YouTube"
+          },
+          {
+            "href": "https://plan.video/integrations/x",
+            "nav": false,
+            "text": "Twitter/X"
+          },
+          {
+            "href": "https://plan.video/integrations/facebook",
+            "nav": false,
+            "text": "Facebook"
+          },
+          {
+            "href": "https://plan.video/integrations/linkedin",
+            "nav": false,
+            "text": "LinkedIn"
+          },
+          {
+            "href": "https://plan.video/integrations/threads",
+            "nav": false,
+            "text": "Threads"
+          },
+          {
+            "href": "https://plan.video/integrations/bluesky",
+            "nav": false,
+            "text": "Bluesky"
+          },
+          {
+            "href": "https://plan.video/integrations/pinterest",
+            "nav": false,
+            "text": "PinterestSoon"
+          },
+          {
+            "href": "https://plan.video/#clips",
+            "nav": true,
+            "text": "01 Clip Studio"
+          },
+          {
+            "href": "https://plan.video/#edit",
+            "nav": true,
+            "text": "02 Edit"
+          },
+          {
+            "href": "https://plan.video/#schedule",
+            "nav": true,
+            "text": "03 Post & schedule"
+          },
+          {
+            "href": "https://plan.video/#analytics",
+            "nav": true,
+            "text": "04 Analytics"
+          },
+          {
+            "href": "https://plan.video/#assistant",
+            "nav": true,
+            "text": "05 Assistant"
+          },
+          {
+            "href": "https://plan.video/#teams",
+            "nav": true,
+            "text": "06 Teams"
+          },
+          {
+            "href": "https://plan.video/features/clip-studio",
+            "nav": false,
+            "text": "Learn more: It finds the clips for you"
+          },
+          {
+            "href": "https://plan.video/privacy",
+            "nav": false,
+            "text": "Privacy Policy"
+          }
+        ],
+        "height": 2381
+      },
+      "phone": {
+        "title": "Turn Streams into Viral Clips, Post Everywhere | plan.video",
+        "frameworks": [],
+        "canvases": 1,
+        "videos": 10,
+        "iframes": [],
+        "fonts": [
+          "Inter 100 900",
+          "Inter 400",
+          "Inter 500",
+          "Inter 100 900 italic",
+          "Luckiest Guy 400",
+          "Rubik 800 900",
+          "Rubik 700 italic"
+        ],
+        "links": [
+          {
+            "href": "https://plan.video/",
+            "nav": true,
+            "text": "planvideo"
+          },
+          {
+            "href": "https://plan.video/pricing",
+            "nav": true,
+            "text": "Pricing"
+          },
+          {
+            "href": "https://plan.video/login",
+            "nav": true,
+            "text": "Log in"
+          },
+          {
+            "href": "https://plan.video/signup",
+            "nav": true,
+            "text": "Sign up"
+          },
+          {
+            "href": "https://plan.video/features/clip-studio",
+            "nav": true,
+            "text": "Clip Studio"
+          },
+          {
+            "href": "https://plan.video/features/timeline-editor",
+            "nav": true,
+            "text": "Edit"
+          },
+          {
+            "href": "https://plan.video/features/content-calendar",
+            "nav": true,
+            "text": "Post & schedule"
+          },
+          {
+            "href": "https://plan.video/features/analytics",
+            "nav": true,
+            "text": "Analytics"
+          },
+          {
+            "href": "https://plan.video/features/ai-agents",
+            "nav": true,
+            "text": "AI agents"
+          },
+          {
+            "href": "https://plan.video/features/collaboration",
+            "nav": true,
+            "text": "Teams"
+          },
+          {
+            "href": "https://plan.video/features",
+            "nav": true,
+            "text": "All features"
+          },
+          {
+            "href": "https://plan.video/changelog",
+            "nav": true,
+            "text": "What's new"
+          },
+          {
+            "href": "https://plan.video/docs",
+            "nav": true,
+            "text": "Docs"
+          },
+          {
+            "href": "https://plan.video/support",
+            "nav": true,
+            "text": "Support"
+          },
+          {
+            "href": "https://plan.video/integrations/tiktok",
+            "nav": true,
+            "text": "TikTok"
+          },
+          {
+            "href": "https://plan.video/integrations/instagram",
+            "nav": true,
+            "text": "Instagram"
+          },
+          {
+            "href": "https://plan.video/integrations/youtube",
+            "nav": true,
+            "text": "YouTube"
+          },
+          {
+            "href": "https://plan.video/integrations/x",
+            "nav": true,
+            "text": "Twitter/X"
+          },
+          {
+            "href": "https://plan.video/integrations/facebook",
+            "nav": true,
+            "text": "Facebook"
+          },
+          {
+            "href": "https://plan.video/integrations/linkedin",
+            "nav": true,
+            "text": "LinkedIn"
+          },
+          {
+            "href": "https://plan.video/integrations/threads",
+            "nav": true,
+            "text": "Threads"
+          },
+          {
+            "href": "https://plan.video/integrations/bluesky",
+            "nav": true,
+            "text": "Bluesky"
+          },
+          {
+            "href": "https://plan.video/integrations/pinterest",
+            "nav": true,
+            "text": "Pinterest"
+          },
+          {
+            "href": "https://plan.video/agents/claude-code",
+            "nav": true,
+            "text": "Claude Code"
+          },
+          {
+            "href": "https://plan.video/agents/claude",
+            "nav": true,
+            "text": "Claude Desktop"
+          },
+          {
+            "href": "https://plan.video/agents/codex",
+            "nav": true,
+            "text": "Codex"
+          },
+          {
+            "href": "https://plan.video/agents/cursor",
+            "nav": true,
+            "text": "Cursor"
+          },
+          {
+            "href": "https://plan.video/agents/vs-code-copilot",
+            "nav": true,
+            "text": "VS Code Copilot"
+          },
+          {
+            "href": "https://plan.video/agents/gemini-cli",
+            "nav": true,
+            "text": "Gemini CLI"
+          },
+          {
+            "href": "https://plan.video/integrations",
+            "nav": true,
+            "text": "See all app integrations"
+          },
+          {
+            "href": "https://plan.video/tools/twitch-clip-downloader",
+            "nav": true,
+            "text": "Twitch clip downloader"
+          },
+          {
+            "href": "https://plan.video/tools/cs2-killfeed-generator",
+            "nav": true,
+            "text": "CS2 killfeed generator"
+          },
+          {
+            "href": "https://plan.video/tools/valorant-killfeed-generator",
+            "nav": true,
+            "text": "Valorant killfeed generator"
+          },
+          {
+            "href": "https://plan.video/tools/background-remover",
+            "nav": true,
+            "text": "Background remover"
+          },
+          {
+            "href": "https://plan.video/tools/image-resizer",
+            "nav": true,
+            "text": "Social media image resizer"
+          },
+          {
+            "href": "https://plan.video/tools/fake-chat-generator",
+            "nav": true,
+            "text": "Fake chat and comment generator"
+          },
+          {
+            "href": "https://plan.video/tools",
+            "nav": true,
+            "text": "All free tools"
+          },
+          {
+            "href": "https://plan.video/blog",
+            "nav": true,
+            "text": "Blog"
+          },
+          {
+            "href": "https://plan.video/character-limits",
+            "nav": true,
+            "text": "Character limits"
+          },
+          {
+            "href": "https://plan.video/pricing",
+            "nav": true,
+            "text": "Pricing"
+          },
+          {
+            "href": "https://plan.video/login",
+            "nav": true,
+            "text": "Log in"
+          },
+          {
+            "href": "https://plan.video/integrations/tiktok",
+            "nav": false,
+            "text": "TikTok"
+          },
+          {
+            "href": "https://plan.video/integrations/instagram",
+            "nav": false,
+            "text": "Instagram"
+          },
+          {
+            "href": "https://plan.video/integrations/youtube",
+            "nav": false,
+            "text": "YouTube"
+          },
+          {
+            "href": "https://plan.video/integrations/x",
+            "nav": false,
+            "text": "Twitter/X"
+          },
+          {
+            "href": "https://plan.video/integrations/facebook",
+            "nav": false,
+            "text": "Facebook"
+          },
+          {
+            "href": "https://plan.video/integrations/linkedin",
+            "nav": false,
+            "text": "LinkedIn"
+          },
+          {
+            "href": "https://plan.video/integrations/threads",
+            "nav": false,
+            "text": "Threads"
+          },
+          {
+            "href": "https://plan.video/integrations/bluesky",
+            "nav": false,
+            "text": "Bluesky"
+          },
+          {
+            "href": "https://plan.video/integrations/pinterest",
+            "nav": false,
+            "text": "PinterestSoon"
+          },
+          {
+            "href": "https://plan.video/#clips",
+            "nav": true,
+            "text": "01 Clip Studio"
+          },
+          {
+            "href": "https://plan.video/#edit",
+            "nav": true,
+            "text": "02 Edit"
+          },
+          {
+            "href": "https://plan.video/#schedule",
+            "nav": true,
+            "text": "03 Post & schedule"
+          },
+          {
+            "href": "https://plan.video/#analytics",
+            "nav": true,
+            "text": "04 Analytics"
+          },
+          {
+            "href": "https://plan.video/#assistant",
+            "nav": true,
+            "text": "05 Assistant"
+          },
+          {
+            "href": "https://plan.video/#teams",
+            "nav": true,
+            "text": "06 Teams"
+          },
+          {
+            "href": "https://plan.video/features/clip-studio",
+            "nav": false,
+            "text": "Learn more: It finds the clips for you"
+          },
+          {
+            "href": "https://plan.video/features/timeline-editor",
+            "nav": false,
+            "text": "Learn more: A real video editor"
+          },
+          {
+            "href": "https://plan.video/features/content-calendar",
+            "nav": false,
+            "text": "Learn more: Your whole month of posts"
+          },
+          {
+            "href": "https://plan.video/privacy",
+            "nav": false,
+            "text": "Privacy Policy"
+          }
+        ],
+        "height": 3598
+      }
+    }
+  },
+  "archive": false,
+  "stats": {
+    "files": 722,
+    "bytes": 26114273,
+    "counts": {
+      "pages": 1,
+      "images": 24,
+      "styles": 1,
+      "fonts": 15,
+      "scripts": 671,
+      "api": 2,
+      "media": 8
+    },
+    "archived": 0,
+    "sourceMaps": {
+      "maps": 0,
+      "files": 0
+    }
+  },
+  "trackersRemoved": [
+    "sentry.io"
+  ],
+  "streaming": [],
+  "blockedHosts": []
+}

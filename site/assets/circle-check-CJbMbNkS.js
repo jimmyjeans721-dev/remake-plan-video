@@ -1,0 +1,1 @@
+import{I as a}from"./Icon-BePiXm0V.js";import{c as r,m as o}from"./index-Dxnymv1f.js";var c={name:"circle-check",size:24,node:[["circle",{cx:"12",cy:"12",r:"10",key:"1mglay"}],["path",{d:"m16 9-5.5 5.5L8 12",key:"xofnsj"}]],aliases:["check-circle-2"]};c.node;var i=e=>r(a,o(e,{icon:c})),n=i;export{n as c};

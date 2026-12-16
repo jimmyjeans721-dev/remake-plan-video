@@ -1,0 +1,1 @@
+import{h as t}from"./twitch-live-Due7X7ZQ.js";import{c as o,aI as r}from"./index-Dxnymv1f.js";import"./login-handoff-u1NDYuw4.js";import"./stream-clips-RMY4yFXn.js";import"./clips-allowance-DbKWfm0t.js";import"./caption-words-BRfohXjN.js";function p(){return o(r,{get href(){return t(window.location.search)}})}export{p as TwitchCallbackPage};

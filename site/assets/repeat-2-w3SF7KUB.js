@@ -1,0 +1,1 @@
+import{I as t}from"./Icon-BePiXm0V.js";import{c as r,m as o}from"./index-Dxnymv1f.js";var a={name:"repeat-2",size:24,node:[["path",{d:"m2 9 3-3 3 3",key:"1ltn5i"}],["path",{d:"M13 18H7a2 2 0 0 1-2-2V6",key:"1r6tfw"}],["path",{d:"m22 15-3 3-3-3",key:"4rnwn2"}],["path",{d:"M11 6h6a2 2 0 0 1 2 2v10",key:"2f72bc"}]]};a.node;var p=e=>r(t,o(e,{icon:a})),d=p;export{d as r};

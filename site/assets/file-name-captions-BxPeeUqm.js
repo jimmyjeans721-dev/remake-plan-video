@@ -1,0 +1,1 @@
+import{h as a}from"./index-Dxnymv1f.js";const e="plan.file-name-captions";function o(){try{return localStorage.getItem(e)!=="off"}catch{return!0}}const[n,r]=a(o()),c=n;function l(t){r(t);try{localStorage.setItem(e,t?"on":"off")}catch{}}export{c as f,l as s};

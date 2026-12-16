@@ -1,0 +1,5305 @@
+{
+  "site": "https://plan.video/",
+  "generatedAt": "2026-12-16T12:19:50.546Z",
+  "howToSwap": "Set a slot's `swap`, then run `remake apply`. Text and attributes: the new words. Images: a path to your file. Videos: a path to an MP4, or to a photo (it becomes a slow-zoom clip). Fonts: a Google Fonts family name (e.g. \"Inter\"). Links: the new URL. Forms: the address that should receive submissions. Colours: any CSS colour. Inline SVG logos: a path to your .svg. Leave `swap` null to keep the original.",
+  "summary": {
+    "total": 193,
+    "swapped": 0,
+    "yours": 0,
+    "groups": {
+      "Copy": {
+        "slots": 62,
+        "swapped": 0,
+        "words": 276
+      },
+      "Headlines": {
+        "slots": 4,
+        "swapped": 0,
+        "words": 22
+      },
+      "Buttons & menus": {
+        "slots": 46,
+        "swapped": 0,
+        "words": 112
+      },
+      "Photos": {
+        "slots": 13,
+        "swapped": 0,
+        "words": 0
+      },
+      "Fonts": {
+        "slots": 4,
+        "swapped": 0,
+        "words": 0
+      },
+      "Colours": {
+        "slots": 10,
+        "swapped": 0,
+        "words": 0
+      },
+      "Links & contact": {
+        "slots": 46,
+        "swapped": 0,
+        "words": 0
+      },
+      "Search & sharing": {
+        "slots": 6,
+        "swapped": 0,
+        "words": 0
+      },
+      "Icons": {
+        "slots": 2,
+        "swapped": 0,
+        "words": 0
+      }
+    }
+  },
+  "slots": [
+    {
+      "id": "t-f0de584a",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Yes. The code is on GitHub under AGPL-3.0, so you can read it, run your own copy or build on it. plan.video is the hosted version: the servers, the networks' apps and the updates are taken care of, so there's nothing to set up.",
+      "section": "article",
+      "tag": "p",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-61f22440",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Paste a Twitch, Kick or YouTube link, or upload a video. plan.video finds the best moments, frames them for phones with captions, and puts them on your calendar.",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\de-LtTkmx5I.js",
+          "mode": "literal",
+          "needle": "\"Paste a Twitch, Kick or YouTube link, or upload a video. plan.video finds the best moments, frames them for phones with captions, and puts them on your calendar.\""
+        },
+        {
+          "file": "site\\assets\\es-D7CB3xop.js",
+          "mode": "literal",
+          "needle": "\"Paste a Twitch, Kick or YouTube link, or upload a video. plan.video finds the best moments, frames them for phones with captions, and puts them on your calendar.\""
+        },
+        {
+          "file": "site\\assets\\fr-CPEvECeA.js",
+          "mode": "literal",
+          "needle": "\"Paste a Twitch, Kick or YouTube link, or upload a video. plan.video finds the best moments, frames them for phones with captions, and puts them on your calendar.\""
+        },
+        {
+          "file": "site\\assets\\it-Bv9uQaDC.js",
+          "mode": "literal",
+          "needle": "\"Paste a Twitch, Kick or YouTube link, or upload a video. plan.video finds the best moments, frames them for phones with captions, and puts them on your calendar.\""
+        },
+        {
+          "file": "site\\assets\\ja-ChxfBGm5.js",
+          "mode": "literal",
+          "needle": "\"Paste a Twitch, Kick or YouTube link, or upload a video. plan.video finds the best moments, frames them for phones with captions, and puts them on your calendar.\""
+        },
+        {
+          "file": "site\\assets\\ko-cn7Xuq2m.js",
+          "mode": "literal",
+          "needle": "\"Paste a Twitch, Kick or YouTube link, or upload a video. plan.video finds the best moments, frames them for phones with captions, and puts them on your calendar.\""
+        },
+        {
+          "file": "site\\assets\\nl-C_86kxz-.js",
+          "mode": "literal",
+          "needle": "\"Paste a Twitch, Kick or YouTube link, or upload a video. plan.video finds the best moments, frames them for phones with captions, and puts them on your calendar.\""
+        },
+        {
+          "file": "site\\assets\\pl-BE_arwlS.js",
+          "mode": "literal",
+          "needle": "\"Paste a Twitch, Kick or YouTube link, or upload a video. plan.video finds the best moments, frames them for phones with captions, and puts them on your calendar.\""
+        },
+        {
+          "file": "site\\assets\\pt-BR-DddC1vS3.js",
+          "mode": "literal",
+          "needle": "\"Paste a Twitch, Kick or YouTube link, or upload a video. plan.video finds the best moments, frames them for phones with captions, and puts them on your calendar.\""
+        },
+        {
+          "file": "site\\assets\\site-hero-clip-CHe8sp9W.js",
+          "mode": "literal",
+          "needle": "\"Paste a Twitch, Kick or YouTube link, or upload a video. plan.video finds the best moments, frames them for phones with captions, and puts them on your calendar.\""
+        },
+        {
+          "file": "site\\assets\\tr-BBrJpS_u.js",
+          "mode": "literal",
+          "needle": "\"Paste a Twitch, Kick or YouTube link, or upload a video. plan.video finds the best moments, frames them for phones with captions, and puts them on your calendar.\""
+        },
+        {
+          "file": "site\\assets\\zh-CN-QhL7hX9c.js",
+          "mode": "literal",
+          "needle": "\"Paste a Twitch, Kick or YouTube link, or upload a video. plan.video finds the best moments, frames them for phones with captions, and puts them on your calendar.\""
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-ecf537cb",
+      "kind": "text",
+      "group": "Copy",
+      "value": "under AGPL-3.0: run your own copy, or build on it. Or sign up at plan.video, where the servers, the networks' apps and the updates are taken care of.",
+      "section": "article",
+      "tag": "p",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "node"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-8fd49da9",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Paste a Twitch, Kick or YouTube link. We find your best moments and schedule them to 8 networks from one calendar.",
+      "section": "div#root",
+      "tag": "p",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-e0af2524",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Paste a stream link. We find your best moments and schedule them to 8 networks.",
+      "section": "div#hero-shell",
+      "tag": "p",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-d749201c",
+      "kind": "text",
+      "group": "Copy",
+      "value": "A one-tap through the smoke on the last round, and chat went wild.",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\de-LtTkmx5I.js",
+          "mode": "literal",
+          "needle": "\"A one-tap through the smoke on the last round, and chat went wild.\""
+        },
+        {
+          "file": "site\\assets\\es-D7CB3xop.js",
+          "mode": "literal",
+          "needle": "\"A one-tap through the smoke on the last round, and chat went wild.\""
+        },
+        {
+          "file": "site\\assets\\fr-CPEvECeA.js",
+          "mode": "literal",
+          "needle": "\"A one-tap through the smoke on the last round, and chat went wild.\""
+        },
+        {
+          "file": "site\\assets\\it-Bv9uQaDC.js",
+          "mode": "literal",
+          "needle": "\"A one-tap through the smoke on the last round, and chat went wild.\""
+        },
+        {
+          "file": "site\\assets\\ja-ChxfBGm5.js",
+          "mode": "literal",
+          "needle": "\"A one-tap through the smoke on the last round, and chat went wild.\""
+        },
+        {
+          "file": "site\\assets\\ko-cn7Xuq2m.js",
+          "mode": "literal",
+          "needle": "\"A one-tap through the smoke on the last round, and chat went wild.\""
+        },
+        {
+          "file": "site\\assets\\nl-C_86kxz-.js",
+          "mode": "literal",
+          "needle": "\"A one-tap through the smoke on the last round, and chat went wild.\""
+        },
+        {
+          "file": "site\\assets\\pl-BE_arwlS.js",
+          "mode": "literal",
+          "needle": "\"A one-tap through the smoke on the last round, and chat went wild.\""
+        },
+        {
+          "file": "site\\assets\\pt-BR-DddC1vS3.js",
+          "mode": "literal",
+          "needle": "\"A one-tap through the smoke on the last round, and chat went wild.\""
+        },
+        {
+          "file": "site\\assets\\site-hero-clip-CHe8sp9W.js",
+          "mode": "literal",
+          "needle": "\"A one-tap through the smoke on the last round, and chat went wild.\""
+        },
+        {
+          "file": "site\\assets\\tr-BBrJpS_u.js",
+          "mode": "literal",
+          "needle": "\"A one-tap through the smoke on the last round, and chat went wild.\""
+        },
+        {
+          "file": "site\\assets\\zh-CN-QhL7hX9c.js",
+          "mode": "literal",
+          "needle": "\"A one-tap through the smoke on the last round, and chat went wild.\""
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-657f1958",
+      "kind": "text",
+      "group": "Copy",
+      "value": "plan.video is open source. Its code is on",
+      "section": "article",
+      "tag": "p",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "node"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-7ecd8f69",
+      "kind": "text",
+      "group": "Copy",
+      "value": "from what was said and what chat did",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\clip-studio-BGIuHx1X.js",
+          "mode": "literal",
+          "needle": "\"from what was said and what chat did\""
+        },
+        {
+          "file": "site\\assets\\de-LtTkmx5I.js",
+          "mode": "literal",
+          "needle": "\"from what was said and what chat did\""
+        },
+        {
+          "file": "site\\assets\\es-D7CB3xop.js",
+          "mode": "literal",
+          "needle": "\"from what was said and what chat did\""
+        },
+        {
+          "file": "site\\assets\\fr-CPEvECeA.js",
+          "mode": "literal",
+          "needle": "\"from what was said and what chat did\""
+        },
+        {
+          "file": "site\\assets\\it-Bv9uQaDC.js",
+          "mode": "literal",
+          "needle": "\"from what was said and what chat did\""
+        },
+        {
+          "file": "site\\assets\\ja-ChxfBGm5.js",
+          "mode": "literal",
+          "needle": "\"from what was said and what chat did\""
+        },
+        {
+          "file": "site\\assets\\ko-cn7Xuq2m.js",
+          "mode": "literal",
+          "needle": "\"from what was said and what chat did\""
+        },
+        {
+          "file": "site\\assets\\nl-C_86kxz-.js",
+          "mode": "literal",
+          "needle": "\"from what was said and what chat did\""
+        },
+        {
+          "file": "site\\assets\\pl-BE_arwlS.js",
+          "mode": "literal",
+          "needle": "\"from what was said and what chat did\""
+        },
+        {
+          "file": "site\\assets\\pt-BR-DddC1vS3.js",
+          "mode": "literal",
+          "needle": "\"from what was said and what chat did\""
+        },
+        {
+          "file": "site\\assets\\site-hero-clip-CHe8sp9W.js",
+          "mode": "literal",
+          "needle": "\"from what was said and what chat did\""
+        },
+        {
+          "file": "site\\assets\\tr-BBrJpS_u.js",
+          "mode": "literal",
+          "needle": "\"from what was said and what chat did\""
+        },
+        {
+          "file": "site\\assets\\zh-CN-QhL7hX9c.js",
+          "mode": "literal",
+          "needle": "\"from what was said and what chat did\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-ccddd00c",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Drop a stream link or upload a clip",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\de-LtTkmx5I.js",
+          "mode": "literal",
+          "needle": "\"Drop a stream link or upload a clip\""
+        },
+        {
+          "file": "site\\assets\\es-D7CB3xop.js",
+          "mode": "literal",
+          "needle": "\"Drop a stream link or upload a clip\""
+        },
+        {
+          "file": "site\\assets\\fr-CPEvECeA.js",
+          "mode": "literal",
+          "needle": "\"Drop a stream link or upload a clip\""
+        },
+        {
+          "file": "site\\assets\\it-Bv9uQaDC.js",
+          "mode": "literal",
+          "needle": "\"Drop a stream link or upload a clip\""
+        },
+        {
+          "file": "site\\assets\\ja-ChxfBGm5.js",
+          "mode": "literal",
+          "needle": "\"Drop a stream link or upload a clip\""
+        },
+        {
+          "file": "site\\assets\\ko-cn7Xuq2m.js",
+          "mode": "literal",
+          "needle": "\"Drop a stream link or upload a clip\""
+        },
+        {
+          "file": "site\\assets\\nl-C_86kxz-.js",
+          "mode": "literal",
+          "needle": "\"Drop a stream link or upload a clip\""
+        },
+        {
+          "file": "site\\assets\\pl-BE_arwlS.js",
+          "mode": "literal",
+          "needle": "\"Drop a stream link or upload a clip\""
+        },
+        {
+          "file": "site\\assets\\pt-BR-DddC1vS3.js",
+          "mode": "literal",
+          "needle": "\"Drop a stream link or upload a clip\""
+        },
+        {
+          "file": "site\\assets\\site-hero-BkZkyx7K.js",
+          "mode": "literal",
+          "needle": "\"Drop a stream link or upload a clip\""
+        },
+        {
+          "file": "site\\assets\\tr-BBrJpS_u.js",
+          "mode": "literal",
+          "needle": "\"Drop a stream link or upload a clip\""
+        },
+        {
+          "file": "site\\assets\\zh-CN-QhL7hX9c.js",
+          "mode": "literal",
+          "needle": "\"Drop a stream link or upload a clip\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-3f8b7c2d",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Turn your streams into viral clips",
+      "section": "div#hero-shell",
+      "tag": "p",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        },
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-c1e45142",
+      "kind": "text",
+      "group": "Copy",
+      "value": "For streamers, creators and teams",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\de-LtTkmx5I.js",
+          "mode": "literal",
+          "needle": "\"For streamers, creators and teams\""
+        },
+        {
+          "file": "site\\assets\\es-D7CB3xop.js",
+          "mode": "literal",
+          "needle": "\"For streamers, creators and teams\""
+        },
+        {
+          "file": "site\\assets\\fr-CPEvECeA.js",
+          "mode": "literal",
+          "needle": "\"For streamers, creators and teams\""
+        },
+        {
+          "file": "site\\assets\\home-D-rmgeS7.js",
+          "mode": "literal",
+          "needle": "\"For streamers, creators and teams\""
+        },
+        {
+          "file": "site\\assets\\it-Bv9uQaDC.js",
+          "mode": "literal",
+          "needle": "\"For streamers, creators and teams\""
+        },
+        {
+          "file": "site\\assets\\ja-ChxfBGm5.js",
+          "mode": "literal",
+          "needle": "\"For streamers, creators and teams\""
+        },
+        {
+          "file": "site\\assets\\ko-cn7Xuq2m.js",
+          "mode": "literal",
+          "needle": "\"For streamers, creators and teams\""
+        },
+        {
+          "file": "site\\assets\\nl-C_86kxz-.js",
+          "mode": "literal",
+          "needle": "\"For streamers, creators and teams\""
+        },
+        {
+          "file": "site\\assets\\pl-BE_arwlS.js",
+          "mode": "literal",
+          "needle": "\"For streamers, creators and teams\""
+        },
+        {
+          "file": "site\\assets\\pt-BR-DddC1vS3.js",
+          "mode": "literal",
+          "needle": "\"For streamers, creators and teams\""
+        },
+        {
+          "file": "site\\assets\\tr-BBrJpS_u.js",
+          "mode": "literal",
+          "needle": "\"For streamers, creators and teams\""
+        },
+        {
+          "file": "site\\assets\\zh-CN-QhL7hX9c.js",
+          "mode": "literal",
+          "needle": "\"For streamers, creators and teams\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-005ef5ef",
+      "kind": "text",
+      "group": "Copy",
+      "value": "twitch.tv/videos/2931343235",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\site-hero-BkZkyx7K.js",
+          "mode": "literal",
+          "needle": "\"twitch.tv/videos/2931343235\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-0482db37",
+      "kind": "text",
+      "group": "Copy",
+      "value": "The spotlight finds you.",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\de-CjuUQ01x.js",
+          "mode": "literal",
+          "needle": "\"The spotlight finds you.\""
+        },
+        {
+          "file": "site\\assets\\es-DvQMr2b_.js",
+          "mode": "literal",
+          "needle": "\"The spotlight finds you.\""
+        },
+        {
+          "file": "site\\assets\\fr-DnHtGQC0.js",
+          "mode": "literal",
+          "needle": "\"The spotlight finds you.\""
+        },
+        {
+          "file": "site\\assets\\it-qxd6zLWm.js",
+          "mode": "literal",
+          "needle": "\"The spotlight finds you.\""
+        },
+        {
+          "file": "site\\assets\\ja-BOBmyBib.js",
+          "mode": "literal",
+          "needle": "\"The spotlight finds you.\""
+        },
+        {
+          "file": "site\\assets\\ko-GGt9k9u-.js",
+          "mode": "literal",
+          "needle": "\"The spotlight finds you.\""
+        },
+        {
+          "file": "site\\assets\\nl-CKR44H6m.js",
+          "mode": "literal",
+          "needle": "\"The spotlight finds you.\""
+        },
+        {
+          "file": "site\\assets\\pl-CY2UxBoX.js",
+          "mode": "literal",
+          "needle": "\"The spotlight finds you.\""
+        },
+        {
+          "file": "site\\assets\\project-BUSBEtpi.js",
+          "mode": "literal",
+          "needle": "\"The spotlight finds you.\""
+        },
+        {
+          "file": "site\\assets\\pt-BR-B5AvvqZ3.js",
+          "mode": "literal",
+          "needle": "\"The spotlight finds you.\""
+        },
+        {
+          "file": "site\\assets\\site-hero-clip-CHe8sp9W.js",
+          "mode": "literal",
+          "needle": "\"The spotlight finds you.\""
+        },
+        {
+          "file": "site\\assets\\tr-Dr6hp6PR.js",
+          "mode": "literal",
+          "needle": "\"The spotlight finds you.\""
+        },
+        {
+          "file": "site\\assets\\zh-CN-DAYVgIyc.js",
+          "mode": "literal",
+          "needle": "\"The spotlight finds you.\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-43cf2c7f",
+      "kind": "text",
+      "group": "Copy",
+      "value": "He didn't expect this 😱",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\site-hero-clip-CHe8sp9W.js",
+          "mode": "literal",
+          "needle": "\"He didn't expect this 😱\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-e565602f",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Chat lost it at this one",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\de-LtTkmx5I.js",
+          "mode": "literal",
+          "needle": "\"Chat lost it at this one\""
+        },
+        {
+          "file": "site\\assets\\es-D7CB3xop.js",
+          "mode": "literal",
+          "needle": "\"Chat lost it at this one\""
+        },
+        {
+          "file": "site\\assets\\fr-CPEvECeA.js",
+          "mode": "literal",
+          "needle": "\"Chat lost it at this one\""
+        },
+        {
+          "file": "site\\assets\\it-Bv9uQaDC.js",
+          "mode": "literal",
+          "needle": "\"Chat lost it at this one\""
+        },
+        {
+          "file": "site\\assets\\ja-ChxfBGm5.js",
+          "mode": "literal",
+          "needle": "\"Chat lost it at this one\""
+        },
+        {
+          "file": "site\\assets\\ko-cn7Xuq2m.js",
+          "mode": "literal",
+          "needle": "\"Chat lost it at this one\""
+        },
+        {
+          "file": "site\\assets\\nl-C_86kxz-.js",
+          "mode": "literal",
+          "needle": "\"Chat lost it at this one\""
+        },
+        {
+          "file": "site\\assets\\pl-BE_arwlS.js",
+          "mode": "literal",
+          "needle": "\"Chat lost it at this one\""
+        },
+        {
+          "file": "site\\assets\\pt-BR-DddC1vS3.js",
+          "mode": "literal",
+          "needle": "\"Chat lost it at this one\""
+        },
+        {
+          "file": "site\\assets\\site-hero-clip-CHe8sp9W.js",
+          "mode": "literal",
+          "needle": "\"Chat lost it at this one\""
+        },
+        {
+          "file": "site\\assets\\tr-BBrJpS_u.js",
+          "mode": "literal",
+          "needle": "\"Chat lost it at this one\""
+        },
+        {
+          "file": "site\\assets\\zh-CN-QhL7hX9c.js",
+          "mode": "literal",
+          "needle": "\"Chat lost it at this one\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-0bc181b6",
+      "kind": "text",
+      "group": "Copy",
+      "value": "He didn't see me coming",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\de-LtTkmx5I.js",
+          "mode": "literal",
+          "needle": "\"He didn't see me coming\""
+        },
+        {
+          "file": "site\\assets\\es-D7CB3xop.js",
+          "mode": "literal",
+          "needle": "\"He didn't see me coming\""
+        },
+        {
+          "file": "site\\assets\\fr-CPEvECeA.js",
+          "mode": "literal",
+          "needle": "\"He didn't see me coming\""
+        },
+        {
+          "file": "site\\assets\\it-Bv9uQaDC.js",
+          "mode": "literal",
+          "needle": "\"He didn't see me coming\""
+        },
+        {
+          "file": "site\\assets\\ja-ChxfBGm5.js",
+          "mode": "literal",
+          "needle": "\"He didn't see me coming\""
+        },
+        {
+          "file": "site\\assets\\ko-cn7Xuq2m.js",
+          "mode": "literal",
+          "needle": "\"He didn't see me coming\""
+        },
+        {
+          "file": "site\\assets\\nl-C_86kxz-.js",
+          "mode": "literal",
+          "needle": "\"He didn't see me coming\""
+        },
+        {
+          "file": "site\\assets\\pl-BE_arwlS.js",
+          "mode": "literal",
+          "needle": "\"He didn't see me coming\""
+        },
+        {
+          "file": "site\\assets\\pt-BR-DddC1vS3.js",
+          "mode": "literal",
+          "needle": "\"He didn't see me coming\""
+        },
+        {
+          "file": "site\\assets\\site-hero-clip-CHe8sp9W.js",
+          "mode": "literal",
+          "needle": "\"He didn't see me coming\""
+        },
+        {
+          "file": "site\\assets\\tr-BBrJpS_u.js",
+          "mode": "literal",
+          "needle": "\"He didn't see me coming\""
+        },
+        {
+          "file": "site\\assets\\zh-CN-QhL7hX9c.js",
+          "mode": "literal",
+          "needle": "\"He didn't see me coming\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-8052b44f",
+      "kind": "text",
+      "group": "Copy",
+      "value": "then see what worked.",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\de-LtTkmx5I.js",
+          "mode": "literal",
+          "needle": "\"then see what worked.\""
+        },
+        {
+          "file": "site\\assets\\es-D7CB3xop.js",
+          "mode": "literal",
+          "needle": "\"then see what worked.\""
+        },
+        {
+          "file": "site\\assets\\fr-CPEvECeA.js",
+          "mode": "literal",
+          "needle": "\"then see what worked.\""
+        },
+        {
+          "file": "site\\assets\\home-D-rmgeS7.js",
+          "mode": "literal",
+          "needle": "\"then see what worked.\""
+        },
+        {
+          "file": "site\\assets\\it-Bv9uQaDC.js",
+          "mode": "literal",
+          "needle": "\"then see what worked.\""
+        },
+        {
+          "file": "site\\assets\\ja-ChxfBGm5.js",
+          "mode": "literal",
+          "needle": "\"then see what worked.\""
+        },
+        {
+          "file": "site\\assets\\ko-cn7Xuq2m.js",
+          "mode": "literal",
+          "needle": "\"then see what worked.\""
+        },
+        {
+          "file": "site\\assets\\nl-C_86kxz-.js",
+          "mode": "literal",
+          "needle": "\"then see what worked.\""
+        },
+        {
+          "file": "site\\assets\\pl-BE_arwlS.js",
+          "mode": "literal",
+          "needle": "\"then see what worked.\""
+        },
+        {
+          "file": "site\\assets\\pt-BR-DddC1vS3.js",
+          "mode": "literal",
+          "needle": "\"then see what worked.\""
+        },
+        {
+          "file": "site\\assets\\tr-BBrJpS_u.js",
+          "mode": "literal",
+          "needle": "\"then see what worked.\""
+        },
+        {
+          "file": "site\\assets\\zh-CN-QhL7hX9c.js",
+          "mode": "literal",
+          "needle": "\"then see what worked.\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-cdf370c2",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Ace on the last round",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\de-LtTkmx5I.js",
+          "mode": "literal",
+          "needle": "\"Ace on the last round\""
+        },
+        {
+          "file": "site\\assets\\es-D7CB3xop.js",
+          "mode": "literal",
+          "needle": "\"Ace on the last round\""
+        },
+        {
+          "file": "site\\assets\\fr-CPEvECeA.js",
+          "mode": "literal",
+          "needle": "\"Ace on the last round\""
+        },
+        {
+          "file": "site\\assets\\it-Bv9uQaDC.js",
+          "mode": "literal",
+          "needle": "\"Ace on the last round\""
+        },
+        {
+          "file": "site\\assets\\ja-ChxfBGm5.js",
+          "mode": "literal",
+          "needle": "\"Ace on the last round\""
+        },
+        {
+          "file": "site\\assets\\ko-cn7Xuq2m.js",
+          "mode": "literal",
+          "needle": "\"Ace on the last round\""
+        },
+        {
+          "file": "site\\assets\\nl-C_86kxz-.js",
+          "mode": "literal",
+          "needle": "\"Ace on the last round\""
+        },
+        {
+          "file": "site\\assets\\pl-BE_arwlS.js",
+          "mode": "literal",
+          "needle": "\"Ace on the last round\""
+        },
+        {
+          "file": "site\\assets\\pt-BR-DddC1vS3.js",
+          "mode": "literal",
+          "needle": "\"Ace on the last round\""
+        },
+        {
+          "file": "site\\assets\\site-hero-clip-CHe8sp9W.js",
+          "mode": "literal",
+          "needle": "\"Ace on the last round\""
+        },
+        {
+          "file": "site\\assets\\tr-BBrJpS_u.js",
+          "mode": "literal",
+          "needle": "\"Ace on the last round\""
+        },
+        {
+          "file": "site\\assets\\zh-CN-QhL7hX9c.js",
+          "mode": "literal",
+          "needle": "\"Ace on the last round\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-18777e68",
+      "kind": "text",
+      "group": "Copy",
+      "value": "the good part.",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\de-CjuUQ01x.js",
+          "mode": "literal",
+          "needle": "\"the good part.\""
+        },
+        {
+          "file": "site\\assets\\es-DvQMr2b_.js",
+          "mode": "literal",
+          "needle": "\"the good part.\""
+        },
+        {
+          "file": "site\\assets\\fr-DnHtGQC0.js",
+          "mode": "literal",
+          "needle": "\"the good part.\""
+        },
+        {
+          "file": "site\\assets\\it-qxd6zLWm.js",
+          "mode": "literal",
+          "needle": "\"the good part.\""
+        },
+        {
+          "file": "site\\assets\\ja-BOBmyBib.js",
+          "mode": "literal",
+          "needle": "\"the good part.\""
+        },
+        {
+          "file": "site\\assets\\ko-GGt9k9u-.js",
+          "mode": "literal",
+          "needle": "\"the good part.\""
+        },
+        {
+          "file": "site\\assets\\nl-CKR44H6m.js",
+          "mode": "literal",
+          "needle": "\"the good part.\""
+        },
+        {
+          "file": "site\\assets\\pl-CY2UxBoX.js",
+          "mode": "literal",
+          "needle": "\"the good part.\""
+        },
+        {
+          "file": "site\\assets\\project-BUSBEtpi.js",
+          "mode": "literal",
+          "needle": "\"the good part.\""
+        },
+        {
+          "file": "site\\assets\\pt-BR-B5AvvqZ3.js",
+          "mode": "literal",
+          "needle": "\"the good part.\""
+        },
+        {
+          "file": "site\\assets\\site-hero-clip-CHe8sp9W.js",
+          "mode": "literal",
+          "needle": "\"the good part.\""
+        },
+        {
+          "file": "site\\assets\\tr-Dr6hp6PR.js",
+          "mode": "literal",
+          "needle": "\"the good part.\""
+        },
+        {
+          "file": "site\\assets\\zh-CN-DAYVgIyc.js",
+          "mode": "literal",
+          "needle": "\"the good part.\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-a3a339d2",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Clutch on 1 HP",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\de-LtTkmx5I.js",
+          "mode": "literal",
+          "needle": "\"Clutch on 1 HP\""
+        },
+        {
+          "file": "site\\assets\\es-D7CB3xop.js",
+          "mode": "literal",
+          "needle": "\"Clutch on 1 HP\""
+        },
+        {
+          "file": "site\\assets\\fr-CPEvECeA.js",
+          "mode": "literal",
+          "needle": "\"Clutch on 1 HP\""
+        },
+        {
+          "file": "site\\assets\\it-Bv9uQaDC.js",
+          "mode": "literal",
+          "needle": "\"Clutch on 1 HP\""
+        },
+        {
+          "file": "site\\assets\\ja-ChxfBGm5.js",
+          "mode": "literal",
+          "needle": "\"Clutch on 1 HP\""
+        },
+        {
+          "file": "site\\assets\\ko-cn7Xuq2m.js",
+          "mode": "literal",
+          "needle": "\"Clutch on 1 HP\""
+        },
+        {
+          "file": "site\\assets\\nl-C_86kxz-.js",
+          "mode": "literal",
+          "needle": "\"Clutch on 1 HP\""
+        },
+        {
+          "file": "site\\assets\\pl-BE_arwlS.js",
+          "mode": "literal",
+          "needle": "\"Clutch on 1 HP\""
+        },
+        {
+          "file": "site\\assets\\pt-BR-DddC1vS3.js",
+          "mode": "literal",
+          "needle": "\"Clutch on 1 HP\""
+        },
+        {
+          "file": "site\\assets\\site-hero-clip-CHe8sp9W.js",
+          "mode": "literal",
+          "needle": "\"Clutch on 1 HP\""
+        },
+        {
+          "file": "site\\assets\\tr-BBrJpS_u.js",
+          "mode": "literal",
+          "needle": "\"Clutch on 1 HP\""
+        },
+        {
+          "file": "site\\assets\\zh-CN-QhL7hX9c.js",
+          "mode": "literal",
+          "needle": "\"Clutch on 1 HP\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-fb2e124f",
+      "kind": "text",
+      "group": "Copy",
+      "value": "stack ’em up.",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\de-CjuUQ01x.js",
+          "mode": "literal",
+          "needle": "\"stack ’em up.\""
+        },
+        {
+          "file": "site\\assets\\es-DvQMr2b_.js",
+          "mode": "literal",
+          "needle": "\"stack ’em up.\""
+        },
+        {
+          "file": "site\\assets\\fr-DnHtGQC0.js",
+          "mode": "literal",
+          "needle": "\"stack ’em up.\""
+        },
+        {
+          "file": "site\\assets\\it-qxd6zLWm.js",
+          "mode": "literal",
+          "needle": "\"stack ’em up.\""
+        },
+        {
+          "file": "site\\assets\\ja-BOBmyBib.js",
+          "mode": "literal",
+          "needle": "\"stack ’em up.\""
+        },
+        {
+          "file": "site\\assets\\ko-GGt9k9u-.js",
+          "mode": "literal",
+          "needle": "\"stack ’em up.\""
+        },
+        {
+          "file": "site\\assets\\nl-CKR44H6m.js",
+          "mode": "literal",
+          "needle": "\"stack ’em up.\""
+        },
+        {
+          "file": "site\\assets\\pl-CY2UxBoX.js",
+          "mode": "literal",
+          "needle": "\"stack ’em up.\""
+        },
+        {
+          "file": "site\\assets\\project-BUSBEtpi.js",
+          "mode": "literal",
+          "needle": "\"stack ’em up.\""
+        },
+        {
+          "file": "site\\assets\\pt-BR-B5AvvqZ3.js",
+          "mode": "literal",
+          "needle": "\"stack ’em up.\""
+        },
+        {
+          "file": "site\\assets\\site-hero-clip-CHe8sp9W.js",
+          "mode": "literal",
+          "needle": "\"stack ’em up.\""
+        },
+        {
+          "file": "site\\assets\\tr-Dr6hp6PR.js",
+          "mode": "literal",
+          "needle": "\"stack ’em up.\""
+        },
+        {
+          "file": "site\\assets\\zh-CN-DAYVgIyc.js",
+          "mode": "literal",
+          "needle": "\"stack ’em up.\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-bc667d98",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Wait for it",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\clips-view-DlziRg6R.js",
+          "mode": "literal",
+          "needle": "\"Wait for it\""
+        },
+        {
+          "file": "site\\assets\\de-CjuUQ01x.js",
+          "mode": "literal",
+          "needle": "\"Wait for it\""
+        },
+        {
+          "file": "site\\assets\\es-DvQMr2b_.js",
+          "mode": "literal",
+          "needle": "\"Wait for it\""
+        },
+        {
+          "file": "site\\assets\\fr-DnHtGQC0.js",
+          "mode": "literal",
+          "needle": "\"Wait for it\""
+        },
+        {
+          "file": "site\\assets\\it-qxd6zLWm.js",
+          "mode": "literal",
+          "needle": "\"Wait for it\""
+        },
+        {
+          "file": "site\\assets\\ja-BOBmyBib.js",
+          "mode": "literal",
+          "needle": "\"Wait for it\""
+        },
+        {
+          "file": "site\\assets\\ko-GGt9k9u-.js",
+          "mode": "literal",
+          "needle": "\"Wait for it\""
+        },
+        {
+          "file": "site\\assets\\nl-CKR44H6m.js",
+          "mode": "literal",
+          "needle": "\"Wait for it\""
+        },
+        {
+          "file": "site\\assets\\pl-CY2UxBoX.js",
+          "mode": "literal",
+          "needle": "\"Wait for it\""
+        },
+        {
+          "file": "site\\assets\\project-BUSBEtpi.js",
+          "mode": "literal",
+          "needle": "\"Wait for it\""
+        },
+        {
+          "file": "site\\assets\\pt-BR-B5AvvqZ3.js",
+          "mode": "literal",
+          "needle": "\"Wait for it\""
+        },
+        {
+          "file": "site\\assets\\site-hero-clip-CHe8sp9W.js",
+          "mode": "literal",
+          "needle": "\"Wait for it\""
+        },
+        {
+          "file": "site\\assets\\tr-Dr6hp6PR.js",
+          "mode": "literal",
+          "needle": "\"Wait for it\""
+        },
+        {
+          "file": "site\\assets\\zh-CN-DAYVgIyc.js",
+          "mode": "literal",
+          "needle": "\"Wait for it\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-bca22b34",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Clip editor",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\de-LtTkmx5I.js",
+          "mode": "literal",
+          "needle": "\"Clip editor\""
+        },
+        {
+          "file": "site\\assets\\es-D7CB3xop.js",
+          "mode": "literal",
+          "needle": "\"Clip editor\""
+        },
+        {
+          "file": "site\\assets\\fr-CPEvECeA.js",
+          "mode": "literal",
+          "needle": "\"Clip editor\""
+        },
+        {
+          "file": "site\\assets\\it-Bv9uQaDC.js",
+          "mode": "literal",
+          "needle": "\"Clip editor\""
+        },
+        {
+          "file": "site\\assets\\ja-ChxfBGm5.js",
+          "mode": "literal",
+          "needle": "\"Clip editor\""
+        },
+        {
+          "file": "site\\assets\\ko-cn7Xuq2m.js",
+          "mode": "literal",
+          "needle": "\"Clip editor\""
+        },
+        {
+          "file": "site\\assets\\nl-C_86kxz-.js",
+          "mode": "literal",
+          "needle": "\"Clip editor\""
+        },
+        {
+          "file": "site\\assets\\pl-BE_arwlS.js",
+          "mode": "literal",
+          "needle": "\"Clip editor\""
+        },
+        {
+          "file": "site\\assets\\pt-BR-DddC1vS3.js",
+          "mode": "literal",
+          "needle": "\"Clip editor\""
+        },
+        {
+          "file": "site\\assets\\site-hero-BkZkyx7K.js",
+          "mode": "literal",
+          "needle": "\"Clip editor\""
+        },
+        {
+          "file": "site\\assets\\tr-BBrJpS_u.js",
+          "mode": "literal",
+          "needle": "\"Clip editor\""
+        },
+        {
+          "file": "site\\assets\\zh-CN-QhL7hX9c.js",
+          "mode": "literal",
+          "needle": "\"Clip editor\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-b4c577f1",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Find clips",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\clips-view-DlziRg6R.js",
+          "mode": "literal",
+          "needle": "\"Find clips\""
+        },
+        {
+          "file": "site\\assets\\de-CjuUQ01x.js",
+          "mode": "literal",
+          "needle": "\"Find clips\""
+        },
+        {
+          "file": "site\\assets\\es-DvQMr2b_.js",
+          "mode": "literal",
+          "needle": "\"Find clips\""
+        },
+        {
+          "file": "site\\assets\\fr-DnHtGQC0.js",
+          "mode": "literal",
+          "needle": "\"Find clips\""
+        },
+        {
+          "file": "site\\assets\\home-view-BXIpbkII.js",
+          "mode": "literal",
+          "needle": "\"Find clips\""
+        },
+        {
+          "file": "site\\assets\\it-qxd6zLWm.js",
+          "mode": "literal",
+          "needle": "\"Find clips\""
+        },
+        {
+          "file": "site\\assets\\ja-BOBmyBib.js",
+          "mode": "literal",
+          "needle": "\"Find clips\""
+        },
+        {
+          "file": "site\\assets\\ko-GGt9k9u-.js",
+          "mode": "literal",
+          "needle": "\"Find clips\""
+        },
+        {
+          "file": "site\\assets\\nl-CKR44H6m.js",
+          "mode": "literal",
+          "needle": "\"Find clips\""
+        },
+        {
+          "file": "site\\assets\\pl-CY2UxBoX.js",
+          "mode": "literal",
+          "needle": "\"Find clips\""
+        },
+        {
+          "file": "site\\assets\\pt-BR-B5AvvqZ3.js",
+          "mode": "literal",
+          "needle": "\"Find clips\""
+        },
+        {
+          "file": "site\\assets\\site-hero-BkZkyx7K.js",
+          "mode": "literal",
+          "needle": "\"Find clips\""
+        },
+        {
+          "file": "site\\assets\\tr-Dr6hp6PR.js",
+          "mode": "literal",
+          "needle": "\"Find clips\""
+        },
+        {
+          "file": "site\\assets\\zh-CN-DAYVgIyc.js",
+          "mode": "literal",
+          "needle": "\"Find clips\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-7c4485e6",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Most viral",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\clip-studio-window-UHZDRw9c.js",
+          "mode": "literal",
+          "needle": "\"Most viral\""
+        },
+        {
+          "file": "site\\assets\\clips-view-DlziRg6R.js",
+          "mode": "literal",
+          "needle": "\"Most viral\""
+        },
+        {
+          "file": "site\\assets\\de-CjuUQ01x.js",
+          "mode": "literal",
+          "needle": "\"Most viral\""
+        },
+        {
+          "file": "site\\assets\\es-DvQMr2b_.js",
+          "mode": "literal",
+          "needle": "\"Most viral\""
+        },
+        {
+          "file": "site\\assets\\fr-DnHtGQC0.js",
+          "mode": "literal",
+          "needle": "\"Most viral\""
+        },
+        {
+          "file": "site\\assets\\it-qxd6zLWm.js",
+          "mode": "literal",
+          "needle": "\"Most viral\""
+        },
+        {
+          "file": "site\\assets\\ja-BOBmyBib.js",
+          "mode": "literal",
+          "needle": "\"Most viral\""
+        },
+        {
+          "file": "site\\assets\\ko-GGt9k9u-.js",
+          "mode": "literal",
+          "needle": "\"Most viral\""
+        },
+        {
+          "file": "site\\assets\\nl-CKR44H6m.js",
+          "mode": "literal",
+          "needle": "\"Most viral\""
+        },
+        {
+          "file": "site\\assets\\pl-CY2UxBoX.js",
+          "mode": "literal",
+          "needle": "\"Most viral\""
+        },
+        {
+          "file": "site\\assets\\pt-BR-B5AvvqZ3.js",
+          "mode": "literal",
+          "needle": "\"Most viral\""
+        },
+        {
+          "file": "site\\assets\\site-hero-BkZkyx7K.js",
+          "mode": "literal",
+          "needle": "\"Most viral\""
+        },
+        {
+          "file": "site\\assets\\site-hero-clip-CHe8sp9W.js",
+          "mode": "literal",
+          "needle": "\"Most viral\""
+        },
+        {
+          "file": "site\\assets\\tr-Dr6hp6PR.js",
+          "mode": "literal",
+          "needle": "\"Most viral\""
+        },
+        {
+          "file": "site\\assets\\zh-CN-DAYVgIyc.js",
+          "mode": "literal",
+          "needle": "\"Most viral\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-9564a892",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Resources",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\help-view-ZsoYn9vg.js",
+          "mode": "literal",
+          "needle": "\"Resources\""
+        },
+        {
+          "file": "site\\assets\\site-footer-C4HX1nRx.js",
+          "mode": "literal",
+          "needle": "\"Resources\""
+        },
+        {
+          "file": "site\\assets\\site-glass-nav-C9f-5VLi.js",
+          "mode": "literal",
+          "needle": "\"Resources\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-dcf45d91",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Each time",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\de-CjuUQ01x.js",
+          "mode": "literal",
+          "needle": "\"Each time\""
+        },
+        {
+          "file": "site\\assets\\es-DvQMr2b_.js",
+          "mode": "literal",
+          "needle": "\"Each time\""
+        },
+        {
+          "file": "site\\assets\\fr-DnHtGQC0.js",
+          "mode": "literal",
+          "needle": "\"Each time\""
+        },
+        {
+          "file": "site\\assets\\it-qxd6zLWm.js",
+          "mode": "literal",
+          "needle": "\"Each time\""
+        },
+        {
+          "file": "site\\assets\\ja-BOBmyBib.js",
+          "mode": "literal",
+          "needle": "\"Each time\""
+        },
+        {
+          "file": "site\\assets\\ko-GGt9k9u-.js",
+          "mode": "literal",
+          "needle": "\"Each time\""
+        },
+        {
+          "file": "site\\assets\\nl-CKR44H6m.js",
+          "mode": "literal",
+          "needle": "\"Each time\""
+        },
+        {
+          "file": "site\\assets\\pl-CY2UxBoX.js",
+          "mode": "literal",
+          "needle": "\"Each time\""
+        },
+        {
+          "file": "site\\assets\\project-BUSBEtpi.js",
+          "mode": "literal",
+          "needle": "\"Each time\""
+        },
+        {
+          "file": "site\\assets\\pt-BR-B5AvvqZ3.js",
+          "mode": "literal",
+          "needle": "\"Each time\""
+        },
+        {
+          "file": "site\\assets\\site-hero-clip-CHe8sp9W.js",
+          "mode": "literal",
+          "needle": "\"Each time\""
+        },
+        {
+          "file": "site\\assets\\tr-Dr6hp6PR.js",
+          "mode": "literal",
+          "needle": "\"Each time\""
+        },
+        {
+          "file": "site\\assets\\zh-CN-DAYVgIyc.js",
+          "mode": "literal",
+          "needle": "\"Each time\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-bfb0ed6b",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Twitter/X",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\social-Bkw-or6i.js",
+          "mode": "literal",
+          "needle": "\"Twitter/X\""
+        },
+        {
+          "file": "site\\assets\\social-connections-CDsIRfPl.js",
+          "mode": "literal",
+          "needle": "\"Twitter/X\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-a7446715",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Gameplay",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\clip-studio-window-UHZDRw9c.js",
+          "mode": "literal",
+          "needle": "\"Gameplay\""
+        },
+        {
+          "file": "site\\assets\\de-CjuUQ01x.js",
+          "mode": "literal",
+          "needle": "\"Gameplay\""
+        },
+        {
+          "file": "site\\assets\\es-DvQMr2b_.js",
+          "mode": "literal",
+          "needle": "\"Gameplay\""
+        },
+        {
+          "file": "site\\assets\\fr-DnHtGQC0.js",
+          "mode": "literal",
+          "needle": "\"Gameplay\""
+        },
+        {
+          "file": "site\\assets\\it-qxd6zLWm.js",
+          "mode": "literal",
+          "needle": "\"Gameplay\""
+        },
+        {
+          "file": "site\\assets\\nl-CKR44H6m.js",
+          "mode": "literal",
+          "needle": "\"Gameplay\""
+        },
+        {
+          "file": "site\\assets\\pl-CY2UxBoX.js",
+          "mode": "literal",
+          "needle": "\"Gameplay\""
+        },
+        {
+          "file": "site\\assets\\pt-BR-B5AvvqZ3.js",
+          "mode": "literal",
+          "needle": "\"Gameplay\""
+        },
+        {
+          "file": "site\\assets\\site-hero-BkZkyx7K.js",
+          "mode": "literal",
+          "needle": "\"Gameplay\""
+        },
+        {
+          "file": "site\\assets\\stream-layouts-DuexC2ku.js",
+          "mode": "literal",
+          "needle": "\"Gameplay\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-6ae821c2",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Captions",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\alternative-aoaA_ULg.js",
+          "mode": "literal",
+          "needle": "\"Captions\""
+        },
+        {
+          "file": "site\\assets\\caption-styles-CftaT2ej.js",
+          "mode": "literal",
+          "needle": "\"Captions\""
+        },
+        {
+          "file": "site\\assets\\clip-studio-BGIuHx1X.js",
+          "mode": "literal",
+          "needle": "\"Captions\""
+        },
+        {
+          "file": "site\\assets\\clip-studio-window-UHZDRw9c.js",
+          "mode": "literal",
+          "needle": "\"Captions\""
+        },
+        {
+          "file": "site\\assets\\clips-view-DlziRg6R.js",
+          "mode": "literal",
+          "needle": "\"Captions\""
+        },
+        {
+          "file": "site\\assets\\de-CjuUQ01x.js",
+          "mode": "literal",
+          "needle": "\"Captions\""
+        },
+        {
+          "file": "site\\assets\\docs-C87xhsvO.js",
+          "mode": "literal",
+          "needle": "\"Captions\""
+        },
+        {
+          "file": "site\\assets\\edit-by-transcript-CkaFcE9x.js",
+          "mode": "literal",
+          "needle": "\"Captions\""
+        },
+        {
+          "file": "site\\assets\\host-CUFA1rrg.js",
+          "mode": "literal",
+          "needle": "\"Captions\""
+        },
+        {
+          "file": "site\\assets\\post-previews-Dg00K847.js",
+          "mode": "literal",
+          "needle": "\"Captions\""
+        },
+        {
+          "file": "site\\assets\\pricing-D9J0KZqX.js",
+          "mode": "literal",
+          "needle": "\"Captions\""
+        },
+        {
+          "file": "site\\assets\\project-BUSBEtpi.js",
+          "mode": "literal",
+          "needle": "\"Captions\""
+        },
+        {
+          "file": "site\\assets\\site-hero-BkZkyx7K.js",
+          "mode": "literal",
+          "needle": "\"Captions\""
+        },
+        {
+          "file": "site\\assets\\slider-row-RaONpfc3.js",
+          "mode": "literal",
+          "needle": "\"Captions\""
+        },
+        {
+          "file": "site\\assets\\templates-D_FKpTjh.js",
+          "mode": "literal",
+          "needle": "\"Captions\""
+        },
+        {
+          "file": "site\\assets\\theme-builder-DNgIcrCJ.js",
+          "mode": "literal",
+          "needle": "\"Captions\""
+        },
+        {
+          "file": "site\\assets\\timeline-editor-CA_5w-ax.js",
+          "mode": "literal",
+          "needle": "\"Captions\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-630cc81d",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Posts to",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\de-LtTkmx5I.js",
+          "mode": "literal",
+          "needle": "\"Posts to\""
+        },
+        {
+          "file": "site\\assets\\es-D7CB3xop.js",
+          "mode": "literal",
+          "needle": "\"Posts to\""
+        },
+        {
+          "file": "site\\assets\\fr-CPEvECeA.js",
+          "mode": "literal",
+          "needle": "\"Posts to\""
+        },
+        {
+          "file": "site\\assets\\home-D-rmgeS7.js",
+          "mode": "literal",
+          "needle": "\"Posts to\""
+        },
+        {
+          "file": "site\\assets\\it-Bv9uQaDC.js",
+          "mode": "literal",
+          "needle": "\"Posts to\""
+        },
+        {
+          "file": "site\\assets\\ja-ChxfBGm5.js",
+          "mode": "literal",
+          "needle": "\"Posts to\""
+        },
+        {
+          "file": "site\\assets\\ko-cn7Xuq2m.js",
+          "mode": "literal",
+          "needle": "\"Posts to\""
+        },
+        {
+          "file": "site\\assets\\nl-C_86kxz-.js",
+          "mode": "literal",
+          "needle": "\"Posts to\""
+        },
+        {
+          "file": "site\\assets\\pl-BE_arwlS.js",
+          "mode": "literal",
+          "needle": "\"Posts to\""
+        },
+        {
+          "file": "site\\assets\\pt-BR-DddC1vS3.js",
+          "mode": "literal",
+          "needle": "\"Posts to\""
+        },
+        {
+          "file": "site\\assets\\tr-BBrJpS_u.js",
+          "mode": "literal",
+          "needle": "\"Posts to\""
+        },
+        {
+          "file": "site\\assets\\zh-CN-QhL7hX9c.js",
+          "mode": "literal",
+          "needle": "\"Posts to\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-529c60cc",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Product",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\nl-C_86kxz-.js",
+          "mode": "literal",
+          "needle": "\"Product\""
+        },
+        {
+          "file": "site\\assets\\site-glass-nav-C9f-5VLi.js",
+          "mode": "literal",
+          "needle": "\"Product\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-6a7d7331",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Sign up",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\changelog-D6fDSlpq.js",
+          "mode": "literal",
+          "needle": "\"Sign up\""
+        },
+        {
+          "file": "site\\assets\\dashboard-C1GoGlYG.js",
+          "mode": "literal",
+          "needle": "\"Sign up\""
+        },
+        {
+          "file": "site\\assets\\de-CjuUQ01x.js",
+          "mode": "literal",
+          "needle": "\"Sign up\""
+        },
+        {
+          "file": "site\\assets\\docs-C87xhsvO.js",
+          "mode": "literal",
+          "needle": "\"Sign up\""
+        },
+        {
+          "file": "site\\assets\\es-DvQMr2b_.js",
+          "mode": "literal",
+          "needle": "\"Sign up\""
+        },
+        {
+          "file": "site\\assets\\fr-DnHtGQC0.js",
+          "mode": "literal",
+          "needle": "\"Sign up\""
+        },
+        {
+          "file": "site\\assets\\it-qxd6zLWm.js",
+          "mode": "literal",
+          "needle": "\"Sign up\""
+        },
+        {
+          "file": "site\\assets\\ja-BOBmyBib.js",
+          "mode": "literal",
+          "needle": "\"Sign up\""
+        },
+        {
+          "file": "site\\assets\\ko-GGt9k9u-.js",
+          "mode": "literal",
+          "needle": "\"Sign up\""
+        },
+        {
+          "file": "site\\assets\\login-BH73dggS.js",
+          "mode": "literal",
+          "needle": "\"Sign up\""
+        },
+        {
+          "file": "site\\assets\\nl-CKR44H6m.js",
+          "mode": "literal",
+          "needle": "\"Sign up\""
+        },
+        {
+          "file": "site\\assets\\open-source-CuM9MPU0.js",
+          "mode": "literal",
+          "needle": "\"Sign up\""
+        },
+        {
+          "file": "site\\assets\\pl-CY2UxBoX.js",
+          "mode": "literal",
+          "needle": "\"Sign up\""
+        },
+        {
+          "file": "site\\assets\\pt-BR-B5AvvqZ3.js",
+          "mode": "literal",
+          "needle": "\"Sign up\""
+        },
+        {
+          "file": "site\\assets\\site-glass-nav-C9f-5VLi.js",
+          "mode": "literal",
+          "needle": "\"Sign up\""
+        },
+        {
+          "file": "site\\assets\\tr-Dr6hp6PR.js",
+          "mode": "literal",
+          "needle": "\"Sign up\""
+        },
+        {
+          "file": "site\\assets\\zh-CN-DAYVgIyc.js",
+          "mode": "literal",
+          "needle": "\"Sign up\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-e64255be",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Popular",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\clips-view-DlziRg6R.js",
+          "mode": "literal",
+          "needle": "\"Popular\""
+        },
+        {
+          "file": "site\\assets\\es-DvQMr2b_.js",
+          "mode": "literal",
+          "needle": "\"Popular\""
+        },
+        {
+          "file": "site\\assets\\pt-BR-B5AvvqZ3.js",
+          "mode": "literal",
+          "needle": "\"Popular\""
+        },
+        {
+          "file": "site\\assets\\site-hero-clip-CHe8sp9W.js",
+          "mode": "literal",
+          "needle": "\"Popular\""
+        },
+        {
+          "file": "site\\assets\\twitch-bot-Cl98V3ka.js",
+          "mode": "literal",
+          "needle": "\"Popular\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-c7131496",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Playful",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\site-hero-clip-CHe8sp9W.js",
+          "mode": "literal",
+          "needle": "\"Playful\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-cb414202",
+      "kind": "text",
+      "group": "Copy",
+      "value": "So cute",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\de-CjuUQ01x.js",
+          "mode": "literal",
+          "needle": "\"So cute\""
+        },
+        {
+          "file": "site\\assets\\es-DvQMr2b_.js",
+          "mode": "literal",
+          "needle": "\"So cute\""
+        },
+        {
+          "file": "site\\assets\\fr-DnHtGQC0.js",
+          "mode": "literal",
+          "needle": "\"So cute\""
+        },
+        {
+          "file": "site\\assets\\it-qxd6zLWm.js",
+          "mode": "literal",
+          "needle": "\"So cute\""
+        },
+        {
+          "file": "site\\assets\\ja-BOBmyBib.js",
+          "mode": "literal",
+          "needle": "\"So cute\""
+        },
+        {
+          "file": "site\\assets\\ko-GGt9k9u-.js",
+          "mode": "literal",
+          "needle": "\"So cute\""
+        },
+        {
+          "file": "site\\assets\\nl-CKR44H6m.js",
+          "mode": "literal",
+          "needle": "\"So cute\""
+        },
+        {
+          "file": "site\\assets\\pl-CY2UxBoX.js",
+          "mode": "literal",
+          "needle": "\"So cute\""
+        },
+        {
+          "file": "site\\assets\\project-BUSBEtpi.js",
+          "mode": "literal",
+          "needle": "\"So cute\""
+        },
+        {
+          "file": "site\\assets\\pt-BR-B5AvvqZ3.js",
+          "mode": "literal",
+          "needle": "\"So cute\""
+        },
+        {
+          "file": "site\\assets\\site-hero-clip-CHe8sp9W.js",
+          "mode": "literal",
+          "needle": "\"So cute\""
+        },
+        {
+          "file": "site\\assets\\tr-Dr6hp6PR.js",
+          "mode": "literal",
+          "needle": "\"So cute\""
+        },
+        {
+          "file": "site\\assets\\zh-CN-DAYVgIyc.js",
+          "mode": "literal",
+          "needle": "\"So cute\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-3c37e61d",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Reframe",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\site-hero-BkZkyx7K.js",
+          "mode": "literal",
+          "needle": "\"Reframe\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-58eaef39",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Decline",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\dashboard-C1GoGlYG.js",
+          "mode": "literal",
+          "needle": "\"Decline\""
+        },
+        {
+          "file": "site\\assets\\index-Dxnymv1f.js",
+          "mode": "literal",
+          "needle": "\"Decline\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-423b6110",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Log in",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\changelog-D6fDSlpq.js",
+          "mode": "literal",
+          "needle": "\"Log in\""
+        },
+        {
+          "file": "site\\assets\\de-CjuUQ01x.js",
+          "mode": "literal",
+          "needle": "\"Log in\""
+        },
+        {
+          "file": "site\\assets\\docs-C87xhsvO.js",
+          "mode": "literal",
+          "needle": "\"Log in\""
+        },
+        {
+          "file": "site\\assets\\es-DvQMr2b_.js",
+          "mode": "literal",
+          "needle": "\"Log in\""
+        },
+        {
+          "file": "site\\assets\\fr-DnHtGQC0.js",
+          "mode": "literal",
+          "needle": "\"Log in\""
+        },
+        {
+          "file": "site\\assets\\guest-account-dialog-i7IIQbHi.js",
+          "mode": "literal",
+          "needle": "\"Log in\""
+        },
+        {
+          "file": "site\\assets\\it-qxd6zLWm.js",
+          "mode": "literal",
+          "needle": "\"Log in\""
+        },
+        {
+          "file": "site\\assets\\ja-BOBmyBib.js",
+          "mode": "literal",
+          "needle": "\"Log in\""
+        },
+        {
+          "file": "site\\assets\\ko-GGt9k9u-.js",
+          "mode": "literal",
+          "needle": "\"Log in\""
+        },
+        {
+          "file": "site\\assets\\login-BH73dggS.js",
+          "mode": "literal",
+          "needle": "\"Log in\""
+        },
+        {
+          "file": "site\\assets\\nl-CKR44H6m.js",
+          "mode": "literal",
+          "needle": "\"Log in\""
+        },
+        {
+          "file": "site\\assets\\pl-CY2UxBoX.js",
+          "mode": "literal",
+          "needle": "\"Log in\""
+        },
+        {
+          "file": "site\\assets\\pt-BR-B5AvvqZ3.js",
+          "mode": "literal",
+          "needle": "\"Log in\""
+        },
+        {
+          "file": "site\\assets\\site-glass-nav-C9f-5VLi.js",
+          "mode": "literal",
+          "needle": "\"Log in\""
+        },
+        {
+          "file": "site\\assets\\tr-Dr6hp6PR.js",
+          "mode": "literal",
+          "needle": "\"Log in\""
+        },
+        {
+          "file": "site\\assets\\zh-CN-DAYVgIyc.js",
+          "mode": "literal",
+          "needle": "\"Log in\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-e74c7b6e",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Camera",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\effects-and-transitions-eg9xttct.js",
+          "mode": "literal",
+          "needle": "\"Camera\""
+        },
+        {
+          "file": "site\\assets\\it-qxd6zLWm.js",
+          "mode": "literal",
+          "needle": "\"Camera\""
+        },
+        {
+          "file": "site\\assets\\nl-CKR44H6m.js",
+          "mode": "literal",
+          "needle": "\"Camera\""
+        },
+        {
+          "file": "site\\assets\\project-BUSBEtpi.js",
+          "mode": "literal",
+          "needle": "\"Camera\""
+        },
+        {
+          "file": "site\\assets\\site-hero-BkZkyx7K.js",
+          "mode": "literal",
+          "needle": "\"Camera\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-8b33749f",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Simple",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\es-DvQMr2b_.js",
+          "mode": "literal",
+          "needle": "\"Simple\""
+        },
+        {
+          "file": "site\\assets\\site-hero-clip-CHe8sp9W.js",
+          "mode": "literal",
+          "needle": "\"Simple\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-b57b45f5",
+      "kind": "text",
+      "group": "Copy",
+      "value": "No way",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\de-CjuUQ01x.js",
+          "mode": "literal",
+          "needle": "\"No way\""
+        },
+        {
+          "file": "site\\assets\\es-DvQMr2b_.js",
+          "mode": "literal",
+          "needle": "\"No way\""
+        },
+        {
+          "file": "site\\assets\\fr-DnHtGQC0.js",
+          "mode": "literal",
+          "needle": "\"No way\""
+        },
+        {
+          "file": "site\\assets\\it-qxd6zLWm.js",
+          "mode": "literal",
+          "needle": "\"No way\""
+        },
+        {
+          "file": "site\\assets\\ja-BOBmyBib.js",
+          "mode": "literal",
+          "needle": "\"No way\""
+        },
+        {
+          "file": "site\\assets\\ko-GGt9k9u-.js",
+          "mode": "literal",
+          "needle": "\"No way\""
+        },
+        {
+          "file": "site\\assets\\nl-CKR44H6m.js",
+          "mode": "literal",
+          "needle": "\"No way\""
+        },
+        {
+          "file": "site\\assets\\pl-CY2UxBoX.js",
+          "mode": "literal",
+          "needle": "\"No way\""
+        },
+        {
+          "file": "site\\assets\\project-BUSBEtpi.js",
+          "mode": "literal",
+          "needle": "\"No way\""
+        },
+        {
+          "file": "site\\assets\\pt-BR-B5AvvqZ3.js",
+          "mode": "literal",
+          "needle": "\"No way\""
+        },
+        {
+          "file": "site\\assets\\site-hero-clip-CHe8sp9W.js",
+          "mode": "literal",
+          "needle": "\"No way\""
+        },
+        {
+          "file": "site\\assets\\tr-Dr6hp6PR.js",
+          "mode": "literal",
+          "needle": "\"No way\""
+        },
+        {
+          "file": "site\\assets\\zh-CN-DAYVgIyc.js",
+          "mode": "literal",
+          "needle": "\"No way\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-3f32c75d",
+      "kind": "text",
+      "group": "Copy",
+      "value": "scared",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\site-hero-clip-CHe8sp9W.js",
+          "mode": "literal",
+          "needle": "\"scared\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-0e7cd4a5",
+      "kind": "text",
+      "group": "Copy",
+      "value": "poopoo",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\site-hero-clip-CHe8sp9W.js",
+          "mode": "literal",
+          "needle": "\"poopoo\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-63ea0393",
+      "kind": "text",
+      "group": "Copy",
+      "value": "didn't",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\clip-studio-window-UHZDRw9c.js",
+          "mode": "literal",
+          "needle": "\"didn't\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-db49b0b2",
+      "kind": "text",
+      "group": "Copy",
+      "value": "coming",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\site-hero-clip-CHe8sp9W.js",
+          "mode": "literal",
+          "needle": "\"coming\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-50b26149",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Accept",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\index-Dxnymv1f.js",
+          "mode": "literal",
+          "needle": "\"Accept\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-e036382f",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Items",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\de-CjuUQ01x.js",
+          "mode": "literal",
+          "needle": "\"Items\""
+        },
+        {
+          "file": "site\\assets\\nl-CKR44H6m.js",
+          "mode": "literal",
+          "needle": "\"Items\""
+        },
+        {
+          "file": "site\\assets\\site-hero-BkZkyx7K.js",
+          "mode": "literal",
+          "needle": "\"Items\""
+        },
+        {
+          "file": "site\\assets\\stream-layouts-DuexC2ku.js",
+          "mode": "literal",
+          "needle": "\"Items\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-db7e886c",
+      "kind": "text",
+      "group": "Copy",
+      "value": "SHINE",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\looks-CXdCPM6b.js",
+          "mode": "literal",
+          "needle": "\"SHINE\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-13191883",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Dang,",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\site-hero-clip-CHe8sp9W.js",
+          "mode": "literal",
+          "needle": "\"Dang,\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-54a818a3",
+      "kind": "text",
+      "group": "Copy",
+      "value": "God,",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\site-hero-clip-CHe8sp9W.js",
+          "mode": "literal",
+          "needle": "\"God,\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-be05fd9f",
+      "kind": "text",
+      "group": "Copy",
+      "value": "way!",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\site-hero-clip-CHe8sp9W.js",
+          "mode": "literal",
+          "needle": "\"way!\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-cb18332c",
+      "kind": "text",
+      "group": "Copy",
+      "value": "that",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\clip-studio-window-UHZDRw9c.js",
+          "mode": "literal",
+          "needle": "\"that\""
+        },
+        {
+          "file": "site\\assets\\edit-by-transcript-CkaFcE9x.js",
+          "mode": "literal",
+          "needle": "\"that\""
+        },
+        {
+          "file": "site\\assets\\site-hero-clip-CHe8sp9W.js",
+          "mode": "literal",
+          "needle": "\"that\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-6888da12",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Soon",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\agent-B5BYOCFg.js",
+          "mode": "literal",
+          "needle": "\"Soon\""
+        },
+        {
+          "file": "site\\assets\\connections-view-CTEj5ibG.js",
+          "mode": "literal",
+          "needle": "\"Soon\""
+        },
+        {
+          "file": "site\\assets\\feature-Di77baBw.js",
+          "mode": "literal",
+          "needle": "\"Soon\""
+        },
+        {
+          "file": "site\\assets\\home-D-rmgeS7.js",
+          "mode": "literal",
+          "needle": "\"Soon\""
+        },
+        {
+          "file": "site\\assets\\integration-K58J-TjN.js",
+          "mode": "literal",
+          "needle": "\"Soon\""
+        },
+        {
+          "file": "site\\assets\\onboarding-view-kkkJ1uJV.js",
+          "mode": "literal",
+          "needle": "\"Soon\""
+        },
+        {
+          "file": "site\\assets\\pricing-D9J0KZqX.js",
+          "mode": "literal",
+          "needle": "\"Soon\""
+        },
+        {
+          "file": "site\\assets\\site-glass-nav-C9f-5VLi.js",
+          "mode": "literal",
+          "needle": "\"Soon\""
+        },
+        {
+          "file": "site\\assets\\site-more-CS4KVOYK.js",
+          "mode": "literal",
+          "needle": "\"Soon\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-6ae086a9",
+      "kind": "text",
+      "group": "Copy",
+      "value": "0:42",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\bulk-scheduling-IIhERW_1.js",
+          "mode": "literal",
+          "needle": "\"0:42\""
+        },
+        {
+          "file": "site\\assets\\site-hero-clip-CHe8sp9W.js",
+          "mode": "literal",
+          "needle": "\"0:42\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-6fe2cd1f",
+      "kind": "text",
+      "group": "Copy",
+      "value": "0:31",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\bulk-scheduling-IIhERW_1.js",
+          "mode": "literal",
+          "needle": "\"0:31\""
+        },
+        {
+          "file": "site\\assets\\site-hero-clip-CHe8sp9W.js",
+          "mode": "literal",
+          "needle": "\"0:31\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-7fde6921",
+      "kind": "text",
+      "group": "Copy",
+      "value": "0:55",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\site-hero-clip-CHe8sp9W.js",
+          "mode": "literal",
+          "needle": "\"0:55\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-fce5e9ad",
+      "kind": "text",
+      "group": "Copy",
+      "value": "0:28",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\site-hero-clip-CHe8sp9W.js",
+          "mode": "literal",
+          "needle": "\"0:28\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-75afe364",
+      "kind": "text",
+      "group": "Copy",
+      "value": "All",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\bulk-tools-view-IfDmwgCZ.js",
+          "mode": "literal",
+          "needle": "\"All\""
+        },
+        {
+          "file": "site\\assets\\integrations-BfN9t0TQ.js",
+          "mode": "literal",
+          "needle": "\"All\""
+        },
+        {
+          "file": "site\\assets\\notifications-view-DVjLflK6.js",
+          "mode": "literal",
+          "needle": "\"All\""
+        },
+        {
+          "file": "site\\assets\\post-thumbnail-C0GOYRKA.js",
+          "mode": "literal",
+          "needle": "\"All\""
+        },
+        {
+          "file": "site\\assets\\posts-view-Dp085zLP.js",
+          "mode": "literal",
+          "needle": "\"All\""
+        },
+        {
+          "file": "site\\assets\\project-BUSBEtpi.js",
+          "mode": "literal",
+          "needle": "\"All\""
+        },
+        {
+          "file": "site\\assets\\reliable-sending-DwSQE3s4.js",
+          "mode": "literal",
+          "needle": "\"All\""
+        },
+        {
+          "file": "site\\assets\\safe-zone-checker-UdABM9lG.js",
+          "mode": "literal",
+          "needle": "\"All\""
+        },
+        {
+          "file": "site\\assets\\site-hero-BkZkyx7K.js",
+          "mode": "literal",
+          "needle": "\"All\""
+        },
+        {
+          "file": "site\\assets\\social-connections-CDsIRfPl.js",
+          "mode": "literal",
+          "needle": "\"All\""
+        },
+        {
+          "file": "site\\assets\\templates-D_FKpTjh.js",
+          "mode": "literal",
+          "needle": "\"All\""
+        },
+        {
+          "file": "site\\assets\\tools-ClMsyVis.js",
+          "mode": "literal",
+          "needle": "\"All\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-3cc0ee79",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Oh!",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\site-hero-clip-CHe8sp9W.js",
+          "mode": "literal",
+          "needle": "\"Oh!\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-89acf5ab",
+      "kind": "text",
+      "group": "Copy",
+      "value": "me.",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\site-hero-clip-CHe8sp9W.js",
+          "mode": "literal",
+          "needle": "\"me.\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-b526ec40",
+      "kind": "text",
+      "group": "Copy",
+      "value": "see",
+      "section": "drawn by script",
+      "tag": "script",
+      "where": [
+        {
+          "file": "site\\assets\\clip-studio-window-UHZDRw9c.js",
+          "mode": "literal",
+          "needle": "\"see\""
+        },
+        {
+          "file": "site\\assets\\site-hero-clip-CHe8sp9W.js",
+          "mode": "literal",
+          "needle": "\"see\""
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-7d189ed2",
+      "kind": "text",
+      "group": "Headlines",
+      "value": "Turn Streams into Viral Clips, Post Everywhere | plan.video",
+      "section": "page",
+      "tag": "title",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-47d21adc",
+      "kind": "text",
+      "group": "Headlines",
+      "value": "Hosted for you, or run it yourself",
+      "section": "article",
+      "tag": "h2",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-458f2ec5",
+      "kind": "text",
+      "group": "Headlines",
+      "value": "Is plan.video open source?",
+      "section": "article",
+      "tag": "h3",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-0a3d18a9",
+      "kind": "text",
+      "group": "Headlines",
+      "value": "Questions, answered",
+      "section": "article",
+      "tag": "h2",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-df16aa37",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "How to turn your Twitch streams into TikToks",
+      "section": "div#root",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-35d4b9c8",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Schedule Instagram Reels, posts and Stories",
+      "section": "div#root",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-ae81ffeb",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Schedule Facebook posts, videos and Stories",
+      "section": "div#root",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-5a43b9b4",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Schedule TikTok videos and photo posts",
+      "section": "div#root",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-8b941269",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Schedule YouTube videos and Shorts",
+      "section": "div#root",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-3f03cf90",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Schedule LinkedIn posts and videos",
+      "section": "div#root",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-889c9b0f",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Schedule posts and videos to X",
+      "section": "div#root",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-364dcf08",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Effects and transitions",
+      "section": "div#root",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-f53c2526",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Schedule Pinterest Pins",
+      "section": "div#root",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-06c3e06e",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Schedule Threads posts",
+      "section": "div#root",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-c40901e6",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Schedule Bluesky posts",
+      "section": "div#root",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-538bbe69",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Hosted or self-hosted",
+      "section": "article",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-039eb160",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Competitor tracking",
+      "section": "div#root",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-212c2c08",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Edit by transcript",
+      "section": "div#root",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-e46bac81",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Background removal",
+      "section": "div#root",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-b776b840",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Character limits",
+      "section": "div#root",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-a9feb2e8",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Content calendar",
+      "section": "div#root",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-3ae0e8dd",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Reliable sending",
+      "section": "div#root",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-a96add92",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Terms of Service",
+      "section": "div#root",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-d88b5ee1",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Bulk scheduling",
+      "section": "div#root",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-981e3dd5",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Repeating posts",
+      "section": "div#root",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-5bf29769",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Caption styles",
+      "section": "div#root",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-80e519f5",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Colour grading",
+      "section": "div#root",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-2526541f",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Privacy Policy",
+      "section": "div#root",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-312fa390",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Auto-schedule",
+      "section": "div#root",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-ae9e8b56",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Collaboration",
+      "section": "div#root",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-a1a7fa24",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Media library",
+      "section": "div#root",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-3b793b94",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Cross-posting",
+      "section": "div#root",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-e7fbaffa",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Integrations",
+      "section": "div#root",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-c2205053",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Client links",
+      "section": "div#root",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-2887583d",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Video editor",
+      "section": "div#root",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-65f7b7cf",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Clip Studio",
+      "section": "div#root",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-a04619ce",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Open source",
+      "section": "div#root",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-f188ebd0",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Free tools",
+      "section": "div#root",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-f14d873f",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Workspaces",
+      "section": "div#root",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-bcade02b",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Analytics",
+      "section": "div#root",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-218e5a07",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "AI agents",
+      "section": "div#root",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-da502cc7",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Assistant",
+      "section": "div#root",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-43cafb88",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Templates",
+      "section": "div#root",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-6c4737ea",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Features",
+      "section": "div#root",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-b4d17ded",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Pricing",
+      "section": "div#root",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-d57a0a54",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Compare",
+      "section": "div#root",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-23244ec6",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Threads",
+      "section": "div#root",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-b22dd5f2",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "GitHub",
+      "section": "article",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-58e096de",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "About",
+      "section": "div#root",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-7d5940de",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Plugs",
+      "section": "div#root",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site\\index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "i-05faf318",
+      "kind": "image",
+      "group": "Photos",
+      "value": "/site/hero-clips/t-possible.webp",
+      "files": [
+        "/site/hero-clips/t-possible.webp"
+      ],
+      "width": 360,
+      "height": 640,
+      "alt": "",
+      "shown": true,
+      "section": "div#hero-slide-0",
+      "source": "live",
+      "where": [],
+      "flags": [
+        "their photo"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "i-e341bf2d",
+      "kind": "image",
+      "group": "Photos",
+      "value": "/site/hero-clips/stream-cut.webp",
+      "files": [
+        "/site/hero-clips/stream-cut.webp"
+      ],
+      "width": 406,
+      "height": 722,
+      "alt": "",
+      "shown": true,
+      "section": "section#clips",
+      "source": "live",
+      "where": [],
+      "flags": [
+        "their photo"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "i-af9195be",
+      "kind": "image",
+      "group": "Photos",
+      "value": "/site/hero-clips/t-bullets.webp",
+      "files": [
+        "/site/hero-clips/t-bullets.webp"
+      ],
+      "width": 360,
+      "height": 640,
+      "alt": "",
+      "shown": true,
+      "section": "div#hero-slide-0",
+      "source": "live",
+      "where": [],
+      "flags": [
+        "their photo"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "i-077cd89a",
+      "kind": "image",
+      "group": "Photos",
+      "value": "/site/hero-clips/pge4-wide.webp",
+      "files": [
+        "/site/hero-clips/pge4-wide.webp"
+      ],
+      "width": 1280,
+      "height": 720,
+      "alt": "",
+      "shown": true,
+      "section": "div#hero-slide-1",
+      "source": "live",
+      "where": [],
+      "flags": [
+        "their photo"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "i-78f906b1",
+      "kind": "image",
+      "group": "Photos",
+      "value": "/site/hero-clips/t-cleans.webp",
+      "files": [
+        "/site/hero-clips/t-cleans.webp"
+      ],
+      "width": 360,
+      "height": 640,
+      "alt": "",
+      "shown": true,
+      "section": "div#hero-slide-0",
+      "source": "live",
+      "where": [],
+      "flags": [
+        "their photo"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "i-d0df96c7",
+      "kind": "image",
+      "group": "Photos",
+      "value": "/site/hero-clips/t-stream.webp",
+      "files": [
+        "/site/hero-clips/t-stream.webp"
+      ],
+      "width": 640,
+      "height": 360,
+      "alt": "",
+      "shown": true,
+      "section": "div#hero-slide-0",
+      "source": "live",
+      "where": [],
+      "flags": [
+        "their photo"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "i-c6b485a6",
+      "kind": "image",
+      "group": "Photos",
+      "value": "/site/hero-clips/nick-cap.webp",
+      "files": [
+        "/site/hero-clips/nick-cap.webp"
+      ],
+      "width": 360,
+      "height": 640,
+      "alt": "",
+      "shown": true,
+      "section": "div#hero-slide-2",
+      "source": "live",
+      "where": [],
+      "flags": [
+        "their photo"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "i-0e4bb6b8",
+      "kind": "image",
+      "group": "Photos",
+      "value": "/site/hero-clips/t-flick.webp",
+      "files": [
+        "/site/hero-clips/t-flick.webp"
+      ],
+      "width": 360,
+      "height": 640,
+      "alt": "",
+      "shown": true,
+      "section": "div#hero-slide-0",
+      "source": "live",
+      "where": [],
+      "flags": [
+        "their photo"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "i-d553e8a3",
+      "kind": "image",
+      "group": "Photos",
+      "value": "/site/hero-clouds-phone.webp",
+      "files": [
+        "/site/hero-clouds-phone.webp"
+      ],
+      "width": 1000,
+      "height": 1800,
+      "alt": "",
+      "shown": false,
+      "section": "",
+      "source": "live",
+      "where": [],
+      "flags": [
+        "their photo"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "i-0136c120",
+      "kind": "image",
+      "group": "Photos",
+      "value": "/site/hero-clips/pge4.webp",
+      "files": [
+        "/site/hero-clips/pge4.webp"
+      ],
+      "width": 540,
+      "height": 960,
+      "alt": "",
+      "shown": true,
+      "section": "div#hero-slide-1",
+      "source": "live",
+      "where": [],
+      "flags": [
+        "their photo"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "i-1b72fdf3",
+      "kind": "image",
+      "group": "Photos",
+      "value": "/site/valorant-still.webp",
+      "files": [
+        "/site/valorant-still.webp"
+      ],
+      "width": 540,
+      "height": 960,
+      "alt": "",
+      "shown": false,
+      "section": "",
+      "source": "live",
+      "where": [],
+      "flags": [
+        "their photo"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "i-af9825cc",
+      "kind": "image",
+      "group": "Photos",
+      "value": "/site/sky-lavender.webp",
+      "files": [
+        "/site/sky-lavender.webp"
+      ],
+      "width": 1200,
+      "height": 440,
+      "alt": "",
+      "shown": false,
+      "section": "",
+      "source": "live",
+      "where": [],
+      "flags": [
+        "their photo"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "i-5f0efb96",
+      "kind": "image",
+      "group": "Photos",
+      "value": "/site/hero-clouds.webp",
+      "files": [
+        "/site/hero-clouds.webp"
+      ],
+      "width": 2400,
+      "height": 1300,
+      "alt": "",
+      "shown": true,
+      "section": "section#editor",
+      "source": "live",
+      "where": [],
+      "flags": [
+        "their photo"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "i-e07668d3",
+      "kind": "image",
+      "group": "Photos",
+      "value": "/site/clip-thumbs.webp",
+      "files": [
+        "/site/clip-thumbs.webp"
+      ],
+      "width": 960,
+      "height": 135,
+      "alt": "",
+      "shown": true,
+      "section": "section#clips",
+      "source": "live",
+      "where": [],
+      "flags": [
+        "their photo"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "i-5920bbbf",
+      "kind": "image",
+      "group": "Photos",
+      "value": "/site/sky-yellow.webp",
+      "files": [
+        "/site/sky-yellow.webp"
+      ],
+      "width": 1200,
+      "height": 440,
+      "alt": "",
+      "shown": true,
+      "section": "section#clips",
+      "source": "live",
+      "where": [],
+      "flags": [
+        "their photo"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "i-73ae9a7f",
+      "kind": "image",
+      "group": "Photos",
+      "value": "/site/hero-pill.webp",
+      "files": [
+        "/site/hero-pill.webp"
+      ],
+      "width": 600,
+      "height": 240,
+      "alt": "",
+      "shown": true,
+      "section": "section#editor",
+      "source": "live",
+      "where": [],
+      "flags": [
+        "their photo"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "i-88c796be",
+      "kind": "image",
+      "group": "Photos",
+      "value": "/site/edit-film.webp",
+      "files": [
+        "/site/edit-film.webp"
+      ],
+      "width": 1944,
+      "height": 1104,
+      "alt": "",
+      "shown": false,
+      "section": "",
+      "source": "live",
+      "where": [],
+      "flags": [
+        "their photo"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "i-8b7cfbcb",
+      "kind": "image",
+      "group": "Photos",
+      "value": "/site/sky-pink.webp",
+      "files": [
+        "/site/sky-pink.webp"
+      ],
+      "width": 1200,
+      "height": 440,
+      "alt": "",
+      "shown": false,
+      "section": "",
+      "source": "live",
+      "where": [],
+      "flags": [
+        "their photo"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "i-25a93c81",
+      "kind": "image",
+      "group": "Photos",
+      "value": "/site/sunset.webp",
+      "files": [
+        "/site/sunset.webp"
+      ],
+      "width": 960,
+      "height": 540,
+      "alt": "",
+      "shown": false,
+      "section": "",
+      "source": "live",
+      "where": [],
+      "flags": [
+        "their photo"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "i-331586d7",
+      "kind": "image",
+      "group": "Photos",
+      "value": "/site/stream.webp",
+      "files": [
+        "/site/stream.webp"
+      ],
+      "width": 540,
+      "height": 960,
+      "alt": "",
+      "shown": false,
+      "section": "",
+      "source": "live",
+      "where": [],
+      "flags": [
+        "their photo"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "i-c09014b5",
+      "kind": "image",
+      "group": "Photos",
+      "value": "/og.png",
+      "files": [
+        "/og.png"
+      ],
+      "width": 2400,
+      "height": 1260,
+      "alt": "",
+      "shown": false,
+      "section": "",
+      "source": "live",
+      "where": [],
+      "flags": [
+        "their photo"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "ff-28b17e81",
+      "kind": "font",
+      "group": "Fonts",
+      "value": "Planvideo Text Serif",
+      "weights": [
+        "400 600"
+      ],
+      "files": [
+        "/assets/PlanvideoTextSerif-BwdOh08A.woff2"
+      ],
+      "license": "check: likely a paid license",
+      "where": [],
+      "flags": [
+        "paid font"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "ff-63cd1b5c",
+      "kind": "font",
+      "group": "Fonts",
+      "value": "JetBrains Mono",
+      "weights": [
+        "100 900"
+      ],
+      "files": [
+        "/assets/JetBrainsMono-Variable-Latin-BygSga8y.woff2",
+        "/assets/JetBrainsMono-Variable-R0IfPQ9s.woff2"
+      ],
+      "license": "free (open font license)",
+      "where": [],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "ff-33626969",
+      "kind": "font",
+      "group": "Fonts",
+      "value": "Inter",
+      "weights": [
+        "100 900",
+        "400",
+        "500",
+        "100 900 italic"
+      ],
+      "files": [
+        "/assets/Inter-Variable-Latin-BRubsOPF.woff2",
+        "/assets/Inter-400-Latin-C-8r1ZW2.woff2",
+        "/assets/Inter-500-Latin-CshfaSbD.woff2",
+        "/assets/Inter-Variable-B7TdD1gf.woff2",
+        "/assets/Inter-Italic-Variable-Latin-6PY9fATd.woff2",
+        "/assets/Inter-Italic-Variable-UImPUwim.woff2"
+      ],
+      "license": "free (open font license)",
+      "where": [],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "ff-9d1f9d57",
+      "kind": "font",
+      "group": "Fonts",
+      "value": "Geist",
+      "weights": [
+        "100 900",
+        "100 900 italic"
+      ],
+      "files": [
+        "/assets/Geist-Variable-Latin-BhBRhani.woff2",
+        "/assets/Geist-Variable-Bj2R_7yk.woff2",
+        "/assets/Geist-Italic-Variable-B73BBqMU.woff2"
+      ],
+      "license": "free (open font license)",
+      "where": [],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "c-7e6529f6",
+      "kind": "color",
+      "group": "Colours",
+      "value": "#ffffff",
+      "uses": 118,
+      "where": [],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "c-167b94e2",
+      "kind": "color",
+      "group": "Colours",
+      "value": "#000000",
+      "uses": 67,
+      "where": [],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "c-38cd41c4",
+      "kind": "color",
+      "group": "Colours",
+      "value": "#030302",
+      "uses": 49,
+      "where": [],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "c-c3b93e7f",
+      "kind": "color",
+      "group": "Colours",
+      "value": "#2563eb",
+      "uses": 21,
+      "where": [],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "c-613f011a",
+      "kind": "color",
+      "group": "Colours",
+      "value": "#171717",
+      "uses": 17,
+      "where": [],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "c-259d849d",
+      "kind": "color",
+      "group": "Colours",
+      "value": "#0a0a0a",
+      "uses": 10,
+      "where": [],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "c-f7740948",
+      "kind": "color",
+      "group": "Colours",
+      "value": "#2f6ff0",
+      "uses": 8,
+      "where": [],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "c-59ccd758",
+      "kind": "color",
+      "group": "Colours",
+      "value": "#1c1d1f",
+      "uses": 8,
+      "where": [],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "c-f211d75a",
+      "kind": "color",
+      "group": "Colours",
+      "value": "#f2f2f2",
+      "uses": 8,
+      "where": [],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "c-64303f19",
+      "kind": "color",
+      "group": "Colours",
+      "value": "#0e0f11",
+      "uses": 7,
+      "where": [],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-537fdb2a",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Social",
+      "value": "https://github.com/plan-video/plan-video",
+      "label": "GitHub",
+      "section": "article",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-f821a55b",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/blog/turn-twitch-streams-into-tiktoks",
+      "label": "How to turn your Twitch streams into TikToks",
+      "section": "div#root",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-d0ef75ad",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/features/effects-and-transitions",
+      "label": "Effects and transitions",
+      "section": "div#root",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-d0005bd6",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/features/competitor-tracking",
+      "label": "Competitor tracking",
+      "section": "div#root",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-00acc929",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/features/edit-by-transcript",
+      "label": "Edit by transcript",
+      "section": "div#root",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-f1d9c67f",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/features/background-removal",
+      "label": "Background removal",
+      "section": "div#root",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-514461b4",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/features/content-calendar",
+      "label": "Content calendar",
+      "section": "div#root",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-72f4d507",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/features/reliable-sending",
+      "label": "Reliable sending",
+      "section": "div#root",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-c2640a9b",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/features/bulk-scheduling",
+      "label": "Bulk scheduling",
+      "section": "div#root",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-38d167ed",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/features/repeating-posts",
+      "label": "Repeating posts",
+      "section": "div#root",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-46b14f95",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/features/timeline-editor",
+      "label": "Video editor",
+      "section": "div#root",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-02e42e85",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/features/caption-styles",
+      "label": "Caption styles",
+      "section": "div#root",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-9afcc06b",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/features/colour-grading",
+      "label": "Colour grading",
+      "section": "div#root",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-bb76371a",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/features/posting-queue",
+      "label": "Auto-schedule",
+      "section": "div#root",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-b6f40637",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/features/collaboration",
+      "label": "Collaboration",
+      "section": "div#root",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-97d00198",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/features/media-library",
+      "label": "Media library",
+      "section": "div#root",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-b65558b9",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/features/cross-posting",
+      "label": "Cross-posting",
+      "section": "div#root",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-0cc8649a",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/integrations/instagram",
+      "label": "Schedule Instagram Reels, posts and Stories",
+      "section": "div#root",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-b8f95a24",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/integrations/pinterest",
+      "label": "Schedule Pinterest Pins",
+      "section": "div#root",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-90ce9c85",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/features/client-links",
+      "label": "Client links",
+      "section": "div#root",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-c13765f6",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/integrations/facebook",
+      "label": "Schedule Facebook posts, videos and Stories",
+      "section": "div#root",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-3ab3a208",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/integrations/linkedin",
+      "label": "Schedule LinkedIn posts and videos",
+      "section": "div#root",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-bab5bd01",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/features/clip-studio",
+      "label": "Clip Studio",
+      "section": "div#root",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-835a0568",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/features/open-source",
+      "label": "Open source",
+      "section": "div#root",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-eec43f77",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/integrations/youtube",
+      "label": "Schedule YouTube videos and Shorts",
+      "section": "div#root",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-bbcbec6f",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/integrations/threads",
+      "label": "Schedule Threads posts",
+      "section": "div#root",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-edd040b3",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/integrations/bluesky",
+      "label": "Schedule Bluesky posts",
+      "section": "div#root",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-5eb3fb20",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/features/workspaces",
+      "label": "Workspaces",
+      "section": "div#root",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-1eee9678",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/integrations/tiktok",
+      "label": "Schedule TikTok videos and photo posts",
+      "section": "div#root",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-f2e7b2ba",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/features/analytics",
+      "label": "Analytics",
+      "section": "div#root",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-f93a4bbd",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/features/ai-agents",
+      "label": "AI agents",
+      "section": "div#root",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-3ac9a06e",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/features/assistant",
+      "label": "Assistant",
+      "section": "div#root",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-bf6214c5",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/features/templates",
+      "label": "Templates",
+      "section": "div#root",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-9b13dc38",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/docs/open-source",
+      "label": "Hosted or self-hosted",
+      "section": "article",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-63f5c9d4",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/character-limits",
+      "label": "Character limits",
+      "section": "div#root",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-c3b75c0f",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/features/threads",
+      "label": "Threads",
+      "section": "div#root",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-ae378f63",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/features/plugs",
+      "label": "Plugs",
+      "section": "div#root",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-5d6d659e",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/integrations/x",
+      "label": "Schedule posts and videos to X",
+      "section": "div#root",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-b0aa9109",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/integrations",
+      "label": "Integrations",
+      "section": "div#root",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-42851fe6",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/alternatives",
+      "label": "Compare",
+      "section": "div#root",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-28f547a9",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/features",
+      "label": "Features",
+      "section": "div#root",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-3ba2e958",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/pricing",
+      "label": "Pricing",
+      "section": "div#root",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-c717de26",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/privacy",
+      "label": "Privacy Policy",
+      "section": "div#root",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-00e27df7",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/about",
+      "label": "About",
+      "section": "div#root",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-e5f7d3f1",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools",
+      "label": "Free tools",
+      "section": "div#root",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-7c4f56ed",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/terms",
+      "label": "Terms of Service",
+      "section": "div#root",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "a-74773322",
+      "kind": "attr",
+      "group": "Search & sharing",
+      "attr": "meta description",
+      "value": "Turn your streams into viral clips for TikTok, Shorts and Reels, edit them in the built-in video editor, and schedule them to 8 networks. Open source: hosted, or run it yourself.",
+      "section": "head",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "a-6ccd6c6e",
+      "kind": "attr",
+      "group": "Search & sharing",
+      "attr": "meta og:description",
+      "value": "Turn your streams into viral clips for TikTok, Shorts and Reels, edit them in the built-in video editor, and schedule them to 8 networks. Open source: hosted, or run it yourself.",
+      "section": "head",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "a-79b93803",
+      "kind": "attr",
+      "group": "Search & sharing",
+      "attr": "meta twitter:description",
+      "value": "Turn your streams into viral clips for TikTok, Shorts and Reels, edit them in the built-in video editor, and schedule them to 8 networks. Open source: hosted, or run it yourself.",
+      "section": "head",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "a-4daa36d7",
+      "kind": "attr",
+      "group": "Search & sharing",
+      "attr": "meta og:title",
+      "value": "Turn Streams into Viral Clips, Post Everywhere | plan.video",
+      "section": "head",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "a-12d42f94",
+      "kind": "attr",
+      "group": "Search & sharing",
+      "attr": "meta twitter:title",
+      "value": "Turn Streams into Viral Clips, Post Everywhere | plan.video",
+      "section": "head",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "a-9de4cb15",
+      "kind": "attr",
+      "group": "Search & sharing",
+      "attr": "meta og:site_name",
+      "value": "plan.video",
+      "section": "head",
+      "where": [
+        {
+          "file": "site\\index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "i-b980e72f",
+      "kind": "image",
+      "group": "Icons",
+      "value": "/apple-touch-icon.png",
+      "files": [
+        "/apple-touch-icon.png",
+        "/apple-touch-icon__5239b4c0.png"
+      ],
+      "width": 180,
+      "height": 180,
+      "alt": "",
+      "shown": false,
+      "section": "",
+      "source": "live",
+      "where": [],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "i-d1dfb17f",
+      "kind": "image",
+      "group": "Icons",
+      "value": "/mark.svg",
+      "files": [
+        "/mark.svg"
+      ],
+      "width": 32,
+      "height": 32,
+      "alt": "",
+      "shown": false,
+      "section": "",
+      "source": "live",
+      "where": [],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    }
+  ]
+}

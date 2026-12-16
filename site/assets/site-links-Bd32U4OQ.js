@@ -1,0 +1,1 @@
+const t="/docs",o=`${t}/faq`,a="/features",c=s=>`${a}/${s}`,n="/alternatives",R="/character-limits",L="/tools",e="/valorant",U="/agents",_="/changelog",A="/support",T="https://github.com/plan-video/plan-video",r=!0;export{U as A,_ as C,t as D,o as F,T as R,A as S,L as T,e as V,r as a,n as b,R as c,a as d,c as f};
