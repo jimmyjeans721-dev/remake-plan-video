@@ -5,6 +5,8 @@
   var MOBILE_CLASS = 'flex h-14 w-full cursor-pointer items-center border-b border-(--glass-rule) text-[17px] font-medium tracking-[-0.2px] text-(--glass-ink)';
   var TARGETS = { Product: 'jobs', Features: 'more-features', FAQ: 'faq' };
   var LABELS = ['Product', 'Features', 'FAQ'];
+  var DOWNLOAD_URL = 'https://github.com/plan-video/plan-video/releases';
+  var DOWNLOAD_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>';
 
   function scrollToElement(el) {
     var top = el.getBoundingClientRect().top + window.pageYOffset - 96;
@@ -49,6 +51,30 @@
     a.textContent = 'Pricing';
     a.setAttribute('data-remake-nav-item', '');
     return a;
+  }
+
+  function makeDownload() {
+    var a = document.createElement('a');
+    a.href = DOWNLOAD_URL;
+    a.target = '_blank';
+    a.rel = 'noopener noreferrer';
+    a.className = 'nav-download';
+    a.setAttribute('aria-label', 'Download plan.video');
+    a.setAttribute('data-remake-nav-item', '');
+    a.innerHTML = DOWNLOAD_SVG + '<span>Download</span>';
+    return a;
+  }
+
+  function ensureDownload() {
+    var nav = document.querySelector('header.site-glass > nav');
+    if (!nav) return;
+    var uls = nav.querySelectorAll(':scope > ul');
+    var right = uls[uls.length - 1];
+    if (!right || right.querySelector('a.nav-download')) return;
+    var li = document.createElement('li');
+    li.className = 'nav-download-li';
+    li.appendChild(makeDownload());
+    right.insertBefore(li, right.firstChild);
   }
 
   function buildDesktop(ul) {
@@ -97,6 +123,7 @@
 
   function ensure() {
     ensureDesktop();
+    ensureDownload();
     ensureMobile();
   }
 
