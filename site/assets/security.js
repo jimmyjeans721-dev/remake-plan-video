@@ -5,11 +5,11 @@
   var ASSET = '/assets/security/';
 
   var FEATURES = {
-    connect: { title: 'Bulk scheduling', desc: 'Schedule a batch of videos at once, captioned from one template.', href: '/features/bulk-scheduling', tint: '#f6d5d7' },
-    performance: { title: 'Auto-schedule', desc: 'Set your posting times once, and each post takes the next free one.', href: '/features/posting-queue', tint: '#e3e1e2' },
-    action: { title: 'Cross-posting', desc: 'One post to every network, each previewed and checked.', href: '/features/cross-posting', tint: '#f7f3e6' },
-    assets: { title: 'Templates', desc: 'Reuse post templates, saved captions and hashtag sets.', href: '/features/templates', tint: '#f4f1c0' },
-    flow: { title: 'Plugs', desc: 'Repost or reply under a post once it takes off.', href: '/features/plugs', tint: '#e2ddf9' }
+    connect: { title: 'Bulk scheduling', desc: 'Schedule a batch of videos at once, captioned from one template.', tint: '#f6d5d7' },
+    performance: { title: 'Auto-schedule', desc: 'Set your posting times once, and each post takes the next free one.', tint: '#e3e1e2' },
+    action: { title: 'Cross-posting', desc: 'One post to every network, each previewed and checked.', tint: '#f7f3e6' },
+    assets: { title: 'Templates', desc: 'Reuse post templates, saved captions and hashtag sets.', tint: '#f4f1c0' },
+    flow: { title: 'Plugs', desc: 'Repost or reply under a post once it takes off.', tint: '#e2ddf9' }
   };
 
   function esc(s) {
@@ -166,17 +166,16 @@
   /* ----------------------------------- section ----------------------------------- */
 
   var INBOX_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="4"/><path d="M3 9H21M3 12H8L10 15H14L16 12H21" stroke-linejoin="round"/></svg>';
-  var ARROW_SVG = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M18 15V6M18 6H9M18 6L6.25 17.75" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 
   function cardHtml(key, art, wide, index) {
     var f = FEATURES[key];
-    return '<a class="bf-card bf-enter' + (wide ? ' bf-wide' : '') + '" href="' + esc(f.href) + '" style="--bf-delay:' + (0.32 + index * 0.08).toFixed(2) + 's;background:' + f.tint + '" aria-label="' + esc(f.title + ' — ' + f.desc) + '">' +
+    return '<div class="bf-card bf-enter' + (wide ? ' bf-wide' : '') + '" style="--bf-delay:' + (0.32 + index * 0.08).toFixed(2) + 's;background:' + f.tint + '">' +
       '<span class="bf-sheen" aria-hidden="true"></span>' +
       '<span class="bf-art-wrap">' + art + '</span>' +
       '<span class="bf-card-body">' +
         '<span class="bf-card-title">' + esc(f.title) + '</span>' +
         '<span class="bf-card-desc">' + esc(f.desc) + '</span>' +
-      '</span></a>';
+      '</span></div>';
   }
 
   function build() {
@@ -190,7 +189,7 @@
           '<div class="bf-head">' +
             '<div class="bf-enter" style="--bf-delay:0s"><span class="bf-eyebrow">' + INBOX_SVG + 'More features</span></div>' +
             '<h2 class="bf-enter" style="--bf-delay:.08s">Everything else<br>in the <span class="ghost" aria-hidden="true"><span></span></span> same tab</h2>' +
-            '<div class="bf-enter" style="--bf-delay:.16s"><a class="see-more" href="/features">All features' + ARROW_SVG + '</a></div>' +
+            '<div class="bf-enter" style="--bf-delay:.16s"><span class="see-more">and much more</span></div>' +
           '</div>' +
           '<div class="bf-panel bf-enter" style="--bf-delay:.24s"><div class="bf-grid">' +
             cardHtml('connect', connectArt(), false, 0) +
