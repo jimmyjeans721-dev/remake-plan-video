@@ -5,7 +5,8 @@
   "buildCommand": "npm run build",
   "outputDirectory": "site",
   "rewrites": [
-    { "source": "/contact", "destination": "/contact/index.html" }
+    { "source": "/contact", "destination": "/contact/index.html" },
+    { "source": "/terms", "destination": "/terms/index.html" }
   ],
   "headers": [
     {
