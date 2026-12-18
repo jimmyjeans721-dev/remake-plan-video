@@ -1,0 +1,633 @@
+/* Pricing section: "One price. Lifetime access." card above the FAQ.
+   Light cream -> blue glow -> periwinkle look adapted from the supaste
+   reference; scoped entirely to #pricing.pr-section. */
+
+#pricing.pr-section {
+  --pr-ink: #08080c;
+  --pr-muted: #6a6a78;
+  --pr-blue: #3b3bff;
+  --pr-blue-sky: #4f8bff;
+  --pr-card: #f6f6f9;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: clamp(88px, 9vw, 124px) 20px clamp(76px, 8vw, 108px);
+  color: var(--pr-ink);
+  font-family: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: center;
+  scroll-margin-top: 96px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #fffef2;
+  background-image:
+    radial-gradient(58% 42% at 50% 80%, rgba(105, 170, 255, 0.62) 0%, rgba(105, 170, 255, 0) 74%),
+    radial-gradient(44% 30% at 50% 100%, rgba(160, 166, 255, 0.95) 0%, rgba(160, 166, 255, 0) 78%),
+    linear-gradient(180deg, #fffef2 0%, #fffef5 20%, #eef5ff 33%, #c4ddff 45%, #5f97ff 61%, #2f5cff 75%, #3d3ad6 89%, #5a58dc 100%);
+}
+
+#pricing.pr-section *,
+#pricing.pr-section *::before,
+#pricing.pr-section *::after {
+  box-sizing: border-box;
+}
+
+#pricing .pr-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+#pricing .pr-inner {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 1040px;
+  margin: 0 auto;
+}
+
+/* ---------------------------------- header ---------------------------------- */
+
+#pricing .pr-title {
+  margin: 0;
+  padding: 0;
+  color: #050508;
+  font-family: "Geist", "Inter", ui-sans-serif, system-ui, sans-serif !important;
+  font-size: clamp(2.6rem, 6.8vw, 6.1rem);
+  font-weight: 900 !important;
+  line-height: 0.95;
+  letter-spacing: -0.045em !important;
+  text-wrap: balance;
+}
+
+#pricing .pr-sub {
+  margin: clamp(18px, 2vw, 26px) 0 0;
+  padding: 0;
+  max-width: 36em;
+  color: #4d4d5c;
+  font-size: clamp(1.05rem, 1.75vw, 1.4rem);
+  font-weight: 500;
+  line-height: 1.35;
+  letter-spacing: -0.012em;
+  text-wrap: balance;
+}
+
+#pricing .pr-risk {
+  margin: 20px 0 0;
+  padding: 0;
+  max-width: 40em;
+  color: #6a6a79;
+  font-size: 0.8125rem;
+  font-weight: 450;
+  line-height: 1.55;
+  letter-spacing: 0;
+}
+
+#pricing .pr-proof {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 16px 0 0;
+  padding: 0;
+  color: #1f1f2a;
+  font-size: 0.8125rem;
+  font-weight: 550;
+  line-height: 1.4;
+}
+
+#pricing .pr-stars {
+  color: #f2a100;
+  font-size: 0.875rem;
+  letter-spacing: 0.08em;
+  line-height: 1;
+}
+
+#pricing .pr-proof-text {
+  color: #1f1f2a;
+}
+
+/* ----------------------------------- card ----------------------------------- */
+
+#pricing .pr-card-wrap {
+  position: relative;
+  width: min(100%, 432px);
+  margin: clamp(30px, 4vw, 44px) auto 0;
+}
+
+#pricing .pr-card {
+  position: relative;
+  width: 100%;
+  padding: 0 26px 28px;
+  border: 1px solid rgba(255, 255, 255, 0.92);
+  border-radius: 40px;
+  background: linear-gradient(180deg, #fcfcfd 0%, #f4f4f7 100%);
+  color: var(--pr-ink);
+  text-align: left;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.9),
+    0 34px 80px -28px rgba(11, 16, 72, 0.55),
+    0 12px 28px -14px rgba(11, 16, 72, 0.28);
+}
+
+#pricing .pr-badge {
+  position: absolute;
+  top: -1px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  height: 54px;
+  padding: 0 22px 0 13px;
+  border-radius: 20px;
+  background: #09090c;
+  color: #ffffff;
+  font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
+  font-size: 0.9375rem;
+  font-weight: 650;
+  line-height: 1;
+  letter-spacing: -0.015em;
+  white-space: nowrap;
+  box-shadow: 0 12px 26px -10px rgba(0, 0, 0, 0.5);
+}
+
+#pricing .pr-app-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  width: 30px;
+  height: 30px;
+  border-radius: 9px;
+  background: linear-gradient(180deg, #6d7aff 0%, #3b3bff 100%);
+  color: #ffffff;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 2px 6px rgba(0, 0, 0, 0.35);
+}
+
+#pricing .pr-app-icon svg {
+  display: block;
+  width: 22px;
+  height: 22px;
+}
+
+/* ------------------------------- tier switcher ------------------------------ */
+
+#pricing .pr-tiers {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 3px;
+  margin-top: 74px;
+  padding: 4px;
+  border: 1px solid rgba(12, 12, 30, 0.06);
+  border-radius: 17px;
+  background: #ffffff;
+  box-shadow: 0 1px 2px rgba(15, 15, 40, 0.04);
+}
+
+#pricing .pr-tier {
+  -webkit-appearance: none;
+  appearance: none;
+  min-width: 0;
+  min-height: 46px;
+  margin: 0;
+  padding: 10px 6px;
+  border: 0;
+  border-radius: 13px;
+  background: transparent;
+  color: #17171d;
+  font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.22s ease, color 0.22s ease, box-shadow 0.22s ease, transform 0.15s ease;
+}
+
+#pricing .pr-tier:hover {
+  background: rgba(10, 10, 22, 0.055);
+}
+
+#pricing .pr-tier.is-active {
+  background: #09090c;
+  color: #ffffff;
+  box-shadow: 0 6px 14px -6px rgba(0, 0, 0, 0.55);
+}
+
+#pricing .pr-tier.is-active:hover {
+  background: #17171d;
+}
+
+#pricing .pr-tier:active {
+  transform: scale(0.98);
+}
+
+#pricing .pr-tier:focus-visible {
+  outline: 2px solid var(--pr-blue);
+  outline-offset: 2px;
+}
+
+/* ----------------------------------- price ---------------------------------- */
+
+#pricing .pr-price {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 14px;
+  margin: 30px 0 26px;
+  padding: 0;
+  color: #060609;
+}
+
+#pricing .pr-price-now {
+  display: inline-block;
+  color: #060609;
+  font-family: "Geist", "Inter", ui-sans-serif, system-ui, sans-serif;
+  font-size: clamp(3.9rem, 10vw, 5.25rem);
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -0.05em;
+  font-variant-numeric: tabular-nums;
+}
+
+#pricing .pr-price-was {
+  display: inline-block;
+  color: #9b9ba9;
+  font-family: "Geist", "Inter", ui-sans-serif, system-ui, sans-serif;
+  font-size: clamp(1.6rem, 4vw, 2.15rem);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  text-decoration: line-through;
+  text-decoration-thickness: 2px;
+  text-decoration-color: #9b9ba9;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ------------------------------ launch offer box ----------------------------- */
+
+#pricing .pr-offer {
+  margin: 0;
+  padding: 15px 17px 14px;
+  border: 1px solid rgba(15, 15, 32, 0.05);
+  border-radius: 18px;
+  background: #ffffff;
+  text-align: left;
+  box-shadow: 0 1px 2px rgba(15, 15, 40, 0.04);
+}
+
+#pricing .pr-offer-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  color: #14141b;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.005em;
+}
+
+#pricing .pr-offer-off {
+  flex: 0 0 auto;
+  color: var(--pr-blue);
+  font-weight: 700;
+  letter-spacing: 0.015em;
+  white-space: nowrap;
+}
+
+#pricing .pr-bar {
+  position: relative;
+  height: 8px;
+  margin-top: 12px;
+  border-radius: 999px;
+  background: #e7e7ee;
+  overflow: hidden;
+}
+
+#pricing .pr-bar > span {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 68%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #3b3bff 0%, #4f7dff 55%, #8fc4ff 100%);
+}
+
+#pricing .pr-offer-note {
+  margin: 9px 0 0;
+  padding: 0;
+  color: #74748a;
+  font-size: 0.6875rem;
+  font-weight: 450;
+  line-height: 1.45;
+}
+
+/* --------------------------------- checklist -------------------------------- */
+
+#pricing .pr-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin: 26px 0 24px;
+  padding: 0;
+  list-style: none;
+  text-align: left;
+}
+
+#pricing .pr-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  color: #16161d;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1.35;
+  letter-spacing: -0.005em;
+}
+
+#pricing .pr-list li > span:last-child {
+  display: inline-block;
+  min-width: 0;
+}
+
+#pricing .pr-check {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 22px;
+  width: 22px;
+  height: 22px;
+  border: 1.5px solid #c9c9d6;
+  border-radius: 50%;
+  background: #ffffff;
+  color: var(--pr-blue);
+}
+
+#pricing .pr-check svg {
+  display: block;
+  width: 11px;
+  height: 11px;
+}
+
+/* ------------------------------- download buttons --------------------------- */
+
+#pricing .pr-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin: 0;
+  padding: 0;
+}
+
+#pricing .pr-dl {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  width: 100%;
+  min-height: 62px;
+  margin: 0;
+  padding: 16px 22px;
+  border: 0;
+  border-radius: 999px;
+  font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  text-align: center;
+  text-decoration: none !important;
+}
+
+#pricing .pr-dl svg {
+  flex: 0 0 auto;
+  width: 19px;
+  height: 19px;
+}
+
+#pricing .pr-dl-win {
+  background: #09090c;
+  color: #ffffff !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    0 16px 30px -14px rgba(0, 0, 0, 0.55);
+  transition: background-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+#pricing .pr-dl-win:hover {
+  background: #1d1d27;
+  color: #ffffff !important;
+}
+
+#pricing .pr-dl-win:active {
+  transform: scale(0.988);
+}
+
+#pricing .pr-dl-win:focus-visible {
+  outline: 2px solid var(--pr-blue);
+  outline-offset: 3px;
+}
+
+#pricing .pr-mac-wrap {
+  position: relative;
+  display: block;
+}
+
+#pricing .pr-dl-mac {
+  -webkit-appearance: none;
+  appearance: none;
+  border: 1px solid rgba(12, 12, 30, 0.1);
+  background: #ffffff;
+  color: #7b7b8e;
+  cursor: not-allowed;
+  box-shadow: 0 1px 2px rgba(15, 15, 40, 0.04);
+}
+
+#pricing .pr-dl-mac:disabled {
+  opacity: 1;
+}
+
+#pricing .pr-dl-badge {
+  position: absolute;
+  top: -12px;
+  right: 20px;
+  z-index: 1;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: #09090c;
+  color: #ffffff;
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  pointer-events: none;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.2), 0 6px 12px -4px rgba(0, 0, 0, 0.35);
+}
+
+#pricing .pr-note {
+  margin: 22px auto 0;
+  padding: 0;
+  max-width: 400px;
+  color: #43435c;
+  font-size: 0.75rem;
+  font-weight: 450;
+  line-height: 1.55;
+  letter-spacing: 0;
+  text-align: center;
+}
+
+/* --------------------------------- animation -------------------------------- */
+
+@keyframes pr-pop {
+  from {
+    opacity: 0.35;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#pricing .pr-pop {
+  animation: pr-pop 0.22s ease;
+}
+
+/* --------------------------------- responsive ------------------------------- */
+
+@media (max-width: 560px) {
+  #pricing.pr-section {
+    padding: 72px 16px 64px;
+  }
+
+  #pricing .pr-card {
+    padding: 0 18px 22px;
+    border-radius: 32px;
+  }
+
+  #pricing .pr-badge {
+    height: 48px;
+    gap: 8px;
+    padding: 0 17px 0 10px;
+    border-radius: 17px;
+    font-size: 0.8125rem;
+  }
+
+  #pricing .pr-app-icon {
+    width: 27px;
+    height: 27px;
+    border-radius: 8px;
+  }
+
+  #pricing .pr-app-icon svg {
+    width: 19px;
+    height: 19px;
+  }
+
+  #pricing .pr-tiers {
+    margin-top: 68px;
+    border-radius: 15px;
+  }
+
+  #pricing .pr-tier {
+    min-height: 44px;
+    padding: 9px 4px;
+    border-radius: 11px;
+    font-size: 0.8125rem;
+  }
+
+  #pricing .pr-price {
+    gap: 11px;
+    margin: 26px 0 22px;
+  }
+
+  #pricing .pr-offer {
+    padding: 14px 14px 13px;
+    border-radius: 16px;
+  }
+
+  #pricing .pr-offer-row {
+    font-size: 0.78125rem;
+  }
+
+  #pricing .pr-list {
+    gap: 13px;
+    margin: 22px 0 22px;
+  }
+
+  #pricing .pr-list li {
+    gap: 10px;
+    font-size: 0.875rem;
+  }
+
+  #pricing .pr-check {
+    flex-basis: 20px;
+    width: 20px;
+    height: 20px;
+  }
+
+  #pricing .pr-actions {
+    gap: 16px;
+  }
+
+  #pricing .pr-dl {
+    min-height: 58px;
+    padding: 14px 16px;
+    font-size: 1rem;
+  }
+
+  #pricing .pr-dl-badge {
+    top: -11px;
+    right: 16px;
+  }
+
+  #pricing .pr-note {
+    margin-top: 18px;
+    padding: 0 8px;
+  }
+}
+
+@media (max-width: 360px) {
+  #pricing .pr-badge {
+    padding: 0 13px 0 9px;
+    font-size: 0.75rem;
+  }
+
+  #pricing .pr-tier {
+    font-size: 0.75rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #pricing .pr-tier,
+  #pricing .pr-dl-win {
+    transition: none;
+  }
+
+  #pricing .pr-pop {
+    animation: none;
+  }
+}
