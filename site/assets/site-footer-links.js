@@ -5,7 +5,8 @@
     Features: { href: '#more-features', action: 'section', id: 'more-features' },
     FAQ: { href: '#faq', action: 'section', id: 'faq' },
     Pricing: { href: '/pricing' },
-    Updates: { href: '/changelog' }
+    Updates: { href: '/changelog' },
+    Contact: { href: '/contact', action: 'contact' }
   };
 
   function prefersReducedMotion() {
@@ -64,6 +65,10 @@
     } else if (action === 'section') {
       e.preventDefault();
       scrollToSection(a.getAttribute('data-remake-footer-section'));
+    } else if (action === 'contact') {
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      window.location.assign('/contact');
     }
   }, true);
 

@@ -4,7 +4,7 @@
    2. Sends links to pages that weren't remade back to the original site.
    3. Holds back form submissions until you wire them to your own email or tool. */
 (function () {
-  var CFG = {"origin":"https://plan.video","pages":["/"],"net":{"POST https://gateway.umami.is/api/send #95f11634":{"file":"/_remake/net/9cb2b76c82ac.json","status":200,"type":"application/json"},"POST https://gateway.umami.is/api/send #dfd51546":{"file":"/_remake/net/32edef813fed.json","status":200,"type":"application/json"}}};
+  var CFG = {"origin":"https://plan.video","pages":["/","/contact"],"net":{"POST https://gateway.umami.is/api/send #95f11634":{"file":"/_remake/net/9cb2b76c82ac.json","status":200,"type":"application/json"},"POST https://gateway.umami.is/api/send #dfd51546":{"file":"/_remake/net/32edef813fed.json","status":200,"type":"application/json"}}};
   window.__REMAKE__ = CFG;
 
   function fnv(str) {
