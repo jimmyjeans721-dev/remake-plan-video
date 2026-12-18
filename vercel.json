@@ -6,7 +6,8 @@
   "outputDirectory": "site",
   "rewrites": [
     { "source": "/contact", "destination": "/contact/index.html" },
-    { "source": "/terms", "destination": "/terms/index.html" }
+    { "source": "/terms", "destination": "/terms/index.html" },
+    { "source": "/privacy", "destination": "/privacy/index.html" }
   ],
   "headers": [
     {
