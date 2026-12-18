@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clip streams without the editing</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+            color: #333;
+        }
+        
+        section {
+            py: 64px;
+            padding-left: 16px;
+            padding-right: 16px;
+        }
+        
+        @media (min-width: 768px) {
+            section {
+                padding-top: 96px;
+                padding-bottom: 96px;
+            }
+        }
+        
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 48px;
+        }
+        
+        h1 {
+            font-size: 2.25rem;
+            font-weight: bold;
+            margin-bottom: 12px;
+            color: #1a1a1a;
+        }
+        
+        @media (min-width: 768px) {
+            h1 {
+                font-size: 3rem;
+            }
+        }
+        
+        .subtitle {
+            font-size: 1.125rem;
+            color: #666;
+        }
+        
+        .comparison-table {
+            background: linear-gradient(to bottom, #fef3c7, #fef3c7);
+            border-radius: 16px;
+            padding: 24px;
+            overflow-x: auto;
+        }
+        
+        @media (min-width: 768px) {
+            .comparison-table {
+                padding: 32px;
+            }
+        }
+        
+        .row {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 16px;
+            margin-bottom: 16px;
+        }
+        
+        @media (min-width: 768px) {
+            .row {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+        
+        .task {
+            display: flex;
+            align-items: center;
+        }
+        
+        .task-name {
+            font-size: 1.125rem;
+            font-weight: 600;
+            color: #1a1a1a;
+        }
+        
+        .manual {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .manual-label {
+            display: none;
+            font-size: 0.875rem;
+            font-weight: 500;
+            color: #999;
+        }
+        
+        @media (max-width: 767px) {
+            .manual-label {
+                display: inline;
+            }
+        }
+        
+        .struck {
+            font-size: 0.875rem;
+            color: #999;
+            text-decoration: line-through;
+        }
+        
+        .studio-col {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .check-icon {
+            flex-shrink: 0;
+            width: 20px;
+            height: 20px;
+            color: #16a34a;
+            fill: currentColor;
+        }
+        
+        .studio-text {
+            font-size: 0.875rem;
+            color: #1a1a1a;
+        }
+        
+        .cta-section {
+            text-align: center;
+            margin-top: 48px;
+        }
+        
+        .cta-text {
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <section>
+        <div class="container">
+            <!-- Header -->
+            <div class="header">
+                <h1>Clip streams without the editing</h1>
+                <p class="subtitle">every job between a stream and a post</p>
+            </div>
+
+            <!-- Comparison Table -->
+            <div class="comparison-table">
+                <!-- Row 1 -->
+                <div class="row">
+                    <div class="task">
+                        <span class="task-name">Find the moments</span>
+                    </div>
+                    <div class="manual">
+                        <span class="manual-label">By hand</span>
+                        <span class="struck">Scrub hours of stream</span>
+                    </div>
+                    <div class="studio-col">
+                        <svg class="check-icon" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                        </svg>
+                        <span class="studio-text">Ranked for you, best first</span>
+                    </div>
+                </div>
+
+                <!-- Row 2 -->
+                <div class="row">
+                    <div class="task">
+                        <span class="task-name">Cut the clip</span>
+                    </div>
+                    <div class="manual">
+                        <span class="manual-label">By hand</span>
+                        <span class="struck">Fudge the start and end</span>
+                    </div>
+                    <div class="studio-col">
+                        <svg class="check-icon" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                        </svg>
+                        <span class="studio-text">Setup to payoff, in whole sentences</span>
+                    </div>
+                </div>
+
+                <!-- Row 3 -->
+                <div class="row">
+                    <div class="task">
+                        <span class="task-name">Frame it for phones</span>
+                    </div>
+                    <div class="manual">
+                        <span class="manual-label">By hand</span>
+                        <span class="struck">Crop and stack by hand</span>
+                    </div>
+                    <div class="studio-col">
+                        <svg class="check-icon" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                        </svg>
+                        <span class="studio-text">Facecam found, layouts per game</span>
+                    </div>
+                </div>
+
+                <!-- Row 4 -->
+                <div class="row">
+                    <div class="task">
+                        <span class="task-name">Caption it</span>
+                    </div>
+                    <div class="manual">
+                        <span class="manual-label">By hand</span>
+                        <span class="struck">Type and time every word</span>
+                    </div>
+                    <div class="studio-col">
+                        <svg class="check-icon" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                        </svg>
+                        <span class="studio-text">Every word timed for you</span>
+                    </div>
+                </div>
+
+                <!-- Row 5 -->
+                <div class="row">
+                    <div class="task">
+                        <span class="task-name">Write a hook</span>
+                    </div>
+                    <div class="manual">
+                        <span class="manual-label">By hand</span>
+                        <span class="struck">Stare at a blank line</span>
+                    </div>
+                    <div class="studio-col">
+                        <svg class="check-icon" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                        </svg>
+                        <span class="studio-text">One written for each clip</span>
+                    </div>
+                </div>
+
+                <!-- Row 6 -->
+                <div class="row">
+                    <div class="task">
+                        <span class="task-name">Post it</span>
+                    </div>
+                    <div class="manual">
+                        <span class="manual-label">By hand</span>
+                        <span class="struck">Upload to each app</span>
+                    </div>
+                    <div class="studio-col">
+                        <svg class="check-icon" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                        </svg>
+                        <span class="studio-text">TikTok, Shorts & Reels in one post</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CTA -->
+            <div class="cta-section">
+                <p class="cta-text">Save hours on every video you make</p>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
