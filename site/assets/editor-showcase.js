@@ -103,10 +103,10 @@
 
   function tryMount() {
     if (document.getElementById('editor-showcase')) return;
-    var tools = document.getElementById('tools');
-    if (!tools || !tools.parentNode) return;
+    var anchor = document.querySelector('.more-redesign-root') || document.getElementById('tools');
+    if (!anchor || !anchor.parentNode) return;
     var section = build();
-    tools.parentNode.insertBefore(section, tools.nextSibling);
+    anchor.parentNode.insertBefore(section, anchor.nextSibling);
     init(section);
   }
 
