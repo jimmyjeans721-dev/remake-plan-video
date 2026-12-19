@@ -3,7 +3,7 @@
 (function () {
   var DESKTOP_CLASS = 'text-[15px] leading-5 tracking-[-0.2px] transition-colors duration-200 cursor-pointer text-(--glass-ink)';
   var MOBILE_CLASS = 'flex h-14 w-full cursor-pointer items-center border-b border-(--glass-rule) text-[17px] font-medium tracking-[-0.2px] text-(--glass-ink)';
-  var TARGETS = { Product: 'jobs', Features: 'more-features', FAQ: 'faq' };
+  var TARGETS = { Product: 'jobs', Features: 'more-features', FAQ: 'faq', Pricing: 'pricing' };
   var LABELS = ['Product', 'Features', 'FAQ'];
   var DOWNLOAD_URL = 'https://github.com/plan-video/plan-video/releases';
   var DOWNLOAD_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>';
@@ -45,24 +45,24 @@
   }
 
   function makePricing(className) {
-    var a = document.createElement('a');
-    a.href = '/pricing';
-    a.className = className;
-    a.textContent = 'Pricing';
-    a.setAttribute('data-remake-nav-item', '');
-    return a;
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = className;
+    b.textContent = 'Pricing';
+    b.setAttribute('data-remake-nav-item', '');
+    b.addEventListener('click', function () { scrollToSection('pricing'); closeMobileMenu(); });
+    return b;
   }
 
   function makeDownload() {
-    var a = document.createElement('a');
-    a.href = DOWNLOAD_URL;
-    a.target = '_blank';
-    a.rel = 'noopener noreferrer';
-    a.className = 'nav-download';
-    a.setAttribute('aria-label', 'Download plan.video');
-    a.setAttribute('data-remake-nav-item', '');
-    a.innerHTML = DOWNLOAD_SVG + '<span>Download</span>';
-    return a;
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'nav-download';
+    b.setAttribute('aria-label', 'Download plan.video');
+    b.setAttribute('data-remake-nav-item', '');
+    b.addEventListener('click', function () { scrollToSection('pricing'); closeMobileMenu(); });
+    b.innerHTML = DOWNLOAD_SVG + '<span>Download</span>';
+    return b;
   }
 
   function ensureDownload() {
