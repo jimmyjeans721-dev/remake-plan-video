@@ -1,0 +1,164 @@
+﻿/* "Clip streams without the editing" comparison table, mounted above #pricing. */
+
+#comparison {
+  box-sizing: border-box;
+}
+
+#comparison *,
+#comparison *::before,
+#comparison *::after {
+  box-sizing: border-box;
+}
+
+#comparison.cmp-section {
+  position: relative;
+  isolation: isolate;
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: clamp(48px, 4.5vw, 64px) 0 clamp(24px, 2.6vw, 36px);
+  background: #0b0a08;
+  color: #ffffff;
+  font-family: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: left;
+  scroll-margin-top: 5rem;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#comparison .cmp-inner {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 clamp(20px, 1.8vw, 28px);
+}
+
+#comparison .cmp-title {
+  margin: 0;
+  max-width: 22em;
+  color: #ffffff;
+  font-family: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif !important;
+  font-size: 28px;
+  font-weight: 400 !important;
+  line-height: 1.12;
+  letter-spacing: -0.02em !important;
+  text-wrap: balance;
+  word-break: auto-phrase;
+}
+
+#comparison .cmp-title .cmp-sub {
+  display: block;
+  color: rgba(255, 255, 255, 0.45);
+}
+
+#comparison .cmp-card {
+  margin-top: 32px;
+  padding: 20px;
+  border-radius: 24px;
+  background: #fff3db;
+  color: #030302;
+}
+
+#comparison .cmp-head,
+#comparison .cmp-row {
+  display: grid;
+  grid-template-columns: 12rem minmax(0, 1fr) minmax(0, 1fr);
+  column-gap: 2rem;
+  align-items: baseline;
+}
+
+#comparison .cmp-head {
+  padding: 0 0 8px;
+  color: rgba(3, 3, 2, 0.5);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 20px;
+}
+
+#comparison .cmp-row {
+  padding: 14px 0;
+  font-size: 14px;
+  line-height: 24px;
+}
+
+#comparison .cmp-row + .cmp-row {
+  border-top: 1px solid rgba(3, 3, 2, 0.1);
+}
+
+#comparison .cmp-job {
+  color: #030302;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 24px;
+}
+
+#comparison .cmp-by {
+  color: rgba(3, 3, 2, 0.45);
+  text-decoration: line-through;
+  text-decoration-color: rgba(3, 3, 2, 0.25);
+  text-wrap: pretty;
+}
+
+#comparison .cmp-here {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  color: #030302;
+  font-weight: 400;
+  text-wrap: pretty;
+}
+
+#comparison .cmp-here svg {
+  flex: 0 0 auto;
+  width: 16px;
+  height: 16px;
+  transform: translateY(3px);
+  color: #030302;
+}
+
+@media (min-width: 640px) {
+  #comparison .cmp-title {
+    font-size: 32px;
+  }
+
+  #comparison .cmp-card {
+    padding: 28px;
+  }
+}
+
+@media (min-width: 768px) {
+  #comparison .cmp-card {
+    padding: 28px 36px;
+  }
+}
+
+@media (min-width: 1024px) {
+  #comparison .cmp-title {
+    font-size: 36px;
+  }
+}
+
+@media (max-width: 767px) {
+  #comparison .cmp-head,
+  #comparison .cmp-row {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: 1rem;
+    row-gap: 0.25rem;
+  }
+
+  #comparison .cmp-head-job {
+    display: none;
+  }
+
+  #comparison .cmp-row {
+    font-size: 14px;
+    line-height: 24px;
+  }
+
+  #comparison .cmp-job {
+    grid-column: 1 / -1;
+  }
+}
+
